@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "objective": "Provider truthfulness and production-readiness guards",
+  "providers": {
+    "geoapify": {
+      "scope": "global_places_discovery",
+      "requires_key": true
+    },
+    "serpapi": {
+      "scope": "flights_jobs_search",
+      "requires_key": true
+    },
+    "scholarshipapi": {
+      "scope": "scholarships",
+      "requires_key": true,
+      "coverage": "AU_NZ_live",
+      "commercial_review_required": true
+    },
+    "open_meteo": {
+      "scope": "weather",
+      "requires_key_in_production": true,
+      "noncommercial_free_only": true
+    },
+    "crossref": {
+      "scope": "scholarly_metadata",
+      "requires_mailto_recommended": true,
+      "production_rate_limit_review": true
+    },
+    "worldbank": {
+      "scope": "macro_economic_indicators",
+      "requires_key": false
+    },
+    "frankfurter": {
+      "scope": "fx_rates",
+      "requires_key": false
+    },
+    "wikimedia": {
+      "scope": "image_enrichment",
+      "requires_key": false
+    },
+    "who_health_topics": {
+      "scope": "health_information",
+      "requires_key": false
+    },
+    "unesco_uis": {
+      "scope": "education_statistics",
+      "requires_key": false
+    },
+    "official_source_registry": {
+      "scope": "official_government_and_visa_sources",
+      "requires_key": false
+    }
+  }
+}

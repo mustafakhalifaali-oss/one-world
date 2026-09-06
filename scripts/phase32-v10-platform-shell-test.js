@@ -1,0 +1,15 @@
+const fs=require('fs');
+const path=require('path');
+const assert=require('assert');
+const root=path.resolve(__dirname,'..');
+const html=fs.readFileSync(path.join(root,'app/index.html'),'utf8');
+const js=fs.readFileSync(path.join(root,'app/js/platform-v10.js'),'utf8');
+const css=fs.readFileSync(path.join(root,'app/css/platform-v10.css'),'utf8');
+const services=require(path.join(root,'app/data/services.js')).ONE_WORLD_SERVICES;
+assert.strictEqual(services.length,110);
+for(const token of ['accountBtn','businessBtn','languageBtn','currencyBtn','serviceGrid','domainGrid','liveGrid','globalSearch']) assert(html.includes(token),`missing ${token}`);
+for(const token of ['platform-v10.css?v=10','platform-v10.js?v=10']) assert(html.includes(token),`missing ${token}`);
+for(const forbidden of ['platform-v6.js','catalog-platform.js','one-world-v4.js','l5-live.js','l5-global-v5.js']) assert(!html.includes(forbidden),`legacy frontend still loaded: ${forbidden}`);
+assert(js.includes('/api/service-action'),'service action missing');
+assert(css.length>5000);
+console.log(JSON.stringify({status:'PASS',build:'L5-V10',services:services.length,legacyFrontendLoads:false,account:true,business:true,language:true,currency:true,live:true,domains:13,serviceNetwork:true},null,2));

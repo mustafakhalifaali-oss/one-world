@@ -4,7 +4,7 @@
 One World
 
 ## Company
-One World Technologies
+One World Matrix
 
 ## Founder
 Mustafa Khalifa Ali

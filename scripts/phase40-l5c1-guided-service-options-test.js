@@ -1,0 +1,24 @@
+const fs=require('fs');const path=require('path');
+const root=path.resolve(__dirname,'..');
+const js=fs.readFileSync(path.join(root,'app/js/platform-v11.js'),'utf8');
+const css=fs.readFileSync(path.join(root,'app/css/platform-v11.css'),'utf8');
+const index=fs.readFileSync(path.join(root,'app/index.html'),'utf8');
+const servicesJs=fs.readFileSync(path.join(root,'app/data/services.js'),'utf8');
+const services=require(path.join(root,'app/data/services.js')).ONE_WORLD_MASTER_MAP.services;
+function assert(ok,msg){if(!ok)throw new Error(msg)}
+assert(js.includes('function buildOptionGroups'), 'guided option builder missing');
+assert(js.includes('function wireServiceChoices'), 'option event wiring missing');
+assert(js.includes('اختر من الخيارات المناسبة للخدمة فقط'), 'Arabic guided instruction missing');
+assert(js.includes('Location — optional'), 'optional location missing');
+assert(!js.includes('previous runs'), 'previous runs UI must be removed');
+assert(!js.includes('تشغيلات سابقة'), 'previous run count must be removed');
+assert(js.includes('data-currency-base'), 'currency choice controls missing');
+assert(js.includes('travel-hotels'), 'hotel workflow missing');
+assert(services.some(s=>s.id==='education-education-scholarships'), 'scholarship service preserved');
+assert(services.some(s=>s.id==='health-doctors'), 'doctor service preserved');
+assert(services.length===285, 'service count must remain 285');
+assert(services.filter(s=>s.catalogTier==='L5_EXPANSION').length===175, '175 expansion services must remain');
+assert(css.includes('.ow11-option-chip'), 'option chip styling missing');
+assert(index.includes('platform-v11.css'), 'V11 UI entry changed');
+assert(js.includes('SERVICE_EXECUTION_SCHEMAS'), 'Tier-A compatibility marker missing');
+console.log(JSON.stringify({status:'PASS',uiPreserved:true,guidedOptions:true,optionalLocation:true,noPreviousRunCounter:true,currencyChoices:true,serviceCount:services.length,expansionServices:services.filter(s=>s.catalogTier==='L5_EXPANSION').length},null,2));

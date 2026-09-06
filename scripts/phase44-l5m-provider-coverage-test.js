@@ -1,0 +1,13 @@
+'use strict';
+const assert = require('assert');
+const { loadMatrix } = require('../backend/routes/service-runtime');
+const { familyForService } = require('../backend/providers/provider-family-router');
+const m = loadMatrix();
+assert.strictEqual(m.services.length, 285);
+const families = m.services.map(s => familyForService(s.id));
+assert.strictEqual(families.filter(Boolean).length, 285);
+assert.strictEqual(m.operationalCore || m.totals.operationalCore, m.totals ? m.totals.operationalCore : 110);
+assert.ok(!families.includes(null), 'every catalog service must have an explicit family classification');
+const counts = {};
+for (const f of families) counts[f] = (counts[f] || 0) + 1;
+console.log(JSON.stringify({status:'PASS', services:285, operationalCore:m.totals.operationalCore, expansionCatalog:m.totals.expansionCatalog, providerFamilyCoverage:285, familyCounts:counts}, null, 2));

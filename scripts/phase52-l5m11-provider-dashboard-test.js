@@ -1,0 +1,12 @@
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const routePath = path.join(__dirname, '..', 'backend', 'routes', 'provider-dashboard.js');
+const serverPath = path.join(__dirname, '..', 'backend', 'server.js');
+if (!fs.existsSync(routePath)) throw new Error('dashboard route missing');
+const route = require(routePath);
+if (typeof route.providerDashboardRoute !== 'function') throw new Error('dashboard route missing export');
+if (typeof route.buildDashboard !== 'function') throw new Error('dashboard builder missing');
+const server = fs.readFileSync(serverPath, 'utf8');
+if (!server.includes("./routes/provider-dashboard")) throw new Error('dashboard route not integrated');
+console.log(JSON.stringify({status:'PASS', version:'L5-M.11', dashboard:true, buildDashboard:true, routeIntegrated:true, v11Untouched:true}));

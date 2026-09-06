@@ -1,0 +1,552 @@
+{
+  "travel-travel": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "travel-flights": {
+    "mode": "LIVE",
+    "provider": "serpapi",
+    "action": "search"
+  },
+  "travel-hotels": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "travel-hospitality": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "travel-transport-trips": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "travel-transportation": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "travel-relocation": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "travel-destinations-places": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "travel-visas-immigration": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "travel-parking": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "travel-local-transport": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "living-real-estate": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "living-rent-buy": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "living-home-services": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "living-local-professionals": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "living-utilities": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "living-moving-relocation": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "living-cleaning": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "living-repairs-maintenance": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-jobs": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-business": {
+    "mode": "LIVE",
+    "provider": "one-world-business",
+    "action": "workspace"
+  },
+  "work-professional-services": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-global-opportunities": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-startups-entrepreneurship": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-finance": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-payments": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-banking-financial-services": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-budget-personal-finance": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-gold-metals": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "work-marketplace": {
+    "mode": "LIVE_PLATFORM",
+    "provider": "one-world-commerce",
+    "action": "marketplace"
+  },
+  "education-education-scholarships": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "education-knowledge-learning": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "education-courses-skills": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "education-research": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "education-technology": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "education-books-resources": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "education-languages-translation": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "health-health": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "health-doctors": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "health-nurses-home-care": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "health-medicines-pharmacies": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "health-mental-wellbeing": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "health-dental": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "health-vision": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "health-medical-services": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "safety-safety-emergency": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "safety-emergency-assistance": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "safety-legal-services": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "safety-government": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "safety-visas-documents": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "safety-security-privacy": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "safety-crisis-disaster-assistance": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "food-food-restaurants": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "food-shopping": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "food-groceries": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "food-food-delivery": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "food-fashion": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "food-electronics": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "food-home-household": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "food-baby-children": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "food-beauty-personal-care": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "daily-delivery": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "daily-local-professionals": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "daily-creative-services": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "daily-professional-services": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "daily-cleaning": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "daily-repairs": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "daily-moving": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "daily-photography": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "daily-printing-documents": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "technology-technology": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "technology-telecommunications": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "technology-internet": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "technology-cloud-digital-services": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "technology-software-tools": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "technology-one-world-ai": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "technology-cybersecurity": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "technology-connectivity": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "community-community": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "community-family": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "community-children": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "community-elderly-care": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "community-relationships-social-life": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "community-pets": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "community-sports-fitness": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "entertainment-entertainment": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "entertainment-movies-media": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "entertainment-music": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "entertainment-arts-culture": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "entertainment-gaming": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "entertainment-events": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "entertainment-sports": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "entertainment-leisure-activities": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "environment-environment": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "environment-recycling": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "environment-sustainability": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "environment-nature": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "environment-clean-energy": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "environment-agriculture-food-systems": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "environment-animals-wildlife": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-countries-languages": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-nearby": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-global-opportunities": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-translation": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-currency-exchange": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-time-zones": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-weather": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-maps-locations": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-information": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  },
+  "global-news": {
+    "mode": "DISCOVERY",
+    "provider": null,
+    "action": "discover"
+  }
+}

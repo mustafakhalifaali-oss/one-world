@@ -1,0 +1,697 @@
+{
+  "travel-travel": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "travel-flights": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_flights",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "travel-hotels": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY",
+    "secondaryProvider": "serpapi_google_hotels",
+    "secondaryAction": "search_offers"
+  },
+  "travel-hospitality": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "travel-transport-trips": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "travel-transportation": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "travel-relocation": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "travel-destinations-places": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "travel-visas-immigration": {
+    "capability": "OFFICIAL_SOURCE",
+    "provider": "official_source_registry",
+    "action": "list",
+    "mode": "OFFICIAL_SOURCE",
+    "specialized": true
+  },
+  "travel-parking": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY"
+  },
+  "travel-local-transport": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "living-real-estate": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "living-rent-buy": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "living-home-services": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "living-local-professionals": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "living-utilities": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "living-moving-relocation": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "living-cleaning": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "living-repairs-maintenance": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "work-jobs": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_jobs",
+    "action": "search_jobs",
+    "mode": "LIVE_SEARCH"
+  },
+  "work-business": {
+    "capability": "LIVE_PLATFORM",
+    "provider": "one-world-business",
+    "action": "workspace",
+    "mode": "LIVE_PLATFORM"
+  },
+  "work-professional-services": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "work-global-opportunities": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "work-startups-entrepreneurship": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "work-finance": {
+    "capability": "LIVE_DATA",
+    "provider": "worldbank",
+    "action": "search",
+    "mode": "LIVE_DATA",
+    "specialized": true
+  },
+  "work-payments": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "work-banking-financial-services": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "work-budget-personal-finance": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "work-gold-metals": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "work-marketplace": {
+    "capability": "LIVE_PLATFORM",
+    "provider": "one-world-commerce",
+    "action": "marketplace",
+    "mode": "LIVE_PLATFORM",
+    "transactional": false
+  },
+  "education-education-scholarships": {
+    "capability": "LIVE_SEARCH",
+    "provider": "scholarshipapi",
+    "action": "search",
+    "mode": "LIVE_SEARCH",
+    "specialized": true
+  },
+  "education-knowledge-learning": {
+    "capability": "LIVE_DATA",
+    "provider": "unesco_uis",
+    "action": "search",
+    "mode": "LIVE_DATA",
+    "specialized": true
+  },
+  "education-courses-skills": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "specialized_search",
+    "mode": "LIVE_SEARCH",
+    "specialized": true,
+    "coverageNote": "Search discovery only; not an official institution catalog"
+  },
+  "education-research": {
+    "capability": "LIVE_CONTENT",
+    "provider": "crossref",
+    "action": "search",
+    "mode": "LIVE_CONTENT"
+  },
+  "education-technology": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "specialized_search",
+    "mode": "LIVE_SEARCH",
+    "specialized": true,
+    "coverageNote": "Search discovery only; not an official institution catalog"
+  },
+  "education-books-resources": {
+    "capability": "LIVE_CONTENT",
+    "provider": "openlibrary",
+    "action": "search_books",
+    "mode": "LIVE_CONTENT",
+    "secondaryProvider": "crossref",
+    "secondaryAction": "search",
+    "specialized": true,
+    "productionNote": "Open Library is suitable for human-facing low-volume discovery; plan a licensed/high-scale catalog before large commercial traffic."
+  },
+  "education-languages-translation": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "specialized_search",
+    "mode": "LIVE_SEARCH",
+    "specialized": true,
+    "coverageNote": "Search discovery only; not an official institution catalog"
+  },
+  "health-health": {
+    "capability": "LIVE_CONTENT",
+    "provider": "who_health_topics",
+    "action": "search",
+    "mode": "LIVE_CONTENT",
+    "specialized": true
+  },
+  "health-doctors": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY",
+    "specialized": true,
+    "coverageNote": "Geoapify location discovery; not diagnosis or treatment"
+  },
+  "health-nurses-home-care": {
+    "capability": "LIVE_CONTENT",
+    "provider": "who_health_topics",
+    "action": "search",
+    "mode": "LIVE_CONTENT",
+    "specialized": true
+  },
+  "health-medicines-pharmacies": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY",
+    "specialized": true,
+    "coverageNote": "Geoapify location discovery; not diagnosis or treatment"
+  },
+  "health-mental-wellbeing": {
+    "capability": "LIVE_CONTENT",
+    "provider": "who_health_topics",
+    "action": "search",
+    "mode": "LIVE_CONTENT",
+    "specialized": true
+  },
+  "health-dental": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY",
+    "specialized": true,
+    "coverageNote": "Geoapify location discovery; not diagnosis or treatment"
+  },
+  "health-vision": {
+    "capability": "LIVE_CONTENT",
+    "provider": "who_health_topics",
+    "action": "search",
+    "mode": "LIVE_CONTENT",
+    "specialized": true
+  },
+  "health-medical-services": {
+    "capability": "LIVE_CONTENT",
+    "provider": "who_health_topics",
+    "action": "search",
+    "mode": "LIVE_CONTENT",
+    "specialized": true
+  },
+  "safety-safety-emergency": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "safety-emergency-assistance": {
+    "capability": "LIVE_CONTENT",
+    "provider": "who_emergency_healthtopics",
+    "action": "search",
+    "mode": "LIVE_CONTENT",
+    "specialized": true,
+    "scope": "WHO emergency health information; not a local emergency dispatch service"
+  },
+  "safety-legal-services": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "safety-government": {
+    "capability": "OFFICIAL_SOURCE",
+    "provider": "official_source_registry",
+    "action": "list",
+    "mode": "OFFICIAL_SOURCE",
+    "specialized": true
+  },
+  "safety-visas-documents": {
+    "capability": "OFFICIAL_SOURCE",
+    "provider": "official_source_registry",
+    "action": "list",
+    "mode": "OFFICIAL_SOURCE",
+    "specialized": true
+  },
+  "safety-security-privacy": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "safety-crisis-disaster-assistance": {
+    "capability": "LIVE_CONTENT",
+    "provider": "who_emergency_healthtopics",
+    "action": "search",
+    "mode": "LIVE_CONTENT",
+    "specialized": true,
+    "scope": "WHO emergency health information; not a local emergency dispatch service"
+  },
+  "food-food-restaurants": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY"
+  },
+  "food-shopping": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY"
+  },
+  "food-groceries": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY"
+  },
+  "food-food-delivery": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "food-fashion": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "food-electronics": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "food-home-household": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "food-baby-children": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "food-beauty-personal-care": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "daily-delivery": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "daily-local-professionals": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "daily-creative-services": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "daily-professional-services": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "daily-cleaning": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "daily-repairs": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "daily-moving": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "daily-photography": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "daily-printing-documents": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "technology-technology": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "technology-telecommunications": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "technology-internet": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "technology-cloud-digital-services": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "technology-software-tools": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "technology-one-world-ai": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "technology-cybersecurity": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "technology-connectivity": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "community-community": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "community-family": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "community-children": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "community-elderly-care": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "community-relationships-social-life": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "community-pets": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "community-sports-fitness": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "entertainment-entertainment": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "entertainment-movies-media": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "entertainment-music": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "entertainment-arts-culture": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "entertainment-gaming": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "entertainment-events": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "entertainment-sports": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "entertainment-leisure-activities": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "environment-environment": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "environment-recycling": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "environment-sustainability": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "environment-nature": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "environment-clean-energy": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "environment-agriculture-food-systems": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "environment-animals-wildlife": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "global-countries-languages": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "global-nearby": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY"
+  },
+  "global-global-opportunities": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "global-translation": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "global-currency-exchange": {
+    "capability": "LIVE_DATA",
+    "provider": "frankfurter",
+    "action": "rates",
+    "mode": "LIVE_DATA"
+  },
+  "global-time-zones": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "global-weather": {
+    "capability": "LIVE_DATA",
+    "provider": "open_meteo",
+    "action": "search",
+    "mode": "LIVE_DATA",
+    "specialized": true
+  },
+  "global-maps-locations": {
+    "capability": "LIVE_DISCOVERY",
+    "provider": "geoapify",
+    "action": "discover",
+    "mode": "LIVE_DISCOVERY"
+  },
+  "global-information": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  },
+  "global-news": {
+    "capability": "LIVE_SEARCH",
+    "provider": "serpapi_google_search",
+    "action": "search",
+    "mode": "LIVE_SEARCH"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "goal": "Every service has an explicit operational path; no service is presented as transactional unless a verified provider/action exists.",
+  "capability_types": [
+    "LIVE_TRANSACTION",
+    "LIVE_SEARCH",
+    "LIVE_DISCOVERY",
+    "LIVE_DATA",
+    "LIVE_PLATFORM",
+    "OFFICIAL_SOURCE",
+    "LIVE_DIRECTORY",
+    "LIVE_CONTENT",
+    "COMING_SOON"
+  ],
+  "provider_families": {
+    "location": "geoapify",
+    "flights": "serpapi",
+    "images": "wikimedia",
+    "economic_data": "worldbank",
+    "currency": "frankfurter",
+    "scholarly": "crossref",
+    "official_information": "one-world-official-source",
+    "commerce": "one-world-commerce",
+    "business": "one-world-business"
+  },
+  "rules": [
+    "A service may not claim LIVE_TRANSACTION without a real transactional backend/provider.",
+    "A service may claim LIVE_DISCOVERY when it returns normalized real-world results from a verified provider.",
+    "Official government/document services must link to or consume verified official sources.",
+    "Every service must have an image strategy: provider image, Wikimedia enrichment, or explicit branded fallback.",
+    "All services must be covered by at least one operational action before launch."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "One World Matrix",
+  "short_name": "One World",
+  "description": "Global digital platform for travel, work, education, finance, health, shopping, technology and everyday services.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#061827",
+  "theme_color": "#061827",
+  "orientation": "portrait-primary"
+}

@@ -2,7 +2,7 @@
 
 ## Brand
 
-Company: One World Technologies
+Company: One World Matrix
 
 Product: One World
 

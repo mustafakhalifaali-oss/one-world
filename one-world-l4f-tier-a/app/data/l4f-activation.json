@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "goal": "Activate Tier-A services only where a real specialized provider already exists in One World.",
+  "activeCount": 20,
+  "services": {
+    "travel-flights": {"capability":"LIVE_SEARCH","provider":"serpapi_google_flights","action":"search","status":"ACTIVE"},
+    "travel-hotels": {"capability":"LIVE_SEARCH","provider":"serpapi_google_hotels","secondaryProvider":"geoapify","action":"search_offers","status":"ACTIVE"},
+    "travel-destinations-places": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "travel-parking": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "travel-local-transport": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "work-jobs": {"capability":"LIVE_SEARCH","provider":"serpapi_google_jobs","action":"search_jobs","status":"ACTIVE"},
+    "work-business": {"capability":"LIVE_PLATFORM","provider":"one-world-business","action":"workspace","status":"ACTIVE"},
+    "education-research": {"capability":"LIVE_CONTENT","provider":"crossref","action":"search_works","status":"ACTIVE"},
+    "education-books-resources": {"capability":"LIVE_CONTENT","provider":"crossref","action":"search_works","status":"ACTIVE"},
+    "health-doctors": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "health-medicines-pharmacies": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "health-dental": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "health-medical-services": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "food-food-restaurants": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "food-groceries": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "food-shopping": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "global-currency-exchange": {"capability":"LIVE_DATA","provider":"frankfurter","action":"latest_rates","status":"ACTIVE"},
+    "global-nearby": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "global-maps-locations": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"},
+    "living-local-professionals": {"capability":"LIVE_DISCOVERY","provider":"geoapify","action":"discover","status":"ACTIVE"}
+  }
+}

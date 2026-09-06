@@ -1,0 +1,1 @@
+L5-V8: authoritative frontend, balanced domains, live service workspace, no legacy frontend scripts on the main entry, preserved 110-service catalog and existing backend contracts. JSON/Postgres state unchanged.

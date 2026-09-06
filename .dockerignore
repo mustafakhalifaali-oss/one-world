@@ -1,0 +1,13 @@
+node_modules
+.env
+.env.*
+.git
+.gitignore
+logs
+runtime
+recovery
+.recovery
+backups
+database/backups
+npm-debug.log*
+*.tar.gz

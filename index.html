@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="One World Matrix — One Platform. One Account. One World.">
+  <title>One World Matrix</title>
+  <link rel="stylesheet" href="css/platform.css">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#061827">
+  <link rel="stylesheet" href="/css/product.css">
+  <link rel="stylesheet" href="/css/business.css?v=2">
+  <link rel="stylesheet" href="/css/marketplace.css?v=1">
+  <link rel="stylesheet" href="/css/commerce.css?v=1">
+  <link rel="stylesheet" href="/css/travel.css?v=2">
+  <link rel="stylesheet" href="/css/catalog-platform.css?v=3">
+  <link rel="stylesheet" href="/css/l5-live.css?v=1">
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="#">
+      <span class="brand-mark">🌍</span>
+      <span>
+        <strong>One World</strong>
+        <small>Technologies</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="#home" data-i18n="home">Home</a>
+      <a href="#popular" data-i18n="explore">Explore</a>
+      <a href="#categories" data-i18n="categories">Categories</a>
+      <a href="#about" data-i18n="about">About</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="nav-btn" id="languageBtn">🌐</button>
+      <button class="nav-btn" id="accountBtn">👤</button>
+      <button class="nav-btn" id="menuBtn">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <section class="hero container">
+    <div class="hero-copy">
+      <div class="eyebrow" data-i18n="eyebrowGlobal">GLOBAL DIGITAL PLATFORM</div>
+
+      <h1>
+        <span data-i18n="heroTitle1">One Platform.</span><br>
+        <span data-i18n="heroTitle2">One World.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        <span data-i18n="heroSubtitle">Travel, work, education, finance, health, shopping, technology and everyday services — organized in one intelligent digital home.</span>
+      </p>
+
+      <div class="hero-tags">
+        <span data-i18n="secure">Secure</span>
+        <span data-i18n="connected">Connected</span>
+        <span data-i18n="global">Global</span>
+        <span data-i18n="aiPowered">AI-powered</span>
+      </div>
+    </div>
+
+    <div class="hero-actions">
+      <button class="primary-btn" id="exploreBtn" data-i18n="exploreOneWorld">Explore One World →</button>
+      <button class="secondary-btn" id="aiBtn" data-i18n="askAI">🤖 Ask One World AI</button>
+    </div>
+  </section>
+
+
+<section class="rail-section container" id="travelLive">
+  <div class="section-heading">
+    <span class="eyebrow" data-i18n="liveTravel">LIVE TRAVEL</span>
+    <h2 data-i18n="searchLiveFlights">Search live flights</h2>
+    <p data-i18n="flightDescription">Search real flight offers through One World partners.</p>
+  </div>
+
+  <form id="owFlightSearch" class="ow-flight-search">
+    <div class="ow-flight-search-grid">
+      <input
+        name="origin"
+        required
+        placeholder="Origin airport code" data-i18n-placeholder="origin"
+        maxlength="4"
+        autocomplete="off"
+      >
+
+      <input
+        name="destination"
+        required
+        placeholder="Destination airport code" data-i18n-placeholder="destination"
+        maxlength="4"
+        autocomplete="off"
+      >
+
+      <input
+        name="departureDate"
+        required
+        type="date"
+      >
+
+      <input
+        name="returnDate"
+        type="date"
+      >
+
+      <input
+        name="passengers"
+        type="number"
+        min="1"
+        max="9"
+        value="1"
+        placeholder="Passengers" data-i18n-placeholder="passengers"
+      >
+
+      <select name="cabinClass">
+        <option value="economy">Economy</option>
+        <option value="premium_economy">
+          Premium Economy
+        </option>
+        <option value="business">Business</option>
+        <option value="first">First</option>
+      </select>
+    </div>
+
+    <button type="submit" data-i18n="searchFlights">Search live flights</button>
+  </form>
+
+  <div id="owFlightResults"></div>
+</section>
+
+<section class="search-section container">
+    <div class="search-label" data-i18n="universalSearch">UNIVERSAL SEARCH</div>
+
+    <div class="search-box">
+      <span>⌕</span>
+      <input
+        id="globalSearch"
+        type="search"
+        placeholder="Search flights, hotels, jobs, doctors, education..." data-i18n-placeholder="searchPlaceholder"
+        autocomplete="off"
+      >
+      <button id="searchBtn" data-i18n="search">Search</button>
+    </div>
+
+    <div id="searchResults" class="search-results" hidden></div>
+    <div id="marketplaceResults" class="ow-marketplace-results"></div>
+  </section>
+
+  <section class="ai-panel container">
+    <div class="ai-panel-icon">🤖</div>
+    <div class="ai-panel-copy">
+      <div class="eyebrow" data-i18n="oneWorldAI">ONE WORLD AI</div>
+      <h2 data-i18n="aiStarting">Your intelligent starting point.</h2>
+      <p data-i18n="aiDescription">Describe what you need. One World will help you discover the right service, compare options and plan your next step.</p>
+    </div>
+    <button class="secondary-btn" id="aiPanelBtn" data-i18n="openAI">Open AI →</button>
+  </section>
+
+  <section class="rail-section container" id="popular">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow" data-i18n="popular">POPULAR</div>
+        <h2 data-i18n="startMatters">Start with what matters.</h2>
+      </div>
+      <div class="rail-controls">
+        <button data-scroll="popularRail" data-dir="-1">←</button>
+        <button data-scroll="popularRail" data-dir="1">→</button>
+      </div>
+    </div>
+
+    <div id="popularRail" class="service-rail"></div>
+  </section>
+
+  <section class="rail-section container" id="categories">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow" data-i18n="exploreSection">EXPLORE</div>
+        <h2 data-i18n="everythingOrganized">Everything, organized.</h2>
+      </div>
+    </div>
+
+    <div id="categoryRail" class="category-rail"></div>
+  </section>
+
+  <section class="rail-section container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow" data-i18n="discover">DISCOVER</div>
+        <h2 data-i18n="moreFrom">More from One World.</h2>
+      </div>
+      <div class="rail-controls">
+        <button data-scroll="discoverRail" data-dir="-1">←</button>
+        <button data-scroll="discoverRail" data-dir="1">→</button>
+      </div>
+    </div>
+
+    <div id="discoverRail" class="service-rail"></div>
+  </section>
+
+  <section class="service-directory container" id="allServices">
+    <div class="directory-head">
+      <div>
+        <div class="eyebrow" data-i18n="serviceDirectory">SERVICE DIRECTORY</div>
+        <h2 data-i18n="exploreAll">Explore all One World services.</h2>
+        <p data-i18n="browseCatalog">Browse the complete service catalog by category.</p>
+      </div>
+
+      <button class="secondary-btn" id="showAllBtn" data-i18n="showAll">Show all</button>
+    </div>
+
+    <div id="serviceGrid" class="service-grid"></div>
+  </section>
+
+  <section class="trust-section container">
+    <div class="trust-card">
+      <strong>One World Matrix</strong>
+      <p>One Platform. One Account. One World.</p>
+    </div>
+
+    <div class="trust-points">
+      <span>🔒 Security-first design</span>
+      <span>🌍 Global-ready architecture</span>
+      <span>🤖 AI-assisted experiences</span>
+      <span>🔌 API-ready platform</span>
+    </div>
+  </section>
+
+</main>
+
+<footer id="about" class="footer">
+  <div class="container footer-grid">
+    <div>
+      <strong class="footer-brand">🌍 One World Matrix</strong>
+      <p>
+        A unified digital platform for discovering services,
+        information and intelligent assistance.
+      </p>
+    </div>
+
+    <div>
+      <strong data-i18n="platform">Platform</strong>
+      <a href="#popular" data-i18n="explore">Explore</a>
+      <a href="#categories" data-i18n="categories">Categories</a>
+      <a href="#allServices" data-i18n="services">Services</a>
+    </div>
+
+    <div>
+      <strong data-i18n="trust">Trust</strong>
+      <a href="#" data-i18n="security">Security</a>
+      <a href="#" data-i18n="privacy">Privacy</a>
+      <a href="#" data-i18n="accessibility">Accessibility</a>
+      <a href="#" data-i18n="terms">Terms</a>
+    </div>
+
+    <div>
+      <strong data-i18n="support">Support</strong>
+      <a href="#" data-i18n="helpCenter">Help Center</a>
+      <a href="#" data-i18n="contact">Contact</a>
+      <a href="#" data-i18n="complaints">Complaints & Feedback</a>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2026 One World Matrix</span>
+    <span>Secure • Connected • Global</span>
+  </div>
+</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-backdrop"></div>
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose">×</button>
+    <div id="modalIcon" class="modal-icon">🌍</div>
+    <div class="eyebrow">ONE WORLD</div>
+    <h2 id="modalTitle">One World</h2>
+    <p id="modalText"></p>
+    <button class="primary-btn" id="modalAction" data-i18n="continue">Continue</button>
+  </div>
+</div>
+
+<script src="data/services.js"></script>
+<script src="js/platform.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/account.js"></script>
+<script src="data/service-translations.js"></script>
+<script src="js/locale-catalogs.js"></script>
+<script src="js/language.js"></script>
+<script src="js/ai.js"></script>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(error => {
+          console.warn('One World service worker registration failed:', error);
+        });
+      });
+    }
+  </script>
+  <script src="/js/product.js?v=2"></script>
+  <script src="/js/business.js?v=4"></script>
+  <script src="/js/marketplace.js?v=1"></script>
+  <script src="/js/commerce.js?v=1"></script>
+  <script src="/js/travel.js?v=2"></script>
+  <script src="/js/catalog-platform.js?v=3"></script>
+  <script src="/js/l5-live.js?v=1"></script>
+</body>
+</html>

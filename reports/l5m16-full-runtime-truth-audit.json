@@ -1,0 +1,125 @@
+{
+  "phase": "L5-M.16",
+  "name": "Full Runtime Truth Audit",
+  "timestamp": "2026-08-30T21:18:14.291Z",
+  "project": "One World Matrix",
+  "baseline": "V11 + 285",
+  "checks": {
+    "static": {
+      "backend/server.js": true,
+      "package.json": false,
+      "serverSyntaxIndicators": {
+        "hasExpressOrHttp": true,
+        "hasOneWorld": false,
+        "hasHealth": true,
+        "hasServices": true,
+        "hasV11": false
+      }
+    },
+    "runtime": {
+      "/api/health": {
+        "status": "TIMEOUT",
+        "ms": 7044
+      },
+      "/api/v1/health": {
+        "status": 200,
+        "ms": 41
+      },
+      "/api/services": {
+        "status": "TIMEOUT",
+        "ms": 7002
+      },
+      "/api/providers/dashboard": {
+        "status": "TIMEOUT",
+        "ms": 7007
+      },
+      "/api/providers/connectivity": {
+        "status": "TIMEOUT",
+        "ms": 7009
+      },
+      "/api/providers/activation/wave1/blockers": {
+        "status": "TIMEOUT",
+        "ms": 7016
+      },
+      "/api/providers/activation/wave2/blockers": {
+        "status": "TIMEOUT",
+        "ms": 7022
+      },
+      "/api/providers/credentials": {
+        "status": "TIMEOUT",
+        "ms": 7014
+      },
+      "/api/providers/activation/impact": {
+        "status": 200,
+        "ms": 141
+      }
+    },
+    "catalog": {
+      "endpointStatus": "TIMEOUT",
+      "detectedServices": 0,
+      "expectedBaseline": 285,
+      "baselinePreserved": false
+    },
+    "runtimeQuality": {
+      "verifiedLive": 0,
+      "liveLimited": 0,
+      "criticalRuntimeBlockers": 0
+    }
+  },
+  "serviceClassification": {
+    "VERIFIED_LIVE": 0,
+    "LIVE_LIMITED": 0,
+    "PLATFORM": 0,
+    "OFFICIAL": 0,
+    "DATA": 0,
+    "CONTENT": 0,
+    "UNCONFIGURED": 0,
+    "TIMEOUT": 0,
+    "PROVIDER_ERROR": 0,
+    "UNWIRED": 0,
+    "UNKNOWN": 0
+  },
+  "blockers": [
+    {
+      "type": "RUNTIME_ENDPOINT",
+      "endpoint": "/api/health",
+      "status": "TIMEOUT"
+    },
+    {
+      "type": "RUNTIME_ENDPOINT",
+      "endpoint": "/api/services",
+      "status": "TIMEOUT"
+    },
+    {
+      "type": "RUNTIME_ENDPOINT",
+      "endpoint": "/api/providers/dashboard",
+      "status": "TIMEOUT"
+    },
+    {
+      "type": "RUNTIME_ENDPOINT",
+      "endpoint": "/api/providers/connectivity",
+      "status": "TIMEOUT"
+    },
+    {
+      "type": "RUNTIME_ENDPOINT",
+      "endpoint": "/api/providers/activation/wave1/blockers",
+      "status": "TIMEOUT"
+    },
+    {
+      "type": "RUNTIME_ENDPOINT",
+      "endpoint": "/api/providers/activation/wave2/blockers",
+      "status": "TIMEOUT"
+    },
+    {
+      "type": "RUNTIME_ENDPOINT",
+      "endpoint": "/api/providers/credentials",
+      "status": "TIMEOUT"
+    },
+    {
+      "type": "SERVICE_COUNT",
+      "detected": 0,
+      "expected": 285
+    }
+  ],
+  "verdict": "BLOCKED"
+}

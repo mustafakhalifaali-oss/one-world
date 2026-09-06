@@ -1,0 +1,10 @@
+const fs=require('fs');
+const cp=require('child_process');
+const html=fs.readFileSync('app/index.html','utf8');
+const js=fs.readFileSync('app/js/platform-v11.js','utf8');
+if(!html.includes('platform-v11.css')) throw new Error('V11 css missing');
+if(!html.includes('platform-v11.js')) throw new Error('V11 js missing');
+if(js.includes('platform-v12')||js.includes('V12')) throw new Error('Unexpected redesign reference');
+for(const k of ['openBusiness','/api/business/plans','/api/business/profile','/api/business/dashboard','/api/business/subscription','/api/business/listings','/api/business/leads']) if(!js.includes(k)) throw new Error(`Missing ${k}`);
+cp.execFileSync(process.execPath,['--check','app/js/platform-v11.js'],{stdio:'inherit'});
+console.log(JSON.stringify({status:'PASS',baseline:'V11+285',uiChanged:false,businessWorkspace:true},null,2));

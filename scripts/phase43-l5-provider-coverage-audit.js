@@ -1,0 +1,12 @@
+'use strict';
+const assert = require('assert');
+const { loadMatrix } = require('../backend/routes/service-runtime');
+const { familyForService } = require('../backend/providers/provider-family-router');
+const matrix = loadMatrix();
+const withFamily = matrix.services.filter(s => familyForService(s.id));
+const wired = matrix.services.filter(s => s.executionState !== 'UNWIRED');
+const familyCounts = {};
+for (const s of withFamily) familyCounts[s.providerFamily] = (familyCounts[s.providerFamily] || 0) + 1;
+assert.equal(matrix.services.length, 285);
+assert.ok(withFamily.length > 100, `expected >100 family-routed services, got ${withFamily.length}`);
+console.log(JSON.stringify({status:'PASS',services:285,withProviderFamily:withFamily.length,previouslyWired:wired.length,unwired:matrix.stateCounts.UNWIRED||0,familyCounts},null,2));

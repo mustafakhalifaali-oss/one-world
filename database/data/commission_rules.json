@@ -1,0 +1,26 @@
+[
+  {
+    "id": "default_marketplace",
+    "type": "marketplace",
+    "category": "*",
+    "platformRate": 0.05,
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "id": "travel",
+    "type": "marketplace",
+    "category": "Travel & Mobility",
+    "platformRate": 0.08,
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "id": "real_estate",
+    "type": "marketplace",
+    "category": "Living & Housing",
+    "platformRate": 0.03,
+    "currency": "USD",
+    "active": true
+  }
+]

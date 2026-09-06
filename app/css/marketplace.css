@@ -1,0 +1,140 @@
+.ow-marketplace-section {
+  margin: 18px auto 0;
+  max-width: 100%;
+}
+
+.ow-marketplace-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ow-marketplace-heading span {
+  font-size: 11px;
+  letter-spacing: .12em;
+  opacity: .65;
+}
+
+.ow-marketplace-heading strong {
+  font-size: 14px;
+}
+
+.ow-marketplace-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(240px, 1fr)
+  );
+  gap: 12px;
+}
+
+.ow-marketplace-card {
+  position: relative;
+  overflow: hidden;
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,.09);
+  background:
+    linear-gradient(
+      145deg,
+      rgba(20,45,68,.85),
+      rgba(6,19,34,.95)
+    );
+}
+
+.ow-marketplace-sponsored {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: rgba(79,200,255,.14);
+  font-size: 10px;
+  letter-spacing: .05em;
+}
+
+.ow-marketplace-card-top {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+}
+
+.ow-marketplace-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255,255,255,.07);
+  font-size: 23px;
+}
+
+.ow-marketplace-business {
+  font-weight: 700;
+}
+
+.ow-marketplace-category {
+  margin-top: 3px;
+  font-size: 12px;
+  opacity: .62;
+}
+
+.ow-marketplace-card h3 {
+  margin: 15px 0 8px;
+  font-size: 19px;
+}
+
+.ow-marketplace-card p {
+  margin: 0;
+  line-height: 1.55;
+  opacity: .76;
+  font-size: 13px;
+}
+
+.ow-marketplace-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 13px 0;
+}
+
+.ow-marketplace-meta span {
+  padding: 6px 9px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.05);
+  font-size: 10px;
+}
+
+.ow-marketplace-request {
+  width: 100%;
+  border: 0;
+  border-radius: 11px;
+  padding: 11px 14px;
+  background: #1b78bd;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ow-marketplace-request:active {
+  transform: scale(.99);
+}
+
+.ow-marketplace-loading,
+.ow-marketplace-empty,
+.ow-marketplace-error {
+  padding: 15px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.07);
+  opacity: .8;
+}
+
+@media (max-width: 600px) {
+  .ow-marketplace-grid {
+    grid-template-columns: 1fr;
+  }
+}

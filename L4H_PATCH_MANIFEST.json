@@ -1,0 +1,16 @@
+{
+  "base": "one-world-l4h-current.tar.gz",
+  "files": [
+    "L4H_RUNTIME_COMMERCE.md",
+    "app/data/capabilities.json",
+    "app/data/discovery-registry.json",
+    "backend/providers/commerce-orchestrator.js",
+    "backend/routes/commerce.js",
+    "scripts/launch-readiness-audit.js",
+    "scripts/phase14a-discovery-test.js",
+    "scripts/phase14a-global-discovery-runtime-test.js",
+    "scripts/phase14a-global-discovery-test.js",
+    "scripts/phase14h-commerce-orchestrator-test.js",
+    "scripts/phase14h-registry-alignment-test.js"
+  ]
+}

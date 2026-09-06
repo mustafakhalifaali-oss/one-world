@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Work &amp; Economy">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3c3a1a"/><stop offset="1" stop-color="#f4c95d"/></linearGradient>
+    <radialGradient id="r" cx="75%" cy="20%" r="70%"><stop offset="0" stop-color="white" stop-opacity=".22"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#g)"/>
+  <rect width="1200" height="700" fill="url(#r)"/>
+  <circle cx="980" cy="150" r="180" fill="white" opacity=".08"/>
+  <circle cx="220" cy="610" r="260" fill="black" opacity=".10"/>
+  <text x="90" y="145" fill="white" opacity=".78" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="5">ONE WORLD</text>
+  <text x="90" y="320" fill="white" font-family="Arial, sans-serif" font-size="180">💼</text>
+  <text x="90" y="560" fill="white" font-family="Arial, sans-serif" font-size="52" font-weight="700">Work &amp; Economy</text>
+</svg>

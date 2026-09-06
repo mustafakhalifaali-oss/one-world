@@ -1,0 +1,56 @@
+[
+  {
+    "id": "business_free",
+    "name": "Business Free",
+    "monthlyPrice": 0,
+    "currency": "USD",
+    "features": [
+      "Business profile",
+      "Basic service listing",
+      "Lead reception",
+      "Basic analytics"
+    ]
+  },
+  {
+    "id": "business_pro",
+    "name": "Business Pro",
+    "monthlyPrice": 49,
+    "currency": "USD",
+    "features": [
+      "Everything in Free",
+      "Multiple listings",
+      "Booking management",
+      "Advanced analytics",
+      "AI assistant",
+      "Sponsored placement"
+    ]
+  },
+  {
+    "id": "business_growth",
+    "name": "Business Growth",
+    "monthlyPrice": 149,
+    "currency": "USD",
+    "features": [
+      "Everything in Pro",
+      "Team management",
+      "CRM tools",
+      "Advanced lead analytics",
+      "Automation",
+      "Priority support"
+    ]
+  },
+  {
+    "id": "business_enterprise",
+    "name": "Business Enterprise",
+    "monthlyPrice": null,
+    "currency": "USD",
+    "features": [
+      "Custom contract",
+      "API access",
+      "Multi-branch management",
+      "Enterprise analytics",
+      "Custom workflows",
+      "Dedicated support"
+    ]
+  }
+]

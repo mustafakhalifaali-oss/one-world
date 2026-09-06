@@ -1,0 +1,36 @@
+.ow-commerce-modal {
+  width: min(720px, 100%);
+}
+
+.ow-commerce-business {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.ow-commerce-business span {
+  padding: 6px 9px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.05);
+  font-size: 11px;
+  opacity: .8;
+}
+
+.ow-commerce-description {
+  line-height: 1.65;
+  opacity: .78;
+}
+
+.ow-commerce-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+@media (max-width: 560px) {
+  .ow-commerce-actions {
+    grid-template-columns: 1fr;
+  }
+}

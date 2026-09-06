@@ -1,0 +1,555 @@
+ONE WORLD MATRIX
+GLOBAL SERVICE INVENTORY
+================================
+Global services: 110
+
+1. Travel
+   ID: travel-travel
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+2. Flights
+   ID: travel-flights
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+3. Hotels
+   ID: travel-hotels
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+4. Hospitality
+   ID: travel-hospitality
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+5. Transport & Trips
+   ID: travel-transport-trips
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+6. Transportation
+   ID: travel-transportation
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+7. Relocation
+   ID: travel-relocation
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+8. Destinations & Places
+   ID: travel-destinations-places
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+9. Visas & Immigration
+   ID: travel-visas-immigration
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+10. Parking
+   ID: travel-parking
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+11. Local Transport
+   ID: travel-local-transport
+   TYPE: service
+   CATEGORY: Travel & Mobility
+
+12. Real Estate
+   ID: living-real-estate
+   TYPE: service
+   CATEGORY: Living & Housing
+
+13. Rent & Buy
+   ID: living-rent-buy
+   TYPE: service
+   CATEGORY: Living & Housing
+
+14. Home Services
+   ID: living-home-services
+   TYPE: service
+   CATEGORY: Living & Housing
+
+15. Local Professionals
+   ID: living-local-professionals
+   TYPE: service
+   CATEGORY: Living & Housing
+
+16. Utilities
+   ID: living-utilities
+   TYPE: service
+   CATEGORY: Living & Housing
+
+17. Moving & Relocation
+   ID: living-moving-relocation
+   TYPE: service
+   CATEGORY: Living & Housing
+
+18. Cleaning
+   ID: living-cleaning
+   TYPE: service
+   CATEGORY: Living & Housing
+
+19. Repairs & Maintenance
+   ID: living-repairs-maintenance
+   TYPE: service
+   CATEGORY: Living & Housing
+
+20. Jobs
+   ID: work-jobs
+   TYPE: service
+   CATEGORY: Work & Economy
+
+21. Business
+   ID: work-business
+   TYPE: service
+   CATEGORY: Work & Economy
+
+22. Professional Services
+   ID: work-professional-services
+   TYPE: service
+   CATEGORY: Work & Economy
+
+23. Global Opportunities
+   ID: work-global-opportunities
+   TYPE: service
+   CATEGORY: Work & Economy
+
+24. Startups & Entrepreneurship
+   ID: work-startups-entrepreneurship
+   TYPE: service
+   CATEGORY: Work & Economy
+
+25. Finance
+   ID: work-finance
+   TYPE: service
+   CATEGORY: Work & Economy
+
+26. Payments
+   ID: work-payments
+   TYPE: service
+   CATEGORY: Work & Economy
+
+27. Banking & Financial Services
+   ID: work-banking-financial-services
+   TYPE: service
+   CATEGORY: Work & Economy
+
+28. Budget & Personal Finance
+   ID: work-budget-personal-finance
+   TYPE: service
+   CATEGORY: Work & Economy
+
+29. Gold & Metals
+   ID: work-gold-metals
+   TYPE: service
+   CATEGORY: Work & Economy
+
+30. Marketplace
+   ID: work-marketplace
+   TYPE: service
+   CATEGORY: Work & Economy
+
+31. Education & Scholarships
+   ID: education-education-scholarships
+   TYPE: service
+   CATEGORY: Education & Knowledge
+
+32. Knowledge & Learning
+   ID: education-knowledge-learning
+   TYPE: service
+   CATEGORY: Education & Knowledge
+
+33. Courses & Skills
+   ID: education-courses-skills
+   TYPE: service
+   CATEGORY: Education & Knowledge
+
+34. Research
+   ID: education-research
+   TYPE: service
+   CATEGORY: Education & Knowledge
+
+35. Technology
+   ID: education-technology
+   TYPE: service
+   CATEGORY: Education & Knowledge
+
+36. Books & Resources
+   ID: education-books-resources
+   TYPE: service
+   CATEGORY: Education & Knowledge
+
+37. Languages & Translation
+   ID: education-languages-translation
+   TYPE: service
+   CATEGORY: Education & Knowledge
+
+38. Health
+   ID: health-health
+   TYPE: service
+   CATEGORY: Health & Care
+
+39. Doctors
+   ID: health-doctors
+   TYPE: service
+   CATEGORY: Health & Care
+
+40. Nurses & Home Care
+   ID: health-nurses-home-care
+   TYPE: service
+   CATEGORY: Health & Care
+
+41. Medicines & Pharmacies
+   ID: health-medicines-pharmacies
+   TYPE: service
+   CATEGORY: Health & Care
+
+42. Mental Wellbeing
+   ID: health-mental-wellbeing
+   TYPE: service
+   CATEGORY: Health & Care
+
+43. Dental
+   ID: health-dental
+   TYPE: service
+   CATEGORY: Health & Care
+
+44. Vision
+   ID: health-vision
+   TYPE: service
+   CATEGORY: Health & Care
+
+45. Medical Services
+   ID: health-medical-services
+   TYPE: service
+   CATEGORY: Health & Care
+
+46. Safety & Emergency
+   ID: safety-safety-emergency
+   TYPE: service
+   CATEGORY: Safety & Assistance
+
+47. Emergency Assistance
+   ID: safety-emergency-assistance
+   TYPE: service
+   CATEGORY: Safety & Assistance
+
+48. Legal Services
+   ID: safety-legal-services
+   TYPE: service
+   CATEGORY: Safety & Assistance
+
+49. Government
+   ID: safety-government
+   TYPE: service
+   CATEGORY: Safety & Assistance
+
+50. Visas & Documents
+   ID: safety-visas-documents
+   TYPE: service
+   CATEGORY: Safety & Assistance
+
+51. Security & Privacy
+   ID: safety-security-privacy
+   TYPE: service
+   CATEGORY: Safety & Assistance
+
+52. Crisis & Disaster Assistance
+   ID: safety-crisis-disaster-assistance
+   TYPE: service
+   CATEGORY: Safety & Assistance
+
+53. Food & Restaurants
+   ID: food-food-restaurants
+   TYPE: service
+   CATEGORY: Food & Shopping
+
+54. Shopping
+   ID: food-shopping
+   TYPE: service
+   CATEGORY: Food & Shopping
+
+55. Groceries
+   ID: food-groceries
+   TYPE: service
+   CATEGORY: Food & Shopping
+
+56. Food Delivery
+   ID: food-food-delivery
+   TYPE: service
+   CATEGORY: Food & Shopping
+
+57. Fashion
+   ID: food-fashion
+   TYPE: service
+   CATEGORY: Food & Shopping
+
+58. Electronics
+   ID: food-electronics
+   TYPE: service
+   CATEGORY: Food & Shopping
+
+59. Home & Household
+   ID: food-home-household
+   TYPE: service
+   CATEGORY: Food & Shopping
+
+60. Baby & Children
+   ID: food-baby-children
+   TYPE: service
+   CATEGORY: Food & Shopping
+
+61. Beauty & Personal Care
+   ID: food-beauty-personal-care
+   TYPE: service
+   CATEGORY: Food & Shopping
+
+62. Delivery
+   ID: daily-delivery
+   TYPE: service
+   CATEGORY: Everyday Services
+
+63. Local Professionals
+   ID: daily-local-professionals
+   TYPE: service
+   CATEGORY: Everyday Services
+
+64. Creative Services
+   ID: daily-creative-services
+   TYPE: service
+   CATEGORY: Everyday Services
+
+65. Professional Services
+   ID: daily-professional-services
+   TYPE: service
+   CATEGORY: Everyday Services
+
+66. Cleaning
+   ID: daily-cleaning
+   TYPE: service
+   CATEGORY: Everyday Services
+
+67. Repairs
+   ID: daily-repairs
+   TYPE: service
+   CATEGORY: Everyday Services
+
+68. Moving
+   ID: daily-moving
+   TYPE: service
+   CATEGORY: Everyday Services
+
+69. Photography
+   ID: daily-photography
+   TYPE: service
+   CATEGORY: Everyday Services
+
+70. Printing & Documents
+   ID: daily-printing-documents
+   TYPE: service
+   CATEGORY: Everyday Services
+
+71. Technology
+   ID: technology-technology
+   TYPE: service
+   CATEGORY: Technology & Communications
+
+72. Telecommunications
+   ID: technology-telecommunications
+   TYPE: service
+   CATEGORY: Technology & Communications
+
+73. Internet
+   ID: technology-internet
+   TYPE: service
+   CATEGORY: Technology & Communications
+
+74. Cloud & Digital Services
+   ID: technology-cloud-digital-services
+   TYPE: service
+   CATEGORY: Technology & Communications
+
+75. Software & Tools
+   ID: technology-software-tools
+   TYPE: service
+   CATEGORY: Technology & Communications
+
+76. One World AI
+   ID: technology-one-world-ai
+   TYPE: service
+   CATEGORY: Technology & Communications
+
+77. Cybersecurity
+   ID: technology-cybersecurity
+   TYPE: service
+   CATEGORY: Technology & Communications
+
+78. Connectivity
+   ID: technology-connectivity
+   TYPE: service
+   CATEGORY: Technology & Communications
+
+79. Community
+   ID: community-community
+   TYPE: service
+   CATEGORY: Community & Family
+
+80. Family
+   ID: community-family
+   TYPE: service
+   CATEGORY: Community & Family
+
+81. Children
+   ID: community-children
+   TYPE: service
+   CATEGORY: Community & Family
+
+82. Elderly Care
+   ID: community-elderly-care
+   TYPE: service
+   CATEGORY: Community & Family
+
+83. Relationships & Social Life
+   ID: community-relationships-social-life
+   TYPE: service
+   CATEGORY: Community & Family
+
+84. Pets
+   ID: community-pets
+   TYPE: service
+   CATEGORY: Community & Family
+
+85. Sports & Fitness
+   ID: community-sports-fitness
+   TYPE: service
+   CATEGORY: Community & Family
+
+86. Entertainment
+   ID: entertainment-entertainment
+   TYPE: service
+   CATEGORY: Entertainment & Culture
+
+87. Movies & Media
+   ID: entertainment-movies-media
+   TYPE: service
+   CATEGORY: Entertainment & Culture
+
+88. Music
+   ID: entertainment-music
+   TYPE: service
+   CATEGORY: Entertainment & Culture
+
+89. Arts & Culture
+   ID: entertainment-arts-culture
+   TYPE: service
+   CATEGORY: Entertainment & Culture
+
+90. Gaming
+   ID: entertainment-gaming
+   TYPE: service
+   CATEGORY: Entertainment & Culture
+
+91. Events
+   ID: entertainment-events
+   TYPE: service
+   CATEGORY: Entertainment & Culture
+
+92. Sports
+   ID: entertainment-sports
+   TYPE: service
+   CATEGORY: Entertainment & Culture
+
+93. Leisure & Activities
+   ID: entertainment-leisure-activities
+   TYPE: service
+   CATEGORY: Entertainment & Culture
+
+94. Environment
+   ID: environment-environment
+   TYPE: service
+   CATEGORY: Environment & World
+
+95. Recycling
+   ID: environment-recycling
+   TYPE: service
+   CATEGORY: Environment & World
+
+96. Sustainability
+   ID: environment-sustainability
+   TYPE: service
+   CATEGORY: Environment & World
+
+97. Nature
+   ID: environment-nature
+   TYPE: service
+   CATEGORY: Environment & World
+
+98. Clean Energy
+   ID: environment-clean-energy
+   TYPE: service
+   CATEGORY: Environment & World
+
+99. Agriculture & Food Systems
+   ID: environment-agriculture-food-systems
+   TYPE: service
+   CATEGORY: Environment & World
+
+100. Animals & Wildlife
+   ID: environment-animals-wildlife
+   TYPE: service
+   CATEGORY: Environment & World
+
+101. Countries & Languages
+   ID: global-countries-languages
+   TYPE: service
+   CATEGORY: Global Services
+
+102. Nearby
+   ID: global-nearby
+   TYPE: service
+   CATEGORY: Global Services
+
+103. Global Opportunities
+   ID: global-global-opportunities
+   TYPE: service
+   CATEGORY: Global Services
+
+104. Translation
+   ID: global-translation
+   TYPE: service
+   CATEGORY: Global Services
+
+105. Currency & Exchange
+   ID: global-currency-exchange
+   TYPE: service
+   CATEGORY: Global Services
+
+106. Time Zones
+   ID: global-time-zones
+   TYPE: service
+   CATEGORY: Global Services
+
+107. Weather
+   ID: global-weather
+   TYPE: service
+   CATEGORY: Global Services
+
+108. Maps & Locations
+   ID: global-maps-locations
+   TYPE: service
+   CATEGORY: Global Services
+
+109. Information
+   ID: global-information
+   TYPE: service
+   CATEGORY: Global Services
+
+110. News
+   ID: global-news
+   TYPE: service
+   CATEGORY: Global Services
+

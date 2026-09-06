@@ -1,0 +1,15 @@
+node_modules/
+backend.log
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+backup-*/
+
+backup-product-server-*/
+backup-product-server-*.js
+
+.recovery/
+*.key
+*.pem

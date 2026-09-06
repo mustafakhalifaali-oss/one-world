@@ -1,0 +1,197 @@
+.ow-flight-search {
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 18px;
+  background: rgba(255,255,255,.035);
+}
+
+.ow-flight-search-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 10px;
+}
+
+.ow-flight-search input,
+.ow-flight-search select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border-radius: 11px;
+  border: 1px solid rgba(255,255,255,.1);
+  background: rgba(3,18,36,.9);
+  color: #fff;
+  font: inherit;
+}
+
+.ow-flight-search button {
+  border: 0;
+  border-radius: 11px;
+  padding: 12px;
+  background: #1b78bd;
+  color: #fff;
+  font-weight: 700;
+}
+
+.ow-flight-summary {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0 10px;
+}
+
+.ow-flight-summary strong,
+.ow-flight-summary span {
+  display: block;
+}
+
+.ow-flight-summary span {
+  margin-top: 3px;
+  opacity: .6;
+  font-size: 11px;
+}
+
+.ow-flight-list {
+  display: grid;
+  gap: 12px;
+}
+
+.ow-flight-card {
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,.09);
+  background:
+    linear-gradient(
+      145deg,
+      rgba(17,42,64,.86),
+      rgba(5,18,33,.96)
+    );
+}
+
+.ow-flight-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.ow-flight-airline {
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.ow-flight-price {
+  font-size: 22px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.ow-flight-badge {
+  display: inline-block;
+  margin-top: 7px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: rgba(72,193,116,.15);
+  font-size: 10px;
+}
+
+.ow-flight-route {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.ow-flight-segment {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 9px;
+  align-items: center;
+}
+
+.ow-flight-time span,
+.ow-flight-line span {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  opacity: .63;
+}
+
+.ow-flight-line {
+  text-align: center;
+}
+
+.ow-flight-line i {
+  display: block;
+  height: 1px;
+  margin-top: 6px;
+  background: rgba(255,255,255,.16);
+}
+
+.ow-flight-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.ow-flight-meta span {
+  padding: 6px 9px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.05);
+  font-size: 10px;
+  opacity: .72;
+}
+
+.ow-flight-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.ow-flight-select,
+.ow-flight-view {
+  border: 0;
+  border-radius: 11px;
+  padding: 11px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ow-flight-select {
+  background: #1b78bd;
+  color: #fff;
+}
+
+.ow-flight-view {
+  background: rgba(255,255,255,.07);
+  color: #fff;
+}
+
+.ow-flight-loading,
+.ow-flight-empty,
+.ow-flight-error {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.07);
+}
+
+@media (max-width: 600px) {
+  .ow-flight-search-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ow-flight-segment {
+    grid-template-columns: 1fr;
+  }
+
+  .ow-flight-line {
+    text-align: left;
+  }
+
+  .ow-flight-actions {
+    grid-template-columns: 1fr;
+  }
+}

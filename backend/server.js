@@ -22,6 +22,7 @@ const { searchRoute, officialRoute } = require('./routes/search');
 const { platformRoute } = require('./routes/platform');
 const { imagesRoute } = require('./routes/images');
 const { serviceActionsRoute } = require('./routes/service-actions');
+const { all285OperationalRoute } = require('./routes/all-285-operational');
 const { providerStatusRoute } = require('./routes/provider-status');
 const { coverageRoute: providerCoverageRoute } = require('./routes/provider-coverage');
 const { providerExecutionRoute } = require('./routes/provider-execution');
@@ -37,6 +38,9 @@ const { providerDashboardRoute } = require('./routes/provider-dashboard');
 const { readinessRoute } = require('./routes/readiness');
 const { providerConnectivityRoute } = require('./routes/provider-connectivity');
 const { contractsRoute } = require('./routes/contracts');
+const { financeRoute } = require('./routes/finance');
+const { aiRoute } = require('./routes/ai');
+const { supportRoute } = require('./routes/support');
 const { runtimeRoute } = require('./routes/service-runtime');
 const { v1Route } = require('./routes/v1');
 const {
@@ -209,7 +213,7 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
-  const handledProviderActivationImpact = providerActivationImpactRoute(req, res);
+  const handledProviderActivationImpact = await providerActivationImpactRoute(req, res);
 
   if (handledProviderActivationImpact !== false) {
     return handledProviderActivationImpact;
@@ -261,6 +265,24 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
+
+  const handledFinance = await financeRoute(req, res);
+
+  if (handledFinance !== false) {
+    return;
+  }
+
+  const handledAi = await aiRoute(req, res);
+
+  if (handledAi !== false) {
+    return;
+  }
+
+  const handledSupport = await supportRoute(req, res);
+
+  if (handledSupport !== false) {
+    return;
+  }
 
   const handledBusiness = await businessRoute(req, res);
 
@@ -326,6 +348,11 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
+  const handledAll285Operational = await all285OperationalRoute(req, res);
+  if (handledAll285Operational !== false) {
+    return handledAll285Operational;
+  }
+
   const handledServiceActions = await serviceActionsRoute(req, res);
 
   if (handledServiceActions !== false) {
@@ -379,7 +406,7 @@ server.requestTimeout = 15000;
 installProcessErrorHandlers(console);
 installGracefulShutdown(server, { logger: console });
 
-server.listen(PORT, () => {
+server.listen(PORT, '0.0.0.0', () => {
   console.log(JSON.stringify({
     event: 'server_started',
     url: `http://127.0.0.1:${PORT}`,

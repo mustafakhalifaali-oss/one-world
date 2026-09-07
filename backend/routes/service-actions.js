@@ -56,6 +56,13 @@ async function serviceActionsRoute(req, res) {
   const limit = Number(url.searchParams.get('limit') || 10);
   const offset = Number(url.searchParams.get('offset') || 0);
   const cursor = url.searchParams.get('cursor') || '';
+    const departureId = url.searchParams.get('departure_id') || '';
+    const arrivalId = url.searchParams.get('arrival_id') || '';
+    const outboundDate = url.searchParams.get('outbound_date') || '';
+    const returnDate = url.searchParams.get('return_date') || '';
+    const flightType = url.searchParams.get('type') || '2';
+    const travelClass = url.searchParams.get('travel_class') || '1';
+    const currency = url.searchParams.get('currency') || 'USD';
 
   try {
     if (service === 'work-jobs') {
@@ -245,7 +252,14 @@ async function serviceActionsRoute(req, res) {
       country: url.searchParams.get('country') || '',
       lang,
       limit,
-      offset
+      offset,
+      departureId,
+      arrivalId,
+      outboundDate,
+      returnDate,
+      flightType,
+      travelClass,
+      currency
     });
     if (familyResult) {
       return json(res, 200, { service, ...familyResult });

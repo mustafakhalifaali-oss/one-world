@@ -12,6 +12,7 @@ const { latestRates } = require('./frankfurter');
 const { forecast } = require('./open-meteo');
 const { searchJobs } = require('./serpapi-jobs');
 const { searchHotels } = require('./serpapi-hotels');
+const { searchFlights } = require('./serpapi-flights');
 const { searchScholarships } = require('./scholarshipapi');
 const { indicator } = require('./worldbank');
 
@@ -48,7 +49,22 @@ function familyForService(service) {
   return 'web';
 }
 
-async function routeByFamily({ service, query = '', location = '', country = '', lang = 'en', limit = 10, offset = 0 }) {
+async function routeByFamily({
+  service,
+  query = '',
+  location = '',
+  country = '',
+  lang = 'en',
+  limit = 10,
+  offset = 0,
+  departureId = '',
+  arrivalId = '',
+  outboundDate = '',
+  returnDate = '',
+  flightType = '2',
+  travelClass = '1',
+  currency = 'USD'
+}) {
   const family = familyForService(service);
   const lim = limitOf(limit);
   const q = buildQuery(service, query, location);
@@ -90,6 +106,27 @@ async function routeByFamily({ service, query = '', location = '', country = '',
       cursor: ''
     });
     return { family: 'travel', capability: 'LIVE_SEARCH', provider: 'serpapi_google_hotels', ...data };
+  }
+
+  if (service === 'travel-flights') {
+    const data = await searchFlights({
+      departureId,
+      arrivalId,
+      outboundDate,
+      returnDate,
+      type: flightType,
+      travelClass,
+      currency,
+      languageCode: lang,
+      countryCode: text(country).toLowerCase()
+    });
+
+    return {
+      family: 'travel',
+      capability: 'LIVE_FLIGHT_SEARCH',
+      provider: 'serpapi_google_flights',
+      ...data
+    };
   }
   if (service === 'education-education-scholarships') {
     const data = await searchScholarships({ query, university: '', status: 'open', limit: lim });

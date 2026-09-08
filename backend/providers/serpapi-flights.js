@@ -1,5 +1,7 @@
 'use strict';
 
+const { normalizeCountryCode } = require('../utils/country-normalizer');
+
 const { requestJSON } = require('./http');
 
 async function searchFlights(options = {}) {
@@ -22,7 +24,7 @@ async function searchFlights(options = {}) {
   const travelClass = String(options.travelClass || '1').trim();
   const currency = String(options.currency || 'USD').trim();
   const languageCode = String(options.languageCode || 'en').trim();
-  const countryCode = String(options.countryCode || '').trim();
+  const countryCode = normalizeCountryCode(options.countryCode);
 
   if (!departureId || !arrivalId) {
     return {
@@ -64,7 +66,7 @@ async function searchFlights(options = {}) {
   });
 
   if (returnDate && type === '1') params.set('return_date', returnDate);
-  if (countryCode) params.set('gl', countryCode.toLowerCase());
+  if (countryCode) params.set('gl', countryCode);
 
   const data = await requestJSON(
     `https://serpapi.com/search.json?${params.toString()}`,

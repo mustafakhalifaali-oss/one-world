@@ -1,0 +1,12 @@
+{
+  "artifact":"ONE_WORLD_WORK_ECONOMY_APPLICATION_WORKSPACE_WAVE11",
+  "version":"V1",
+  "date":"2026-09-10",
+  "canonicalServices":44,
+  "numericCeiling":null,
+  "capabilities":["JOB_TARGET_WORKSPACE","CV_VARIANT","COVER_LETTER","APPLICATION_CHECKLIST","APPLICATION_TRACKING","INTERVIEW_PREPARATION","APPLICATION_ANALYTICS"],
+  "workflow":["SELECT_JOB","ANALYZE_REQUIREMENTS","SELECT_EVIDENCE","BUILD_CV_VARIANT","BUILD_COVER_LETTER","CHECK_READINESS","SAVE_APPLICATION","TRACK_STATUS","PREPARE_INTERVIEW","RECORD_OUTCOME"],
+  "researchBasis":["Europass profile/CV/cover-letter/application management","ESCO skills and occupation relationships","USAJOBS public job search API and announcement data"],
+  "safety":{"automaticSubmission":false,"fabrication":false,"userConfirmationRequired":true,"sourcePreservation":true},
+  "status":"STRUCTURED_RUNTIME_BASELINE_REQUIRES_INTEGRATION_AND_PROVIDER_VALIDATION"
+}

@@ -1,4 +1,4 @@
-const { read, write, id } = require('../core/repository');
+const { read, append, id } = require('../core/repository');
 const { currentUser } = require('../core/auth');
 
 function json(res, status, data) {
@@ -84,7 +84,6 @@ async function supportRoute(req, res) {
       const name = String(payload.name || '').trim().slice(0, 120);
       const email = String(payload.email || '').trim().slice(0, 160);
       if (!message) return json(res, 400, { error: 'message is required' });
-      const rows = await read('support_tickets', []);
       const ticket = {
         id: id('sup'),
         userId: user?.id || null,
@@ -96,8 +95,7 @@ async function supportRoute(req, res) {
         status: 'open',
         createdAt: new Date().toISOString()
       };
-      rows.push(ticket);
-      await write('support_tickets', rows);
+      await append('support_tickets', ticket);
       return json(res, 201, { status: 'received', ticketId: ticket.id });
     } catch (error) {
       return json(res, 400, { error: error.message || 'contact request failed' });
@@ -116,7 +114,6 @@ async function supportRoute(req, res) {
       const message = String(payload.message || '').trim();
       if (!message) return json(res, 400, { error: 'message is required' });
       const type = path.endsWith('complaints') ? 'complaint' : path.endsWith('reports') ? 'report' : 'dispute';
-      const rows = await read('support_tickets', []);
       const ticket = {
         id: id(type.slice(0, 3)),
         userId: user.id,
@@ -127,8 +124,7 @@ async function supportRoute(req, res) {
         status: 'open',
         createdAt: new Date().toISOString()
       };
-      rows.push(ticket);
-      await write('support_tickets', rows);
+      await append('support_tickets', ticket);
       return json(res, 201, { status: 'received', ticketId: ticket.id, type });
     } catch (error) {
       return json(res, 400, { error: error.message || 'submission failed' });

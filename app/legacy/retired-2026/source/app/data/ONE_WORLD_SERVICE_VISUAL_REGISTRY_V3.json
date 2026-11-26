@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "travel-travel",
+    "name": "Travel",
+    "title": "Travel",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-travel-travel-001.svg",
+    "type": "travel"
+  },
+  {
+    "id": "travel-flights",
+    "name": "Flights",
+    "title": "Flights",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-flights-flights-002.svg",
+    "type": "flight"
+  },
+  {
+    "id": "travel-hotels",
+    "name": "Hotels",
+    "title": "Hotels",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-hotels-hotels-003.svg",
+    "type": "hotel"
+  },
+  {
+    "id": "travel-hospitality",
+    "name": "Hospitality",
+    "title": "Hospitality",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-hospitality-hospitality-004.svg",
+    "type": "hotel"
+  },
+  {
+    "id": "travel-transport-trips",
+    "name": "Transport & Trips",
+    "title": "Transport & Trips",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-transport-trips-transport-trips-005.svg",
+    "type": "travel"
+  },
+  {
+    "id": "travel-transportation",
+    "name": "Transportation",
+    "title": "Transportation",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-transportation-transportation-006.svg",
+    "type": "travel"
+  },
+  {
+    "id": "travel-relocation",
+    "name": "Relocation",
+    "title": "Relocation",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-relocation-relocation-007.svg",
+    "type": "travel"
+  },
+  {
+    "id": "travel-destinations-places",
+    "name": "Destinations & Places",
+    "title": "Destinations & Places",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-destinations-places-destinations-places-008.svg",
+    "type": "travel"
+  },
+  {
+    "id": "travel-visas-immigration",
+    "name": "Visas & Immigration",
+    "title": "Visas & Immigration",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-visas-immigration-visas-immigration-009.svg",
+    "type": "travel"
+  },
+  {
+    "id": "travel-parking",
+    "name": "Parking",
+    "title": "Parking",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-parking-parking-010.svg",
+    "type": "travel"
+  },
+  {
+    "id": "travel-local-transport",
+    "name": "Local Transport",
+    "title": "Local Transport",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/travel-local-transport-local-transport-011.svg",
+    "type": "travel"
+  },
+  {
+    "id": "living-real-estate",
+    "name": "Real Estate",
+    "title": "Real Estate",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/living-real-estate-real-estate-012.svg",
+    "type": "home"
+  },
+  {
+    "id": "living-rent-buy",
+    "name": "Rent & Buy",
+    "title": "Rent & Buy",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/living-rent-buy-rent-buy-013.svg",
+    "type": "home"
+  },
+  {
+    "id": "living-home-services",
+    "name": "Home Services",
+    "title": "Home Services",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/living-home-services-home-services-014.svg",
+    "type": "home"
+  },
+  {
+    "id": "living-local-professionals",
+    "name": "Local Professionals",
+    "title": "Local Professionals",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/living-local-professionals-local-professionals-015.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "living-utilities",
+    "name": "Utilities",
+    "title": "Utilities",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/living-utilities-utilities-016.svg",
+    "type": "home"
+  },
+  {
+    "id": "living-moving-relocation",
+    "name": "Moving & Relocation",
+    "title": "Moving & Relocation",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/living-moving-relocation-moving-relocation-017.svg",
+    "type": "travel"
+  },
+  {
+    "id": "living-cleaning",
+    "name": "Cleaning",
+    "title": "Cleaning",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/living-cleaning-cleaning-018.svg",
+    "type": "home"
+  },
+  {
+    "id": "living-repairs-maintenance",
+    "name": "Repairs & Maintenance",
+    "title": "Repairs & Maintenance",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/living-repairs-maintenance-repairs-maintenance-019.svg",
+    "type": "home"
+  },
+  {
+    "id": "work-jobs",
+    "name": "Jobs",
+    "title": "Jobs",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-jobs-jobs-020.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-business",
+    "name": "Business",
+    "title": "Business",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-business-business-021.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-professional-services",
+    "name": "Professional Services",
+    "title": "Professional Services",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-professional-services-professional-services-022.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-global-opportunities",
+    "name": "Global Opportunities",
+    "title": "Global Opportunities",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-global-opportunities-global-opportunities-023.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-startups-entrepreneurship",
+    "name": "Startups & Entrepreneurship",
+    "title": "Startups & Entrepreneurship",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-startups-entrepreneurship-startups-entrepreneurship-024.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-finance",
+    "name": "Finance",
+    "title": "Finance",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-finance-finance-025.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-payments",
+    "name": "Payments",
+    "title": "Payments",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-payments-payments-026.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-banking-financial-services",
+    "name": "Banking & Financial Services",
+    "title": "Banking & Financial Services",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-banking-financial-services-banking-financial-services-027.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-budget-personal-finance",
+    "name": "Budget & Personal Finance",
+    "title": "Budget & Personal Finance",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-budget-personal-finance-budget-personal-finance-028.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-gold-metals",
+    "name": "Gold & Metals",
+    "title": "Gold & Metals",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-gold-metals-gold-metals-029.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "work-marketplace",
+    "name": "Marketplace",
+    "title": "Marketplace",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/work-marketplace-marketplace-030.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "education-education-scholarships",
+    "name": "Education & Scholarships",
+    "title": "Education & Scholarships",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/education-education-scholarships-education-scholarships-031.svg",
+    "type": "education"
+  },
+  {
+    "id": "education-knowledge-learning",
+    "name": "Knowledge & Learning",
+    "title": "Knowledge & Learning",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/education-knowledge-learning-knowledge-learning-032.svg",
+    "type": "education"
+  },
+  {
+    "id": "education-courses-skills",
+    "name": "Courses & Skills",
+    "title": "Courses & Skills",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/education-courses-skills-courses-skills-033.svg",
+    "type": "education"
+  },
+  {
+    "id": "education-research",
+    "name": "Research",
+    "title": "Research",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/education-research-research-034.svg",
+    "type": "education"
+  },
+  {
+    "id": "education-technology",
+    "name": "Technology",
+    "title": "Technology",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/education-technology-technology-035.svg",
+    "type": "education"
+  },
+  {
+    "id": "education-books-resources",
+    "name": "Books & Resources",
+    "title": "Books & Resources",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/education-books-resources-books-resources-036.svg",
+    "type": "education"
+  },
+  {
+    "id": "education-languages-translation",
+    "name": "Languages & Translation",
+    "title": "Languages & Translation",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/education-languages-translation-languages-translation-037.svg",
+    "type": "education"
+  },
+  {
+    "id": "health-health",
+    "name": "Health",
+    "title": "Health",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/health-health-health-038.svg",
+    "type": "health"
+  },
+  {
+    "id": "health-doctors",
+    "name": "Doctors",
+    "title": "Doctors",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/health-doctors-doctors-039.svg",
+    "type": "health"
+  },
+  {
+    "id": "health-nurses-home-care",
+    "name": "Nurses & Home Care",
+    "title": "Nurses & Home Care",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/health-nurses-home-care-nurses-home-care-040.svg",
+    "type": "health"
+  },
+  {
+    "id": "health-medicines-pharmacies",
+    "name": "Medicines & Pharmacies",
+    "title": "Medicines & Pharmacies",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/health-medicines-pharmacies-medicines-pharmacies-041.svg",
+    "type": "health"
+  },
+  {
+    "id": "health-mental-wellbeing",
+    "name": "Mental Wellbeing",
+    "title": "Mental Wellbeing",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/health-mental-wellbeing-mental-wellbeing-042.svg",
+    "type": "health"
+  },
+  {
+    "id": "health-dental",
+    "name": "Dental",
+    "title": "Dental",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/health-dental-dental-043.svg",
+    "type": "health"
+  },
+  {
+    "id": "health-vision",
+    "name": "Vision",
+    "title": "Vision",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/health-vision-vision-044.svg",
+    "type": "health"
+  },
+  {
+    "id": "health-medical-services",
+    "name": "Medical Services",
+    "title": "Medical Services",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/health-medical-services-medical-services-045.svg",
+    "type": "health"
+  },
+  {
+    "id": "safety-safety-emergency",
+    "name": "Safety & Emergency",
+    "title": "Safety & Emergency",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/safety-safety-emergency-safety-emergency-046.svg",
+    "type": "safety"
+  },
+  {
+    "id": "safety-emergency-assistance",
+    "name": "Emergency Assistance",
+    "title": "Emergency Assistance",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/safety-emergency-assistance-emergency-assistance-047.svg",
+    "type": "safety"
+  },
+  {
+    "id": "safety-legal-services",
+    "name": "Legal Services",
+    "title": "Legal Services",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/safety-legal-services-legal-services-048.svg",
+    "type": "safety"
+  },
+  {
+    "id": "safety-government",
+    "name": "Government",
+    "title": "Government",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/safety-government-government-049.svg",
+    "type": "safety"
+  },
+  {
+    "id": "safety-visas-documents",
+    "name": "Visas & Documents",
+    "title": "Visas & Documents",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/safety-visas-documents-visas-documents-050.svg",
+    "type": "travel"
+  },
+  {
+    "id": "safety-security-privacy",
+    "name": "Security & Privacy",
+    "title": "Security & Privacy",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/safety-security-privacy-security-privacy-051.svg",
+    "type": "safety"
+  },
+  {
+    "id": "safety-crisis-disaster-assistance",
+    "name": "Crisis & Disaster Assistance",
+    "title": "Crisis & Disaster Assistance",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/safety-crisis-disaster-assistance-crisis-disaster-assistance-052.svg",
+    "type": "safety"
+  },
+  {
+    "id": "food-food-restaurants",
+    "name": "Food & Restaurants",
+    "title": "Food & Restaurants",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/food-food-restaurants-food-restaurants-053.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "food-shopping",
+    "name": "Shopping",
+    "title": "Shopping",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/food-shopping-shopping-054.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "food-groceries",
+    "name": "Groceries",
+    "title": "Groceries",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/food-groceries-groceries-055.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "food-food-delivery",
+    "name": "Food Delivery",
+    "title": "Food Delivery",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/food-food-delivery-food-delivery-056.svg",
+    "type": "delivery"
+  },
+  {
+    "id": "food-fashion",
+    "name": "Fashion",
+    "title": "Fashion",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/food-fashion-fashion-057.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "food-electronics",
+    "name": "Electronics",
+    "title": "Electronics",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/food-electronics-electronics-058.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "food-home-household",
+    "name": "Home & Household",
+    "title": "Home & Household",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/food-home-household-home-household-059.svg",
+    "type": "home"
+  },
+  {
+    "id": "food-baby-children",
+    "name": "Baby & Children",
+    "title": "Baby & Children",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/food-baby-children-baby-children-060.svg",
+    "type": "family"
+  },
+  {
+    "id": "food-beauty-personal-care",
+    "name": "Beauty & Personal Care",
+    "title": "Beauty & Personal Care",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/food-beauty-personal-care-beauty-personal-care-061.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "daily-delivery",
+    "name": "Delivery",
+    "title": "Delivery",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/daily-delivery-delivery-062.svg",
+    "type": "delivery"
+  },
+  {
+    "id": "daily-local-professionals",
+    "name": "Local Professionals",
+    "title": "Local Professionals",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/daily-local-professionals-local-professionals-063.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "daily-creative-services",
+    "name": "Creative Services",
+    "title": "Creative Services",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/daily-creative-services-creative-services-064.svg",
+    "type": "technology"
+  },
+  {
+    "id": "daily-professional-services",
+    "name": "Professional Services",
+    "title": "Professional Services",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/daily-professional-services-professional-services-065.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "daily-cleaning",
+    "name": "Cleaning",
+    "title": "Cleaning",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/daily-cleaning-cleaning-066.svg",
+    "type": "technology"
+  },
+  {
+    "id": "daily-repairs",
+    "name": "Repairs",
+    "title": "Repairs",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/daily-repairs-repairs-067.svg",
+    "type": "technology"
+  },
+  {
+    "id": "daily-moving",
+    "name": "Moving",
+    "title": "Moving",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/daily-moving-moving-068.svg",
+    "type": "technology"
+  },
+  {
+    "id": "daily-photography",
+    "name": "Photography",
+    "title": "Photography",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/daily-photography-photography-069.svg",
+    "type": "technology"
+  },
+  {
+    "id": "daily-printing-documents",
+    "name": "Printing & Documents",
+    "title": "Printing & Documents",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/daily-printing-documents-printing-documents-070.svg",
+    "type": "technology"
+  },
+  {
+    "id": "technology-technology",
+    "name": "Technology",
+    "title": "Technology",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/technology-technology-technology-071.svg",
+    "type": "technology"
+  },
+  {
+    "id": "technology-telecommunications",
+    "name": "Telecommunications",
+    "title": "Telecommunications",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/technology-telecommunications-telecommunications-072.svg",
+    "type": "telecom"
+  },
+  {
+    "id": "technology-internet",
+    "name": "Internet",
+    "title": "Internet",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/technology-internet-internet-073.svg",
+    "type": "telecom"
+  },
+  {
+    "id": "technology-cloud-digital-services",
+    "name": "Cloud & Digital Services",
+    "title": "Cloud & Digital Services",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/technology-cloud-digital-services-cloud-digital-services-074.svg",
+    "type": "technology"
+  },
+  {
+    "id": "technology-software-tools",
+    "name": "Software & Tools",
+    "title": "Software & Tools",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/technology-software-tools-software-tools-075.svg",
+    "type": "technology"
+  },
+  {
+    "id": "technology-one-world-ai",
+    "name": "One World AI",
+    "title": "One World AI",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/technology-one-world-ai-one-world-ai-076.svg",
+    "type": "technology"
+  },
+  {
+    "id": "technology-cybersecurity",
+    "name": "Cybersecurity",
+    "title": "Cybersecurity",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/technology-cybersecurity-cybersecurity-077.svg",
+    "type": "technology"
+  },
+  {
+    "id": "technology-connectivity",
+    "name": "Connectivity",
+    "title": "Connectivity",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/technology-connectivity-connectivity-078.svg",
+    "type": "technology"
+  },
+  {
+    "id": "community-community",
+    "name": "Community",
+    "title": "Community",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/community-community-community-079.svg",
+    "type": "family"
+  },
+  {
+    "id": "community-family",
+    "name": "Family",
+    "title": "Family",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/community-family-family-080.svg",
+    "type": "family"
+  },
+  {
+    "id": "community-children",
+    "name": "Children",
+    "title": "Children",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/community-children-children-081.svg",
+    "type": "family"
+  },
+  {
+    "id": "community-elderly-care",
+    "name": "Elderly Care",
+    "title": "Elderly Care",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/community-elderly-care-elderly-care-082.svg",
+    "type": "family"
+  },
+  {
+    "id": "community-relationships-social-life",
+    "name": "Relationships & Social Life",
+    "title": "Relationships & Social Life",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/community-relationships-social-life-relationships-social-life-083.svg",
+    "type": "family"
+  },
+  {
+    "id": "community-pets",
+    "name": "Pets",
+    "title": "Pets",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/community-pets-pets-084.svg",
+    "type": "family"
+  },
+  {
+    "id": "community-sports-fitness",
+    "name": "Sports & Fitness",
+    "title": "Sports & Fitness",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/community-sports-fitness-sports-fitness-085.svg",
+    "type": "family"
+  },
+  {
+    "id": "entertainment-entertainment",
+    "name": "Entertainment",
+    "title": "Entertainment",
+    "category": "Entertainment & Culture",
+    "visual": "/assets/service-images-v3/entertainment-entertainment-entertainment-086.svg",
+    "type": "technology"
+  },
+  {
+    "id": "entertainment-movies-media",
+    "name": "Movies & Media",
+    "title": "Movies & Media",
+    "category": "Entertainment & Culture",
+    "visual": "/assets/service-images-v3/entertainment-movies-media-movies-media-087.svg",
+    "type": "technology"
+  },
+  {
+    "id": "entertainment-music",
+    "name": "Music",
+    "title": "Music",
+    "category": "Entertainment & Culture",
+    "visual": "/assets/service-images-v3/entertainment-music-music-088.svg",
+    "type": "technology"
+  },
+  {
+    "id": "entertainment-arts-culture",
+    "name": "Arts & Culture",
+    "title": "Arts & Culture",
+    "category": "Entertainment & Culture",
+    "visual": "/assets/service-images-v3/entertainment-arts-culture-arts-culture-089.svg",
+    "type": "technology"
+  },
+  {
+    "id": "entertainment-gaming",
+    "name": "Gaming",
+    "title": "Gaming",
+    "category": "Entertainment & Culture",
+    "visual": "/assets/service-images-v3/entertainment-gaming-gaming-090.svg",
+    "type": "technology"
+  },
+  {
+    "id": "entertainment-events",
+    "name": "Events",
+    "title": "Events",
+    "category": "Entertainment & Culture",
+    "visual": "/assets/service-images-v3/entertainment-events-events-091.svg",
+    "type": "technology"
+  },
+  {
+    "id": "entertainment-sports",
+    "name": "Sports",
+    "title": "Sports",
+    "category": "Entertainment & Culture",
+    "visual": "/assets/service-images-v3/entertainment-sports-sports-092.svg",
+    "type": "technology"
+  },
+  {
+    "id": "entertainment-leisure-activities",
+    "name": "Leisure & Activities",
+    "title": "Leisure & Activities",
+    "category": "Entertainment & Culture",
+    "visual": "/assets/service-images-v3/entertainment-leisure-activities-leisure-activities-093.svg",
+    "type": "technology"
+  },
+  {
+    "id": "environment-environment",
+    "name": "Environment",
+    "title": "Environment",
+    "category": "Environment & World",
+    "visual": "/assets/service-images-v3/environment-environment-environment-094.svg",
+    "type": "environment"
+  },
+  {
+    "id": "environment-recycling",
+    "name": "Recycling",
+    "title": "Recycling",
+    "category": "Environment & World",
+    "visual": "/assets/service-images-v3/environment-recycling-recycling-095.svg",
+    "type": "environment"
+  },
+  {
+    "id": "environment-sustainability",
+    "name": "Sustainability",
+    "title": "Sustainability",
+    "category": "Environment & World",
+    "visual": "/assets/service-images-v3/environment-sustainability-sustainability-096.svg",
+    "type": "technology"
+  },
+  {
+    "id": "environment-nature",
+    "name": "Nature",
+    "title": "Nature",
+    "category": "Environment & World",
+    "visual": "/assets/service-images-v3/environment-nature-nature-097.svg",
+    "type": "environment"
+  },
+  {
+    "id": "environment-clean-energy",
+    "name": "Clean Energy",
+    "title": "Clean Energy",
+    "category": "Environment & World",
+    "visual": "/assets/service-images-v3/environment-clean-energy-clean-energy-098.svg",
+    "type": "environment"
+  },
+  {
+    "id": "environment-agriculture-food-systems",
+    "name": "Agriculture & Food Systems",
+    "title": "Agriculture & Food Systems",
+    "category": "Environment & World",
+    "visual": "/assets/service-images-v3/environment-agriculture-food-systems-agriculture-food-systems-099.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "environment-animals-wildlife",
+    "name": "Animals & Wildlife",
+    "title": "Animals & Wildlife",
+    "category": "Environment & World",
+    "visual": "/assets/service-images-v3/environment-animals-wildlife-animals-wildlife-100.svg",
+    "type": "environment"
+  },
+  {
+    "id": "global-countries-languages",
+    "name": "Countries & Languages",
+    "title": "Countries & Languages",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-countries-languages-countries-languages-101.svg",
+    "type": "global"
+  },
+  {
+    "id": "global-nearby",
+    "name": "Nearby",
+    "title": "Nearby",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-nearby-nearby-102.svg",
+    "type": "global"
+  },
+  {
+    "id": "global-global-opportunities",
+    "name": "Global Opportunities",
+    "title": "Global Opportunities",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-global-opportunities-global-opportunities-103.svg",
+    "type": "global"
+  },
+  {
+    "id": "global-translation",
+    "name": "Translation",
+    "title": "Translation",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-translation-translation-104.svg",
+    "type": "global"
+  },
+  {
+    "id": "global-currency-exchange",
+    "name": "Currency & Exchange",
+    "title": "Currency & Exchange",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-currency-exchange-currency-exchange-105.svg",
+    "type": "money"
+  },
+  {
+    "id": "global-time-zones",
+    "name": "Time Zones",
+    "title": "Time Zones",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-time-zones-time-zones-106.svg",
+    "type": "global"
+  },
+  {
+    "id": "global-weather",
+    "name": "Weather",
+    "title": "Weather",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-weather-weather-107.svg",
+    "type": "global"
+  },
+  {
+    "id": "global-maps-locations",
+    "name": "Maps & Locations",
+    "title": "Maps & Locations",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-maps-locations-maps-locations-108.svg",
+    "type": "global"
+  },
+  {
+    "id": "global-information",
+    "name": "Information",
+    "title": "Information",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-information-information-109.svg",
+    "type": "global"
+  },
+  {
+    "id": "global-news",
+    "name": "News",
+    "title": "News",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/global-news-news-110.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-user-dashboard",
+    "name": "User Dashboard",
+    "title": "User Dashboard",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-user-dashboard-user-dashboard-111.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-personal-profile",
+    "name": "Personal Profile",
+    "title": "Personal Profile",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-personal-profile-personal-profile-112.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-saved-services",
+    "name": "Saved Services",
+    "title": "Saved Services",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-saved-services-saved-services-113.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-favorites",
+    "name": "Favorites",
+    "title": "Favorites",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-favorites-favorites-114.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-history",
+    "name": "History",
+    "title": "History",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-history-history-115.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-recent-activity",
+    "name": "Recent Activity",
+    "title": "Recent Activity",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-recent-activity-recent-activity-116.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-personalized-recommendations",
+    "name": "Personalized Recommendations",
+    "title": "Personalized Recommendations",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-personalized-recommendations-personalized-recommendations-117.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-my-documents",
+    "name": "My Documents",
+    "title": "My Documents",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-my-documents-my-documents-118.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-my-addresses",
+    "name": "My Addresses",
+    "title": "My Addresses",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-my-addresses-my-addresses-119.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-my-trips",
+    "name": "My Trips",
+    "title": "My Trips",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/exp-my-trips-my-trips-120.svg",
+    "type": "travel"
+  },
+  {
+    "id": "exp-my-applications",
+    "name": "My Applications",
+    "title": "My Applications",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/exp-my-applications-my-applications-121.svg",
+    "type": "education"
+  },
+  {
+    "id": "exp-my-orders",
+    "name": "My Orders",
+    "title": "My Orders",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/exp-my-orders-my-orders-122.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "exp-my-appointments",
+    "name": "My Appointments",
+    "title": "My Appointments",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-my-appointments-my-appointments-123.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-my-payments",
+    "name": "My Payments",
+    "title": "My Payments",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-my-payments-my-payments-124.svg",
+    "type": "money"
+  },
+  {
+    "id": "exp-my-subscriptions",
+    "name": "My Subscriptions",
+    "title": "My Subscriptions",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-my-subscriptions-my-subscriptions-125.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-my-notifications",
+    "name": "My Notifications",
+    "title": "My Notifications",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-my-notifications-my-notifications-126.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-privacy-center",
+    "name": "Privacy Center",
+    "title": "Privacy Center",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-privacy-center-privacy-center-127.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-security-center",
+    "name": "Security Center",
+    "title": "Security Center",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-security-center-security-center-128.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-login-sessions-and-devices",
+    "name": "Login Sessions & Devices",
+    "title": "Login Sessions & Devices",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-login-sessions-and-devices-login-sessions-devices-129.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-two-factor-authentication",
+    "name": "Two-Factor Authentication",
+    "title": "Two-Factor Authentication",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-two-factor-authentication-two-factor-authentication-130.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-account-recovery",
+    "name": "Account Recovery",
+    "title": "Account Recovery",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-account-recovery-account-recovery-131.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-data-export",
+    "name": "Data Export",
+    "title": "Data Export",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-data-export-data-export-132.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-delete-my-account",
+    "name": "Delete My Account",
+    "title": "Delete My Account",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-delete-my-account-delete-my-account-133.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-one-world-wallet",
+    "name": "One World Wallet",
+    "title": "One World Wallet",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-one-world-wallet-one-world-wallet-134.svg",
+    "type": "money"
+  },
+  {
+    "id": "exp-balances",
+    "name": "Balances",
+    "title": "Balances",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-balances-balances-135.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-currencies",
+    "name": "Currencies",
+    "title": "Currencies",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-currencies-currencies-136.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-live-exchange",
+    "name": "Live Exchange",
+    "title": "Live Exchange",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-live-exchange-live-exchange-137.svg",
+    "type": "money"
+  },
+  {
+    "id": "exp-transaction-history",
+    "name": "Transaction History",
+    "title": "Transaction History",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-transaction-history-transaction-history-138.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-payment-methods",
+    "name": "Payment Methods",
+    "title": "Payment Methods",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-payment-methods-payment-methods-139.svg",
+    "type": "money"
+  },
+  {
+    "id": "exp-invoices",
+    "name": "Invoices",
+    "title": "Invoices",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-invoices-invoices-140.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-receipts",
+    "name": "Receipts",
+    "title": "Receipts",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-receipts-receipts-141.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-refunds",
+    "name": "Refunds",
+    "title": "Refunds",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-refunds-refunds-142.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-subscriptions-and-billing",
+    "name": "Subscriptions & Billing",
+    "title": "Subscriptions & Billing",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-subscriptions-and-billing-subscriptions-billing-143.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-promo-codes",
+    "name": "Promo Codes",
+    "title": "Promo Codes",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-promo-codes-promo-codes-144.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-credits",
+    "name": "Credits",
+    "title": "Credits",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-credits-credits-145.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-gift-cards",
+    "name": "Gift Cards",
+    "title": "Gift Cards",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-gift-cards-gift-cards-146.svg",
+    "type": "transport"
+  },
+  {
+    "id": "exp-merchant-payments",
+    "name": "Merchant Payments",
+    "title": "Merchant Payments",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-merchant-payments-merchant-payments-147.svg",
+    "type": "money"
+  },
+  {
+    "id": "exp-business-dashboard",
+    "name": "Business Dashboard",
+    "title": "Business Dashboard",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-business-dashboard-business-dashboard-148.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-business-profile",
+    "name": "Business Profile",
+    "title": "Business Profile",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-business-profile-business-profile-149.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-merchant-registration",
+    "name": "Merchant Registration",
+    "title": "Merchant Registration",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-merchant-registration-merchant-registration-150.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-business-verification",
+    "name": "Business Verification",
+    "title": "Business Verification",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-business-verification-business-verification-151.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-business-listings",
+    "name": "Business Listings",
+    "title": "Business Listings",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-business-listings-business-listings-152.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-products",
+    "name": "Products",
+    "title": "Products",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-products-products-153.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-services",
+    "name": "Services",
+    "title": "Services",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-services-services-154.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-offers",
+    "name": "Offers",
+    "title": "Offers",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-offers-offers-155.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-coupons",
+    "name": "Coupons",
+    "title": "Coupons",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-coupons-coupons-156.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-bookings",
+    "name": "Bookings",
+    "title": "Bookings",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-bookings-bookings-157.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-orders",
+    "name": "Orders",
+    "title": "Orders",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-orders-orders-158.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-customer-management",
+    "name": "Customer Management",
+    "title": "Customer Management",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-customer-management-customer-management-159.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-reviews",
+    "name": "Reviews",
+    "title": "Reviews",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-reviews-reviews-160.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-business-analytics",
+    "name": "Business Analytics",
+    "title": "Business Analytics",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-business-analytics-business-analytics-161.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-revenue-analytics",
+    "name": "Revenue Analytics",
+    "title": "Revenue Analytics",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-revenue-analytics-revenue-analytics-162.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-marketing-tools",
+    "name": "Marketing Tools",
+    "title": "Marketing Tools",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-marketing-tools-marketing-tools-163.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-sponsored-listings",
+    "name": "Sponsored Listings",
+    "title": "Sponsored Listings",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-sponsored-listings-sponsored-listings-164.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-advertising-center",
+    "name": "Advertising Center",
+    "title": "Advertising Center",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-advertising-center-advertising-center-165.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-business-messaging",
+    "name": "Business Messaging",
+    "title": "Business Messaging",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-business-messaging-business-messaging-166.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-business-staff-accounts",
+    "name": "Business Staff Accounts",
+    "title": "Business Staff Accounts",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-business-staff-accounts-business-staff-accounts-167.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-business-subscription-plans",
+    "name": "Business Subscription Plans",
+    "title": "Business Subscription Plans",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-business-subscription-plans-business-subscription-plans-168.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-universal-notifications",
+    "name": "Universal Notifications",
+    "title": "Universal Notifications",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-universal-notifications-universal-notifications-169.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-inbox",
+    "name": "Inbox",
+    "title": "Inbox",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-inbox-inbox-170.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-one-world-messages",
+    "name": "One World Messages",
+    "title": "One World Messages",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-one-world-messages-one-world-messages-171.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-support-center",
+    "name": "Support Center",
+    "title": "Support Center",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-support-center-support-center-172.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-contact-us",
+    "name": "Contact Us",
+    "title": "Contact Us",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-contact-us-contact-us-173.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-complaints",
+    "name": "Complaints",
+    "title": "Complaints",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-complaints-complaints-174.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-reports",
+    "name": "Reports",
+    "title": "Reports",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-reports-reports-175.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-dispute-center",
+    "name": "Dispute Center",
+    "title": "Dispute Center",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-dispute-center-dispute-center-176.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-fraud-reports",
+    "name": "Fraud Reports",
+    "title": "Fraud Reports",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-fraud-reports-fraud-reports-177.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-safety-center",
+    "name": "Safety Center",
+    "title": "Safety Center",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-safety-center-safety-center-178.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-trust-center",
+    "name": "Trust Center",
+    "title": "Trust Center",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-trust-center-trust-center-179.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-community-guidelines",
+    "name": "Community Guidelines",
+    "title": "Community Guidelines",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-community-guidelines-community-guidelines-180.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-privacy-center-and-controls",
+    "name": "Privacy Center & Controls",
+    "title": "Privacy Center & Controls",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-privacy-center-and-controls-privacy-center-controls-181.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-terms-center",
+    "name": "Terms Center",
+    "title": "Terms Center",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-terms-center-terms-center-182.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-accessibility-center",
+    "name": "Accessibility Center",
+    "title": "Accessibility Center",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-accessibility-center-accessibility-center-183.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-emergency-services",
+    "name": "Emergency Services",
+    "title": "Emergency Services",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-emergency-services-emergency-services-184.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-sos",
+    "name": "SOS",
+    "title": "SOS",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-sos-sos-185.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-local-emergency-numbers",
+    "name": "Local Emergency Numbers",
+    "title": "Local Emergency Numbers",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-local-emergency-numbers-local-emergency-numbers-186.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-public-safety",
+    "name": "Public Safety",
+    "title": "Public Safety",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-public-safety-public-safety-187.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-disaster-alerts",
+    "name": "Disaster Alerts",
+    "title": "Disaster Alerts",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-disaster-alerts-disaster-alerts-188.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-weather-alerts",
+    "name": "Weather Alerts",
+    "title": "Weather Alerts",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-weather-alerts-weather-alerts-189.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-travel-alerts",
+    "name": "Travel Alerts",
+    "title": "Travel Alerts",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-travel-alerts-travel-alerts-190.svg",
+    "type": "travel"
+  },
+  {
+    "id": "exp-road-alerts",
+    "name": "Road Alerts",
+    "title": "Road Alerts",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-road-alerts-road-alerts-191.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-missing-persons",
+    "name": "Missing Persons",
+    "title": "Missing Persons",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-missing-persons-missing-persons-192.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-lost-and-found",
+    "name": "Lost & Found",
+    "title": "Lost & Found",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-lost-and-found-lost-found-193.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-scam-and-fraud-protection",
+    "name": "Scam & Fraud Protection",
+    "title": "Scam & Fraud Protection",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-scam-and-fraud-protection-scam-fraud-protection-194.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-identity-protection",
+    "name": "Identity Protection",
+    "title": "Identity Protection",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-identity-protection-identity-protection-195.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-digital-safety",
+    "name": "Digital Safety",
+    "title": "Digital Safety",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-digital-safety-digital-safety-196.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-cybersecurity-help",
+    "name": "Cybersecurity Help",
+    "title": "Cybersecurity Help",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-cybersecurity-help-cybersecurity-help-197.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-health-emergency-guidance",
+    "name": "Health Emergency Guidance",
+    "title": "Health Emergency Guidance",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-health-emergency-guidance-health-emergency-guidance-198.svg",
+    "type": "health"
+  },
+  {
+    "id": "exp-one-world-ai",
+    "name": "One World AI",
+    "title": "One World AI",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-one-world-ai-one-world-ai-199.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-ai-personal-assistant",
+    "name": "AI Personal Assistant",
+    "title": "AI Personal Assistant",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/exp-ai-personal-assistant-ai-personal-assistant-200.svg",
+    "type": "health"
+  },
+  {
+    "id": "exp-ai-search",
+    "name": "AI Search",
+    "title": "AI Search",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-ai-search-ai-search-201.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-ai-service-router",
+    "name": "AI Service Router",
+    "title": "AI Service Router",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-ai-service-router-ai-service-router-202.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-ai-document-assistant",
+    "name": "AI Document Assistant",
+    "title": "AI Document Assistant",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/exp-ai-document-assistant-ai-document-assistant-203.svg",
+    "type": "health"
+  },
+  {
+    "id": "exp-ai-translation",
+    "name": "AI Translation",
+    "title": "AI Translation",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-ai-translation-ai-translation-204.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-ai-writing",
+    "name": "AI Writing",
+    "title": "AI Writing",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-ai-writing-ai-writing-205.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-ai-learning-assistant",
+    "name": "AI Learning Assistant",
+    "title": "AI Learning Assistant",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/exp-ai-learning-assistant-ai-learning-assistant-206.svg",
+    "type": "education"
+  },
+  {
+    "id": "exp-ai-travel-assistant",
+    "name": "AI Travel Assistant",
+    "title": "AI Travel Assistant",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/exp-ai-travel-assistant-ai-travel-assistant-207.svg",
+    "type": "travel"
+  },
+  {
+    "id": "exp-ai-business-assistant",
+    "name": "AI Business Assistant",
+    "title": "AI Business Assistant",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-ai-business-assistant-ai-business-assistant-208.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-ai-finance-assistant",
+    "name": "AI Finance Assistant",
+    "title": "AI Finance Assistant",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/exp-ai-finance-assistant-ai-finance-assistant-209.svg",
+    "type": "health"
+  },
+  {
+    "id": "exp-ai-health-information-assistant",
+    "name": "AI Health Information Assistant",
+    "title": "AI Health Information Assistant",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/exp-ai-health-information-assistant-ai-health-information-assistant-210.svg",
+    "type": "health"
+  },
+  {
+    "id": "exp-ai-career-assistant",
+    "name": "AI Career Assistant",
+    "title": "AI Career Assistant",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-ai-career-assistant-ai-career-assistant-211.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-personal-learning",
+    "name": "Personal Learning",
+    "title": "Personal Learning",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/exp-personal-learning-personal-learning-212.svg",
+    "type": "education"
+  },
+  {
+    "id": "exp-learning-paths",
+    "name": "Learning Paths",
+    "title": "Learning Paths",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/exp-learning-paths-learning-paths-213.svg",
+    "type": "education"
+  },
+  {
+    "id": "exp-certifications",
+    "name": "Certifications",
+    "title": "Certifications",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/exp-certifications-certifications-214.svg",
+    "type": "education"
+  },
+  {
+    "id": "exp-skills-profile",
+    "name": "Skills Profile",
+    "title": "Skills Profile",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/exp-skills-profile-skills-profile-215.svg",
+    "type": "education"
+  },
+  {
+    "id": "exp-cv-resume-builder",
+    "name": "CV / Resume Builder",
+    "title": "CV / Resume Builder",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-cv-resume-builder-cv-resume-builder-216.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-career-profile",
+    "name": "Career Profile",
+    "title": "Career Profile",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-career-profile-career-profile-217.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-job-applications",
+    "name": "Job Applications",
+    "title": "Job Applications",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-job-applications-job-applications-218.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-interview-preparation",
+    "name": "Interview Preparation",
+    "title": "Interview Preparation",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-interview-preparation-interview-preparation-219.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-career-matching",
+    "name": "Career Matching",
+    "title": "Career Matching",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-career-matching-career-matching-220.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-remote-work",
+    "name": "Remote Work",
+    "title": "Remote Work",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-remote-work-remote-work-221.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-freelancing",
+    "name": "Freelancing",
+    "title": "Freelancing",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-freelancing-freelancing-222.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-internships",
+    "name": "Internships",
+    "title": "Internships",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-internships-internships-223.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-professional-networking",
+    "name": "Professional Networking",
+    "title": "Professional Networking",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-professional-networking-professional-networking-224.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-local-events",
+    "name": "Local Events",
+    "title": "Local Events",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-local-events-local-events-225.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-community-services",
+    "name": "Community Services",
+    "title": "Community Services",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-community-services-community-services-226.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-volunteering",
+    "name": "Volunteering",
+    "title": "Volunteering",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-volunteering-volunteering-227.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-charities",
+    "name": "Charities",
+    "title": "Charities",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-charities-charities-228.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-donations",
+    "name": "Donations",
+    "title": "Donations",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-donations-donations-229.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-public-initiatives",
+    "name": "Public Initiatives",
+    "title": "Public Initiatives",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-public-initiatives-public-initiatives-230.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-local-organizations",
+    "name": "Local Organizations",
+    "title": "Local Organizations",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-local-organizations-local-organizations-231.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-cultural-discovery",
+    "name": "Cultural Discovery",
+    "title": "Cultural Discovery",
+    "category": "Entertainment & Culture",
+    "visual": "/assets/service-images-v3/exp-cultural-discovery-cultural-discovery-232.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-local-guides",
+    "name": "Local Guides",
+    "title": "Local Guides",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-local-guides-local-guides-233.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-neighborhood-discovery",
+    "name": "Neighborhood Discovery",
+    "title": "Neighborhood Discovery",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-neighborhood-discovery-neighborhood-discovery-234.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-marketplace",
+    "name": "Marketplace",
+    "title": "Marketplace",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/exp-marketplace-marketplace-235.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "exp-local-shops",
+    "name": "Local Shops",
+    "title": "Local Shops",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/exp-local-shops-local-shops-236.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "exp-product-discovery",
+    "name": "Product Discovery",
+    "title": "Product Discovery",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/exp-product-discovery-product-discovery-237.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "exp-price-comparison",
+    "name": "Price Comparison",
+    "title": "Price Comparison",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/exp-price-comparison-price-comparison-238.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "exp-groceries",
+    "name": "Groceries",
+    "title": "Groceries",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/exp-groceries-groceries-239.svg",
+    "type": "commerce"
+  },
+  {
+    "id": "exp-food-delivery",
+    "name": "Food Delivery",
+    "title": "Food Delivery",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/exp-food-delivery-food-delivery-240.svg",
+    "type": "delivery"
+  },
+  {
+    "id": "exp-pharmacy-delivery",
+    "name": "Pharmacy Delivery",
+    "title": "Pharmacy Delivery",
+    "category": "Food & Shopping",
+    "visual": "/assets/service-images-v3/exp-pharmacy-delivery-pharmacy-delivery-241.svg",
+    "type": "health"
+  },
+  {
+    "id": "exp-home-services",
+    "name": "Home Services",
+    "title": "Home Services",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/exp-home-services-home-services-242.svg",
+    "type": "home"
+  },
+  {
+    "id": "exp-repair-services",
+    "name": "Repair Services",
+    "title": "Repair Services",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/exp-repair-services-repair-services-243.svg",
+    "type": "home"
+  },
+  {
+    "id": "exp-cleaning-services",
+    "name": "Cleaning Services",
+    "title": "Cleaning Services",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/exp-cleaning-services-cleaning-services-244.svg",
+    "type": "home"
+  },
+  {
+    "id": "exp-moving-services",
+    "name": "Moving Services",
+    "title": "Moving Services",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/exp-moving-services-moving-services-245.svg",
+    "type": "home"
+  },
+  {
+    "id": "exp-childcare",
+    "name": "Childcare",
+    "title": "Childcare",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/exp-childcare-childcare-246.svg",
+    "type": "family"
+  },
+  {
+    "id": "exp-pet-services",
+    "name": "Pet Services",
+    "title": "Pet Services",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/exp-pet-services-pet-services-247.svg",
+    "type": "home"
+  },
+  {
+    "id": "exp-elder-care",
+    "name": "Elder Care",
+    "title": "Elder Care",
+    "category": "Living & Housing",
+    "visual": "/assets/service-images-v3/exp-elder-care-elder-care-248.svg",
+    "type": "home"
+  },
+  {
+    "id": "exp-vehicle-services",
+    "name": "Vehicle Services",
+    "title": "Vehicle Services",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-vehicle-services-vehicle-services-249.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-appointments",
+    "name": "Appointments",
+    "title": "Appointments",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-appointments-appointments-250.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-daily-bookings",
+    "name": "Bookings",
+    "title": "Bookings",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-daily-bookings-bookings-251.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-reservations",
+    "name": "Reservations",
+    "title": "Reservations",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-reservations-reservations-252.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-reminders",
+    "name": "Reminders",
+    "title": "Reminders",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-reminders-reminders-253.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-to-do",
+    "name": "To-Do",
+    "title": "To-Do",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-to-do-to-do-254.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-calendar",
+    "name": "Calendar",
+    "title": "Calendar",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-calendar-calendar-255.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-maps-and-places",
+    "name": "Maps & Places",
+    "title": "Maps & Places",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-maps-and-places-maps-places-256.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-nearby",
+    "name": "Nearby",
+    "title": "Nearby",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-nearby-nearby-257.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-local-deals",
+    "name": "Local Deals",
+    "title": "Local Deals",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-local-deals-local-deals-258.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-daily-recommendations",
+    "name": "Daily Recommendations",
+    "title": "Daily Recommendations",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-daily-recommendations-daily-recommendations-259.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-personal-planner",
+    "name": "Personal Planner",
+    "title": "Personal Planner",
+    "category": "Everyday Services",
+    "visual": "/assets/service-images-v3/exp-personal-planner-personal-planner-260.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-one-world-passport",
+    "name": "One World Passport",
+    "title": "One World Passport",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-one-world-passport-one-world-passport-261.svg",
+    "type": "travel"
+  },
+  {
+    "id": "exp-verified-identity",
+    "name": "Verified Identity",
+    "title": "Verified Identity",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-verified-identity-verified-identity-262.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-universal-profile",
+    "name": "Universal Profile",
+    "title": "Universal Profile",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-universal-profile-universal-profile-263.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-universal-preferences",
+    "name": "Universal Preferences",
+    "title": "Universal Preferences",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-universal-preferences-universal-preferences-264.svg",
+    "type": "global"
+  },
+  {
+    "id": "exp-universal-saved-data",
+    "name": "Universal Saved Data",
+    "title": "Universal Saved Data",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-universal-saved-data-universal-saved-data-265.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-universal-service-history",
+    "name": "Universal Service History",
+    "title": "Universal Service History",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-universal-service-history-universal-service-history-266.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-universal-documents",
+    "name": "Universal Documents",
+    "title": "Universal Documents",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-universal-documents-universal-documents-267.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-universal-notifications-hub",
+    "name": "Universal Notifications Hub",
+    "title": "Universal Notifications Hub",
+    "category": "Technology & Communications",
+    "visual": "/assets/service-images-v3/exp-universal-notifications-hub-universal-notifications-hub-268.svg",
+    "type": "technology"
+  },
+  {
+    "id": "exp-fraud-and-scam-protection",
+    "name": "Fraud & Scam Protection",
+    "title": "Fraud & Scam Protection",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-fraud-and-scam-protection-fraud-scam-protection-269.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-global-emergency-information",
+    "name": "Global Emergency Information",
+    "title": "Global Emergency Information",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-global-emergency-information-global-emergency-information-270.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-disaster-response",
+    "name": "Disaster Response",
+    "title": "Disaster Response",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-disaster-response-disaster-response-271.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-travel-safety",
+    "name": "Travel Safety",
+    "title": "Travel Safety",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-travel-safety-travel-safety-272.svg",
+    "type": "travel"
+  },
+  {
+    "id": "exp-healthcare-navigation",
+    "name": "Healthcare Navigation",
+    "title": "Healthcare Navigation",
+    "category": "Health & Care",
+    "visual": "/assets/service-images-v3/exp-healthcare-navigation-healthcare-navigation-273.svg",
+    "type": "health"
+  },
+  {
+    "id": "exp-government-navigation",
+    "name": "Government Navigation",
+    "title": "Government Navigation",
+    "category": "Global Services",
+    "visual": "/assets/service-images-v3/exp-government-navigation-government-navigation-274.svg",
+    "type": "legal"
+  },
+  {
+    "id": "exp-immigration-navigation",
+    "name": "Immigration Navigation",
+    "title": "Immigration Navigation",
+    "category": "Travel & Mobility",
+    "visual": "/assets/service-images-v3/exp-immigration-navigation-immigration-navigation-275.svg",
+    "type": "travel"
+  },
+  {
+    "id": "exp-financial-literacy",
+    "name": "Financial Literacy",
+    "title": "Financial Literacy",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-financial-literacy-financial-literacy-276.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-digital-literacy",
+    "name": "Digital Literacy",
+    "title": "Digital Literacy",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/exp-digital-literacy-digital-literacy-277.svg",
+    "type": "education"
+  },
+  {
+    "id": "exp-job-and-skills-matching",
+    "name": "Job & Skills Matching",
+    "title": "Job & Skills Matching",
+    "category": "Work & Economy",
+    "visual": "/assets/service-images-v3/exp-job-and-skills-matching-job-skills-matching-278.svg",
+    "type": "jobs"
+  },
+  {
+    "id": "exp-education-access",
+    "name": "Education Access",
+    "title": "Education Access",
+    "category": "Education & Knowledge",
+    "visual": "/assets/service-images-v3/exp-education-access-education-access-279.svg",
+    "type": "education"
+  },
+  {
+    "id": "exp-local-business-discovery",
+    "name": "Local Business Discovery",
+    "title": "Local Business Discovery",
+    "category": "Community & Family",
+    "visual": "/assets/service-images-v3/exp-local-business-discovery-local-business-discovery-280.svg",
+    "type": "business"
+  },
+  {
+    "id": "exp-information-verification",
+    "name": "Information Verification",
+    "title": "Information Verification",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-information-verification-information-verification-281.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-source-trust-indicators",
+    "name": "Source Trust Indicators",
+    "title": "Source Trust Indicators",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-source-trust-indicators-source-trust-indicators-282.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-misinformation-context",
+    "name": "Misinformation Context",
+    "title": "Misinformation Context",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-misinformation-context-misinformation-context-283.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-accessibility-services",
+    "name": "Accessibility Services",
+    "title": "Accessibility Services",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-accessibility-services-accessibility-services-284.svg",
+    "type": "safety"
+  },
+  {
+    "id": "exp-language-barrier-assistance",
+    "name": "Language Barrier Assistance",
+    "title": "Language Barrier Assistance",
+    "category": "Safety & Assistance",
+    "visual": "/assets/service-images-v3/exp-language-barrier-assistance-language-barrier-assistance-285.svg",
+    "type": "safety"
+  }
+]

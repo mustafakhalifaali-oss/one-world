@@ -1,0 +1,9 @@
+{
+  "name":"One World Matrix Global Account Foundation",
+  "version":"1.0.0",
+  "scope":"Identity + Settings + Privacy + Security + Compliance",
+  "catalogInvariant":true,
+  "coreCatalogTouched":false,
+  "coreOptionsTouched":false,
+  "productionStatus":"FOUNDATION_ONLY"
+}

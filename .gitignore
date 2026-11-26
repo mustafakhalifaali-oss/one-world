@@ -13,3 +13,5 @@ backup-product-server-*.js
 .recovery/
 *.key
 *.pem
+.neon
+.env.local

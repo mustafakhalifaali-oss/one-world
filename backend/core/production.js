@@ -1,4 +1,5 @@
 const crypto = require('crypto');
+const net = require('net');
 
 const startedAt = Date.now();
 const windows = new Map();
@@ -13,21 +14,50 @@ function requestId() {
 }
 
 function rateConfig(pathname) {
-  if (/\/api\/(product|core\/users|core\/sessions)/.test(pathname)) {
-    return { windowMs: DEFAULT_RATE_WINDOW_MS, max: AUTH_RATE_MAX };
-  }
-  return { windowMs: DEFAULT_RATE_WINDOW_MS, max: DEFAULT_RATE_MAX };
+  const path = String(pathname || '');
+  const isAuthOperation =
+    /^\/api\/auth\/(?:login|register|logout)$/.test(path) ||
+    /^\/api\/core\/(?:users|sessions)(?:\/|$)/.test(path);
+
+  return {
+    windowMs: DEFAULT_RATE_WINDOW_MS,
+    max: isAuthOperation ? AUTH_RATE_MAX : DEFAULT_RATE_MAX,
+    bucket: isAuthOperation ? 'auth' : 'api'
+  };
 }
 
 function clientKey(req) {
-  const forwarded = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
-  return forwarded || req.socket.remoteAddress || 'unknown';
+  // Never trust client-supplied X-Forwarded-For by default: direct clients
+  // can forge it and obtain a fresh rate-limit identity on every request.
+  // Enable TRUST_PROXY=1 only when this server is reachable exclusively
+  // through a reverse proxy that overwrites the forwarding header.
+  if (process.env.TRUST_PROXY === '1') {
+    const forwarded = String(req.headers['x-forwarded-for'] || '')
+      .split(',')[0]
+      .trim();
+    if (forwarded && net.isIP(forwarded)) return forwarded;
+  }
+
+  const remote = req.socket && req.socket.remoteAddress;
+  return remote && net.isIP(remote) ? remote : 'unknown';
 }
 
 function rateLimit(req, pathname) {
+  // Static web assets are not API operations and must never consume the
+  // API rate-limit budget. The service catalog may load hundreds of SVGs.
+  const path = String(pathname || '');
+  if (!path.startsWith('/api/')) {
+    return {
+      allowed: true,
+      remaining: null,
+      resetAt: 0,
+      skipped: true
+    };
+  }
+
   const now = Date.now();
-  const { windowMs, max } = rateConfig(pathname);
-  const key = `${clientKey(req)}|${pathname.startsWith('/api/') ? '/api' : 'web'}`;
+  const { windowMs, max, bucket } = rateConfig(path);
+  const key = `${clientKey(req)}|${bucket}`;
   let entry = windows.get(key);
 
   if (!entry || now >= entry.resetAt) {
@@ -37,9 +67,18 @@ function rateLimit(req, pathname) {
 
   entry.count += 1;
 
+  // Bound memory use even under high-cardinality client traffic.
   if (windows.size > 5000) {
     for (const [k, v] of windows) {
       if (v.resetAt <= now) windows.delete(k);
+    }
+    if (windows.size > 10000) {
+      const excess = windows.size - 10000;
+      let removed = 0;
+      for (const k of windows.keys()) {
+        windows.delete(k);
+        if (++removed >= excess) break;
+      }
     }
   }
 

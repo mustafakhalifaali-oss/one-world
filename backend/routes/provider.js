@@ -1,4 +1,5 @@
-const { read, write, id } = require('../core/repository');
+const { read, append, transaction, id } = require('../core/repository');
+const { currentUser } = require('../core/auth');
 
 function json(res, status, data) {
   res.writeHead(status, {
@@ -6,22 +7,6 @@ function json(res, status, data) {
     'Cache-Control': 'no-cache'
   });
   res.end(JSON.stringify(data));
-}
-
-async function auth(req) {
-  const header = req.headers.authorization || '';
-
-  if (!header.startsWith('Bearer ')) {
-    return null;
-  }
-
-  const token = header.slice(7).trim();
-  const sessions = await read('sessions', []);
-  const session = sessions.find(x => x.token === token);
-
-  if (!session) return null;
-
-  return (await read('users', [])).find(x => x.id === session.userId) || null;
 }
 
 async function body(req) {
@@ -58,7 +43,7 @@ async function providerRoute(req, res) {
   );
 
   const path = url.pathname;
-  const user = await auth(req);
+  const user = await currentUser(req);
 
   if (req.method === 'POST' && path === '/api/providers') {
     if (!user) {
@@ -67,17 +52,6 @@ async function providerRoute(req, res) {
 
     try {
       const payload = await body(req);
-      const providers = await read('providers', []);
-
-      const existing = providers.find(x => x.userId === user.id);
-
-      if (existing) {
-        return json(res, 409, {
-          error: 'Provider profile already exists',
-          provider: existing
-        });
-      }
-
       const provider = {
         id: id('pro'),
         userId: user.id,
@@ -90,8 +64,13 @@ async function providerRoute(req, res) {
         createdAt: new Date().toISOString()
       };
 
-      providers.push(provider);
-      await write('providers', providers);
+      const outcome = await append('providers', provider, x => x.userId === user.id);
+      if (!outcome.inserted) {
+        return json(res, 409, {
+          error: 'Provider profile already exists',
+          provider: outcome.existing
+        });
+      }
 
       return json(res, 201, provider);
     } catch (error) {
@@ -167,49 +146,37 @@ async function providerRoute(req, res) {
     }
 
     const requestId = path.split('/').pop();
-    const requests = await read('requests', []);
-    const request = requests.find(x => x.id === requestId);
+    const outcome = await transaction(['requests', 'orders'], async tx => {
+      const requests = await tx.read('requests', []);
+      const request = requests.find(x => x.id === requestId);
 
-    if (!request) {
-      return json(res, 404, {
-        error: 'Request Not Found'
-      });
-    }
+      if (!request) return { status: 404, body: { error: 'Request Not Found' } };
+      if (request.status !== 'pending') {
+        return { status: 409, body: { error: 'Request is no longer pending', status: request.status } };
+      }
 
-    if (request.status !== 'pending') {
-      return json(res, 409, {
-        error: 'Request is no longer pending',
-        status: request.status
-      });
-    }
+      const orders = await tx.read('orders', []);
+      // Prevent a second order if two accept attempts race or the request was replayed.
+      const existingOrder = orders.find(x => x.requestId === request.id);
+      if (existingOrder) return { status: 409, body: { error: 'An order already exists for this request', order: existingOrder } };
 
-    request.providerId = provider.id;
-    request.providerUserId = user.id;
-    request.status = 'accepted';
-    request.acceptedAt = new Date().toISOString();
+      const acceptedAt = new Date().toISOString();
+      request.providerId = provider.id;
+      request.providerUserId = user.id;
+      request.status = 'accepted';
+      request.acceptedAt = acceptedAt;
 
-    await write('requests', requests);
-
-    const orders = await read('orders', []);
-
-    const order = {
-      id: id('ord'),
-      requestId: request.id,
-      userId: request.userId,
-      providerId: provider.id,
-      serviceId: request.serviceId,
-      serviceName: request.serviceName,
-      status: 'accepted',
-      createdAt: new Date().toISOString()
-    };
-
-    orders.push(order);
-    await write('orders', orders);
-
-    return json(res, 201, {
-      request,
-      order
+      const order = {
+        id: id('ord'), requestId: request.id, userId: request.userId,
+        providerId: provider.id, serviceId: request.serviceId,
+        serviceName: request.serviceName, status: 'accepted', createdAt: acceptedAt
+      };
+      orders.push(order);
+      await tx.write('requests', requests);
+      await tx.write('orders', orders);
+      return { status: 201, body: { request, order } };
     });
+    return json(res, outcome.status, outcome.body);
   }
 
   if (
@@ -264,21 +231,28 @@ async function providerRoute(req, res) {
         });
       }
 
-      order.status = nextStatus;
-      order.updatedAt = new Date().toISOString();
-
-      await write('orders', orders);
-
-      const requests = await read('requests', []);
-      const request = requests.find(x => x.id === order.requestId);
-
-      if (request) {
-        request.status = nextStatus;
-        request.updatedAt = new Date().toISOString();
-        await write('requests', requests);
-      }
-
-      return json(res, 200, order);
+      const outcome = await transaction(['orders', 'requests'], async tx => {
+        const currentOrders = await tx.read('orders', []);
+        const currentOrder = currentOrders.find(x => x.id === orderId);
+        if (!currentOrder) return { status: 404, body: { error: 'Order Not Found' } };
+        if (currentOrder.providerId !== provider.id) return { status: 403, body: { error: 'Forbidden' } };
+        if (!allowedTransitions[currentOrder.status]?.includes(nextStatus)) {
+          return { status: 409, body: { error: 'Invalid order status transition', currentStatus: currentOrder.status, requestedStatus: nextStatus } };
+        }
+        const now = new Date().toISOString();
+        currentOrder.status = nextStatus;
+        currentOrder.updatedAt = now;
+        const currentRequests = await tx.read('requests', []);
+        const linkedRequest = currentRequests.find(x => x.id === currentOrder.requestId);
+        if (linkedRequest) {
+          linkedRequest.status = nextStatus;
+          linkedRequest.updatedAt = now;
+          await tx.write('requests', currentRequests);
+        }
+        await tx.write('orders', currentOrders);
+        return { status: 200, body: currentOrder };
+      });
+      return json(res, outcome.status, outcome.body);
     } catch (error) {
       return json(res, 400, {
         error: error.message || 'Order update failed'

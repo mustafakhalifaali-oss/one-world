@@ -1,0 +1,14 @@
+{
+  "artifact":"ONE_WORLD_CAREER_INTELLIGENCE_FEEDBACK_LOOP",
+  "version":"V1",
+  "date":"2026-09-10",
+  "canonicalServices":285,
+  "targetServiceFamilies":["work-jobs","exp-career-matching","exp-job-applications","exp-interview-preparation","exp-ai-career-assistant","exp-cv-resume-builder","exp-career-profile","exp-job-and-skills-matching"],
+  "capability":"CAREER_INTELLIGENCE_FEEDBACK_LOOP",
+  "executionMode":"ANALYSIS_ONLY",
+  "numericCeiling":null,
+  "safety":{"autoApply":false,"autoReject":false,"causalClaims":false,"fabrication":false,"userConfirmationRequired":true},
+  "workflow":["APPLICATION_OUTCOME_CAPTURE","SKILL_SIGNAL_AGGREGATION","READINESS_DELTA","PATH_COMPARISON","RECOMMENDATION","USER_REVIEW","REASSESSMENT"],
+  "policy":"ONE_WORLD_285_SERVICE_OPTION_UNIVERSE_POLICY_V1",
+  "status":"GENERATED_REQUIRES_RUNTIME_VALIDATION_AND_APPLY"
+}

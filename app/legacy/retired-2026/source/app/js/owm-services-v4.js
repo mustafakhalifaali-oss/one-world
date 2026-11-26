@@ -1,0 +1,14 @@
+(function(root){
+'use strict';
+const ORDER=['travel','living','work','education','health','safety','food','daily','technology','community','entertainment','environment','global'];
+const AR={travel:'السفر والتنقل',living:'السكن والحياة',work:'العمل والاقتصاد',education:'التعليم والمعرفة',health:'الصحة والرعاية',safety:'السلامة والمساعدة',food:'الغذاء والتسوق',daily:'الخدمات اليومية',technology:'التقنية والاتصالات',community:'المجتمع والأسرة',entertainment:'الترفيه والثقافة',environment:'البيئة والعالم',global:'الخدمات العالمية'};
+function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function services(){const m=root.ONE_WORLD_MASTER_MAP; if(m&&Array.isArray(m.services))return m.services; return Array.isArray(root.ONE_WORLD_SERVICES)?root.ONE_WORLD_SERVICES:[];}
+function normalize(items){const seen=new Set(),out=[];for(const s of Array.isArray(items)?items:[]){if(!s||!s.id||seen.has(s.id))continue;seen.add(s.id);out.push(s)}return out.sort((a,b)=>{const da=ORDER.indexOf(a.domain),db=ORDER.indexOf(b.domain);if(da!==db)return(da<0?99:da)-(db<0?99:db);return(Number(a.order)||0)-(Number(b.order)||0)});}
+function optionsFor(id){const p=root.OneWorldServiceOptionCatalogV3?.profiles?.[id]||root.OneWorldServiceOptionCatalogV2?.profiles?.[id];return Array.isArray(p)?p:[];}
+function card(s,visuals){const img=visuals?.[s.id]||'';const p=optionsFor(s.id);const opts=p.reduce((n,g)=>n+(Array.isArray(g.choices)?g.choices.length:0),0);return `<a class="owv4-card" href="service.html?id=${encodeURIComponent(s.id)}"><div class="owv4-image">${img?`<img src="${esc(img)}" alt="${esc(s.name||s.id)}" loading="lazy" decoding="async" width="800" height="460">`:`<div style="height:100%;display:grid;place-items:center;font-size:44px">${esc(s.icon||'◎')}</div>`}</div><div class="owv4-body"><div class="owv4-badges"><span class="owv4-badge">${esc(AR[s.domain]||s.category||s.domain||'')}</span>${p.length?`<span class="owv4-badge option">${p.length} مجموعات · ${opts} اختيار</span>`:''}</div><h3 class="owv4-name">${esc(s.name||s.id)}</h3><p class="owv4-desc">${esc(s.description||'')}</p></div></a>`;}
+function search(items,q,domain,sort){const t=String(q||'').trim().toLocaleLowerCase();let out=normalize(items).filter(s=>domain==='all'||s.domain===domain);if(t)out=out.filter(s=>[s.id,s.name,s.description,s.category,s.domain,s.imageQuery].filter(Boolean).join(' ').toLocaleLowerCase().includes(t));if(sort==='name')out.sort((a,b)=>String(a.name||a.id).localeCompare(String(b.name||b.id),'ar'));if(sort==='options')out.sort((a,b)=>optionsFor(b.id).reduce((n,g)=>n+(g.choices?.length||0),0)-optionsFor(a.id).reduce((n,g)=>n+(g.choices?.length||0),0));return out;}
+const api={ORDER,AR,esc,services,normalize,optionsFor,card,search};
+if(typeof module!=='undefined'&&module.exports)module.exports=api;
+root.OneWorldServicesV4=api;
+})(typeof window!=='undefined'?window:globalThis);

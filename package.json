@@ -2,13 +2,21 @@
   "name": "one-world-matrix",
   "version": "0.1.0",
   "private": true,
-  "description": "ONE WORLD MATRIX — global digital platform",
+  "description": "ONE WORLD MATRIX — unified global digital platform (2026)",
   "license": "UNLICENSED",
   "type": "commonjs",
   "scripts": {
-    "start": "node backend/server.js"
+    "start": "node backend/server.js",
+    "db:migrate:phase1": "node scripts/phase1-apply-migrations.js",
+    "db:migrate:safe": "node scripts/database-migrate-safe.js",
+    "db:import:json:v2": "node scripts/repository-postgres-import-v2.js",
+    "test": "node --test scripts/owm-2026-platform.test.js",
+    "test:2026": "node --test scripts/owm-2026-platform.test.js",
+    "test:legacy": "node --test"
   },
   "dependencies": {
-    "pg": "^8.13.1"
+    "@neon/config": "^1.14.6",
+    "@neon/env": "^2.1.9",
+    "pg": "8.13.1"
   }
 }

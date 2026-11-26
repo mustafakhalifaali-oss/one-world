@@ -1,0 +1,2263 @@
+{
+  "artifact": "ONE_WORLD_WORK_ECONOMY_PROVIDER_CAPABILITY_MATRIX_WAVE2",
+  "version": "V1",
+  "date": "2026-09-10",
+  "canonicalServices": 44,
+  "numericCeiling": null,
+  "policy": "ONE_WORLD_285_SERVICE_OPTION_UNIVERSE_POLICY_V1",
+  "status": "RESEARCHED_PROVIDER_CAPABILITY_BASELINE_REQUIRES_RUNTIME_ADAPTER_VALIDATION",
+  "providers": {
+    "ESCO": {
+      "class": "OFFICIAL_DOMAIN_DATA",
+      "scope": [
+        "job_search",
+        "job_matching",
+        "skills",
+        "occupations",
+        "career_guidance"
+      ],
+      "auth": "none_or_public_api",
+      "status": "RESEARCHED_CAPABILITY",
+      "evidence": "European Commission ESCO API"
+    },
+    "ONET": {
+      "class": "OFFICIAL_DOMAIN_DATA",
+      "scope": [
+        "occupations",
+        "skills",
+        "knowledge",
+        "work_activities",
+        "work_context",
+        "career_exploration"
+      ],
+      "auth": "api_account",
+      "status": "RESEARCHED_CAPABILITY",
+      "evidence": "U.S. Department of Labor O*NET Web Services"
+    },
+    "ILOSTAT": {
+      "class": "OFFICIAL_STATISTICS",
+      "scope": [
+        "labour_statistics",
+        "employment",
+        "occupation",
+        "earnings",
+        "working_time",
+        "labour_market"
+      ],
+      "auth": "public_data_access",
+      "status": "RESEARCHED_CAPABILITY",
+      "evidence": "ILO Department of Statistics"
+    },
+    "SBA": {
+      "class": "OFFICIAL_GOVERNMENT_GUIDANCE",
+      "scope": [
+        "business_planning",
+        "business_launch",
+        "funding",
+        "licenses",
+        "registration",
+        "banking",
+        "insurance"
+      ],
+      "auth": "public_web",
+      "status": "RESEARCHED_CAPABILITY",
+      "evidence": "U.S. Small Business Administration"
+    },
+    "IRS": {
+      "class": "OFFICIAL_GOVERNMENT",
+      "scope": [
+        "ein",
+        "tax_information_us"
+      ],
+      "auth": "public_web_or_eligible_submission",
+      "status": "JURISDICTIONAL",
+      "evidence": "U.S. Internal Revenue Service"
+    },
+    "SEC_EDGAR": {
+      "class": "OFFICIAL_REGULATORY_DATA",
+      "scope": [
+        "public_company_filings",
+        "company_facts",
+        "xbrl",
+        "securities_filings"
+      ],
+      "auth": "none_for_public_data",
+      "status": "RESEARCHED_CAPABILITY",
+      "evidence": "U.S. SEC EDGAR APIs"
+    },
+    "WORLD_BANK": {
+      "class": "OFFICIAL_STATISTICS",
+      "scope": [
+        "macro_indicators",
+        "country_economics",
+        "development_data"
+      ],
+      "auth": "none",
+      "status": "RESEARCHED_CAPABILITY",
+      "evidence": "World Bank Indicators API"
+    },
+    "STRIPE": {
+      "class": "PAYMENT_PROCESSOR",
+      "scope": [
+        "payment_methods",
+        "refunds",
+        "disputes",
+        "payouts",
+        "reconciliation",
+        "reporting"
+      ],
+      "auth": "merchant_account",
+      "status": "RESEARCHED_CAPABILITY",
+      "evidence": "Stripe Documentation"
+    },
+    "LOCAL_PROVIDER_ROUTER": {
+      "class": "PLATFORM_ROUTER",
+      "scope": [
+        "local_businesses",
+        "professional_services",
+        "merchant_directory",
+        "provider_discovery"
+      ],
+      "auth": "provider_specific",
+      "status": "ROUTING_ONLY",
+      "evidence": "Platform adapter; provider capability must be verified"
+    },
+    "OFFICIAL_SOURCE_ROUTER": {
+      "class": "GOVERNMENT_ROUTER",
+      "scope": [
+        "registrations",
+        "licenses",
+        "permits",
+        "tax",
+        "official_forms"
+      ],
+      "auth": "jurisdiction_specific",
+      "status": "ROUTING_ONLY",
+      "evidence": "Official jurisdiction source registry"
+    }
+  },
+  "services": [
+    {
+      "serviceId": "work-jobs",
+      "capability": "WORK_JOBS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ILOSTAT",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "labour_statistics",
+            "employment",
+            "occupation",
+            "earnings",
+            "working_time",
+            "labour_market"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-business",
+      "capability": "WORK_BUSINESS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SBA",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "business_planning",
+            "business_launch",
+            "funding",
+            "licenses",
+            "registration",
+            "banking",
+            "insurance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-professional-services",
+      "capability": "WORK_PROFESSIONAL_SERVICES",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-global-opportunities",
+      "capability": "WORK_GLOBAL_OPPORTUNITIES",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ILOSTAT",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "labour_statistics",
+            "employment",
+            "occupation",
+            "earnings",
+            "working_time",
+            "labour_market"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-startups-entrepreneurship",
+      "capability": "WORK_STARTUPS_ENTREPRENEURSHIP",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SBA",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "business_planning",
+            "business_launch",
+            "funding",
+            "licenses",
+            "registration",
+            "banking",
+            "insurance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-finance",
+      "capability": "WORK_FINANCE",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "WORLD_BANK",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "macro_indicators",
+            "country_economics",
+            "development_data"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-payments",
+      "capability": "WORK_PAYMENTS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "STRIPE",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "payment_methods",
+            "refunds",
+            "disputes",
+            "payouts",
+            "reconciliation",
+            "reporting"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-banking-financial-services",
+      "capability": "WORK_BANKING_FINANCIAL_SERVICES",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-budget-personal-finance",
+      "capability": "WORK_BUDGET_PERSONAL_FINANCE",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "WORLD_BANK",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "macro_indicators",
+            "country_economics",
+            "development_data"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-gold-metals",
+      "capability": "WORK_GOLD_METALS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "WORLD_BANK",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "macro_indicators",
+            "country_economics",
+            "development_data"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "work-marketplace",
+      "capability": "WORK_MARKETPLACE",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-business-dashboard",
+      "capability": "EXP_BUSINESS_DASHBOARD",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "WORLD_BANK",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "macro_indicators",
+            "country_economics",
+            "development_data"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-business-profile",
+      "capability": "EXP_BUSINESS_PROFILE",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SBA",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "business_planning",
+            "business_launch",
+            "funding",
+            "licenses",
+            "registration",
+            "banking",
+            "insurance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-merchant-registration",
+      "capability": "EXP_MERCHANT_REGISTRATION",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SBA",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "business_planning",
+            "business_launch",
+            "funding",
+            "licenses",
+            "registration",
+            "banking",
+            "insurance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-business-verification",
+      "capability": "EXP_BUSINESS_VERIFICATION",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SBA",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "business_planning",
+            "business_launch",
+            "funding",
+            "licenses",
+            "registration",
+            "banking",
+            "insurance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-business-listings",
+      "capability": "EXP_BUSINESS_LISTINGS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SBA",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "business_planning",
+            "business_launch",
+            "funding",
+            "licenses",
+            "registration",
+            "banking",
+            "insurance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-products",
+      "capability": "EXP_PRODUCTS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-services",
+      "capability": "EXP_SERVICES",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-offers",
+      "capability": "EXP_OFFERS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-coupons",
+      "capability": "EXP_COUPONS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-orders",
+      "capability": "EXP_ORDERS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-customer-management",
+      "capability": "EXP_CUSTOMER_MANAGEMENT",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-reviews",
+      "capability": "EXP_REVIEWS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-business-analytics",
+      "capability": "EXP_BUSINESS_ANALYTICS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "WORLD_BANK",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "macro_indicators",
+            "country_economics",
+            "development_data"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-revenue-analytics",
+      "capability": "EXP_REVENUE_ANALYTICS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "WORLD_BANK",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "macro_indicators",
+            "country_economics",
+            "development_data"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-marketing-tools",
+      "capability": "EXP_MARKETING_TOOLS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-sponsored-listings",
+      "capability": "EXP_SPONSORED_LISTINGS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-advertising-center",
+      "capability": "EXP_ADVERTISING_CENTER",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-business-messaging",
+      "capability": "EXP_BUSINESS_MESSAGING",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-business-staff-accounts",
+      "capability": "EXP_BUSINESS_STAFF_ACCOUNTS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SBA",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "business_planning",
+            "business_launch",
+            "funding",
+            "licenses",
+            "registration",
+            "banking",
+            "insurance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-business-subscription-plans",
+      "capability": "EXP_BUSINESS_SUBSCRIPTION_PLANS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "SBA",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "business_planning",
+            "business_launch",
+            "funding",
+            "licenses",
+            "registration",
+            "banking",
+            "insurance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "OFFICIAL_SOURCE_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "registrations",
+            "licenses",
+            "permits",
+            "tax",
+            "official_forms"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "SEC_EDGAR",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "public_company_filings",
+            "company_facts",
+            "xbrl",
+            "securities_filings"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-ai-business-assistant",
+      "capability": "EXP_AI_BUSINESS_ASSISTANT",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-ai-career-assistant",
+      "capability": "EXP_AI_CAREER_ASSISTANT",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-cv-resume-builder",
+      "capability": "EXP_CV_RESUME_BUILDER",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-career-profile",
+      "capability": "EXP_CAREER_PROFILE",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-job-applications",
+      "capability": "EXP_JOB_APPLICATIONS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-interview-preparation",
+      "capability": "EXP_INTERVIEW_PREPARATION",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-career-matching",
+      "capability": "EXP_CAREER_MATCHING",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ILOSTAT",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "labour_statistics",
+            "employment",
+            "occupation",
+            "earnings",
+            "working_time",
+            "labour_market"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-remote-work",
+      "capability": "EXP_REMOTE_WORK",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-freelancing",
+      "capability": "EXP_FREELANCING",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-internships",
+      "capability": "EXP_INTERNSHIPS",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-professional-networking",
+      "capability": "EXP_PROFESSIONAL_NETWORKING",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-financial-literacy",
+      "capability": "EXP_FINANCIAL_LITERACY",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "WORLD_BANK",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "macro_indicators",
+            "country_economics",
+            "development_data"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    },
+    {
+      "serviceId": "exp-job-and-skills-matching",
+      "capability": "EXP_JOB_AND_SKILLS_MATCHING",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providers": [
+        {
+          "id": "ESCO",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "job_search",
+            "job_matching",
+            "skills",
+            "occupations",
+            "career_guidance"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ONET",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "occupations",
+            "skills",
+            "knowledge",
+            "work_activities",
+            "work_context",
+            "career_exploration"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "LOCAL_PROVIDER_ROUTER",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "local_businesses",
+            "professional_services",
+            "merchant_directory",
+            "provider_discovery"
+          ],
+          "executionEligible": false
+        },
+        {
+          "id": "ILOSTAT",
+          "role": "candidate_provider_or_router",
+          "capabilities": [
+            "labour_statistics",
+            "employment",
+            "occupation",
+            "earnings",
+            "working_time",
+            "labour_market"
+          ],
+          "executionEligible": false
+        }
+      ],
+      "requiredRuntimeChecks": [
+        "providerCapability",
+        "jurisdiction",
+        "freshness",
+        "inputMapping",
+        "resultSchema",
+        "transactionAndPaymentGating"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "NOT_APPLICABLE",
+        "rule": "Only executable when a verified provider, required permissions, and payment/transaction prerequisites exist."
+      }
+    }
+  ]
+}

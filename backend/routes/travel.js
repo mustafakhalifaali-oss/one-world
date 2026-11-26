@@ -1,5 +1,6 @@
 const { searchFlights } = require('../providers/serpapi');
-const { read, write, id } = require('../core/repository');
+const { read, append, id } = require('../core/repository');
+const { currentUser } = require('../core/auth');
 
 function json(res, status, data) {
   res.writeHead(status, {
@@ -8,24 +9,6 @@ function json(res, status, data) {
   });
 
   res.end(JSON.stringify(data));
-}
-
-async function getUser(req) {
-  const header = req.headers.authorization || '';
-
-  if (!header.startsWith('Bearer ')) {
-    return null;
-  }
-
-  const token = header.slice(7).trim();
-
-  const session = (await read('sessions', []))
-    .find(x => x.token === token);
-
-  if (!session) return null;
-
-  return (await read('users', []))
-    .find(x => x.id === session.userId) || null;
 }
 
 async function body(req) {
@@ -159,7 +142,7 @@ async function travelRoute(req, res) {
     req.method === 'POST' &&
     url.pathname === '/api/travel/flights/select'
   ) {
-    const user = await getUser(req);
+    const user = await currentUser(req);
 
     if (!user) {
       return json(res, 401, {
@@ -175,8 +158,6 @@ async function travelRoute(req, res) {
           error: 'offerId is required'
         });
       }
-
-      const orders = await read('orders', []);
 
       const order = {
         id: id('flight'),
@@ -194,8 +175,7 @@ async function travelRoute(req, res) {
         createdAt: new Date().toISOString()
       };
 
-      orders.push(order);
-      await write('orders', orders);
+      await append('orders', order);
 
       return json(res, 201, {
         success: true,

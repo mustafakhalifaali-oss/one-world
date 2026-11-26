@@ -1,0 +1,5851 @@
+{
+  "artifact": "ONE_WORLD_WORK_ECONOMY_SERVICE_OPTION_UNIVERSE_RESEARCH_WAVE2",
+  "version": "V1",
+  "date": "2026-09-10",
+  "canonicalServices": 44,
+  "numericCeiling": null,
+  "status": "RESEARCHED_BASELINE_REQUIRES_PROVIDER_AND_RUNTIME_VALIDATION",
+  "policy": "ONE_WORLD_285_SERVICE_OPTION_UNIVERSE_POLICY_V1",
+  "researchBasis": [
+    {
+      "id": "ESCO",
+      "name": "European Commission ESCO",
+      "use": "occupations, skills, job matching, career guidance",
+      "url": "https://esco.ec.europa.eu/en/use-esco/use-esco-services-api/esco-web-service-api"
+    },
+    {
+      "id": "ONET",
+      "name": "U.S. Department of Labor O*NET",
+      "use": "occupations, tasks, skills, worker requirements, job matching",
+      "url": "https://www.onetonline.org/help/onet/webservices"
+    },
+    {
+      "id": "ILO",
+      "name": "ILO ILOSTAT",
+      "use": "employment, occupations, wages, working time, labour market indicators",
+      "url": "https://ilostat.ilo.org/data/"
+    },
+    {
+      "id": "WB",
+      "name": "World Bank Indicators / Jobs",
+      "use": "cross-country labour and jobs indicators",
+      "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392"
+    },
+    {
+      "id": "SBA",
+      "name": "U.S. Small Business Administration",
+      "use": "business lifecycle, registration, licensing, finance, operations",
+      "url": "https://www.sba.gov/business-guide"
+    }
+  ],
+  "rules": [
+    "No artificial option/group ceiling",
+    "No new canonical service IDs",
+    "Existing baseline is preserved as legacyBaseline for traceability",
+    "Research expansion is service-specific; cross-service relationships are not option atoms",
+    "Provider-specific executable capabilities require provider validation"
+  ],
+  "services": [
+    {
+      "serviceId": "work-jobs",
+      "name": "Jobs",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "role",
+          "label": {
+            "ar": "نوع الفرصة",
+            "en": "Opportunity"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "employment",
+          "label": {
+            "ar": "التوظيف",
+            "en": "Employment"
+          },
+          "choiceCount": 9,
+          "choices": [
+            "دوام كامل",
+            "دوام جزئي",
+            "عن بُعد",
+            "هجين",
+            "مستقل",
+            "عقد",
+            "مؤقت",
+            "تدريب",
+            "موسمي"
+          ]
+        },
+        {
+          "key": "seniority",
+          "label": {
+            "ar": "الخبرة",
+            "en": "Seniority"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "مبتدئ",
+            "متوسط",
+            "خبير",
+            "إدارة",
+            "تنفيذي",
+            "تدريب"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "search_scope",
+          "label": "search_scope",
+          "values": [
+            "وظائف حسب المهنة",
+            "وظائف حسب المهارات",
+            "وظائف حسب الصناعة",
+            "وظائف حسب الموقع",
+            "وظائف عن بُعد"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "work_schedule",
+          "label": "work_schedule",
+          "values": [
+            "دوام كامل",
+            "دوام جزئي",
+            "عقد",
+            "مؤقت",
+            "موسمي",
+            "مرن"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "workplace",
+          "label": "workplace",
+          "values": [
+            "حضوري",
+            "هجين",
+            "عن بُعد"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "application_stage",
+          "label": "application_stage",
+          "values": [
+            "اكتشاف",
+            "حفظ",
+            "تقديم",
+            "متابعة الطلب"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 18
+    },
+    {
+      "serviceId": "work-business",
+      "name": "Business",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "business_stage",
+          "label": "business_stage",
+          "values": [
+            "فكرة",
+            "تأسيس",
+            "تشغيل",
+            "نمو",
+            "توسع",
+            "إغلاق/بيع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "legal_structure",
+          "label": "legal_structure",
+          "values": [
+            "مؤسسة فردية",
+            "شركة أشخاص",
+            "شركة ذات مسؤولية محدودة",
+            "شركة مساهمة",
+            "غير ربحي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "business_need",
+          "label": "business_need",
+          "values": [
+            "تسجيل",
+            "ترخيص",
+            "ضرائب",
+            "تمويل",
+            "تأمين",
+            "محاسبة",
+            "موارد بشرية",
+            "تسويق",
+            "مشتريات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "location_scope",
+          "label": "location_scope",
+          "values": [
+            "محلي",
+            "وطني",
+            "دولي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 23
+    },
+    {
+      "serviceId": "work-professional-services",
+      "name": "Professional Services",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "service_delivery",
+          "label": "service_delivery",
+          "values": [
+            "استشارة",
+            "مشروع محدد",
+            "اشتراك",
+            "دعم مستمر",
+            "تدقيق/مراجعة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "professional_area",
+          "label": "professional_area",
+          "values": [
+            "قانون",
+            "محاسبة",
+            "تقنية",
+            "تصميم",
+            "هندسة",
+            "استشارات إدارية",
+            "تسويق",
+            "موارد بشرية"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "provider_type",
+          "label": "provider_type",
+          "values": [
+            "فرد مستقل",
+            "شركة",
+            "وكالة",
+            "مكتب متخصص"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "engagement",
+          "label": "engagement",
+          "values": [
+            "عن بُعد",
+            "حضوري",
+            "هجين"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 20
+    },
+    {
+      "serviceId": "work-global-opportunities",
+      "name": "Global Opportunities",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "role",
+          "label": {
+            "ar": "نوع الفرصة",
+            "en": "Opportunity"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "employment",
+          "label": {
+            "ar": "التوظيف",
+            "en": "Employment"
+          },
+          "choiceCount": 9,
+          "choices": [
+            "دوام كامل",
+            "دوام جزئي",
+            "عن بُعد",
+            "هجين",
+            "مستقل",
+            "عقد",
+            "مؤقت",
+            "تدريب",
+            "موسمي"
+          ]
+        },
+        {
+          "key": "seniority",
+          "label": {
+            "ar": "الخبرة",
+            "en": "Seniority"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "مبتدئ",
+            "متوسط",
+            "خبير",
+            "إدارة",
+            "تنفيذي",
+            "تدريب"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "opportunity_type",
+          "label": "opportunity_type",
+          "values": [
+            "وظيفة دولية",
+            "منحة/تمويل",
+            "تدريب",
+            "تبادل/زمالة",
+            "تعاقد دولي",
+            "مشروع دولي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "destination_scope",
+          "label": "destination_scope",
+          "values": [
+            "بلد محدد",
+            "منطقة",
+            "عالمي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "eligibility",
+          "label": "eligibility",
+          "values": [
+            "جنسية",
+            "إقامة",
+            "مؤهل",
+            "خبرة",
+            "لغة",
+            "تصريح عمل"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "application",
+          "label": "application",
+          "values": [
+            "استكشاف",
+            "مطابقة",
+            "حفظ",
+            "تقديم",
+            "متابعة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 20
+    },
+    {
+      "serviceId": "work-startups-entrepreneurship",
+      "name": "Startups & Entrepreneurship",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "startup_stage",
+          "label": "startup_stage",
+          "values": [
+            "فكرة",
+            "تحقق من السوق",
+            "MVP",
+            "إطلاق",
+            "نمو",
+            "توسع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "support_need",
+          "label": "support_need",
+          "values": [
+            "تمويل",
+            "احتضان",
+            "تسريع",
+            "إرشاد",
+            "قانوني",
+            "محاسبي",
+            "تقني",
+            "تسويق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "funding_stage",
+          "label": "funding_stage",
+          "values": [
+            "تمويل ذاتي",
+            "منحة",
+            "تمويل أولي",
+            "Seed",
+            "Series A+",
+            "تمويل دين"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "market",
+          "label": "market",
+          "values": [
+            "B2B",
+            "B2C",
+            "B2G",
+            "منصة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 24
+    },
+    {
+      "serviceId": "work-finance",
+      "name": "Finance",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "finance",
+          "label": {
+            "ar": "الخدمة المالية",
+            "en": "Finance service"
+          },
+          "choiceCount": 14,
+          "choices": [
+            "حسابات بنكية",
+            "بطاقات",
+            "تحويلات",
+            "دفع فواتير",
+            "قروض",
+            "تمويل",
+            "ادخار",
+            "استثمار",
+            "تأمين",
+            "ضرائب",
+            "ميزانية شخصية",
+            "أسعار الذهب",
+            "عملات",
+            "أسواق"
+          ]
+        },
+        {
+          "key": "payment",
+          "label": {
+            "ar": "طريقة الدفع",
+            "en": "Payment method"
+          },
+          "choiceCount": 8,
+          "choices": [
+            "بطاقة بنكية",
+            "تحويل مصرفي",
+            "محفظة رقمية",
+            "دفع إلكتروني",
+            "دفع دوري",
+            "فاتورة",
+            "استرداد",
+            "قسيمة"
+          ]
+        },
+        {
+          "key": "view",
+          "label": {
+            "ar": "العرض",
+            "en": "View"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "الرصيد",
+            "الحركة",
+            "الرسوم",
+            "الأسعار",
+            "السجل",
+            "التنبيهات"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "instrument",
+          "label": "instrument",
+          "values": [
+            "حساب",
+            "بطاقة",
+            "تحويل",
+            "قرض",
+            "ادخار",
+            "استثمار",
+            "تأمين",
+            "ضريبة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "financial_goal",
+          "label": "financial_goal",
+          "values": [
+            "إدارة نقدية",
+            "ادخار",
+            "تمويل",
+            "استثمار",
+            "حماية",
+            "تخطيط ضريبي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "risk_profile",
+          "label": "risk_profile",
+          "values": [
+            "محافظ",
+            "متوازن",
+            "نمو",
+            "مرتفع المخاطر"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "statement_view",
+          "label": "statement_view",
+          "values": [
+            "رصيد",
+            "حركات",
+            "رسوم",
+            "أسعار",
+            "كشف حساب",
+            "تنبيهات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 24
+    },
+    {
+      "serviceId": "work-payments",
+      "name": "Payments",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "finance",
+          "label": {
+            "ar": "الخدمة المالية",
+            "en": "Finance service"
+          },
+          "choiceCount": 14,
+          "choices": [
+            "حسابات بنكية",
+            "بطاقات",
+            "تحويلات",
+            "دفع فواتير",
+            "قروض",
+            "تمويل",
+            "ادخار",
+            "استثمار",
+            "تأمين",
+            "ضرائب",
+            "ميزانية شخصية",
+            "أسعار الذهب",
+            "عملات",
+            "أسواق"
+          ]
+        },
+        {
+          "key": "payment",
+          "label": {
+            "ar": "طريقة الدفع",
+            "en": "Payment method"
+          },
+          "choiceCount": 8,
+          "choices": [
+            "بطاقة بنكية",
+            "تحويل مصرفي",
+            "محفظة رقمية",
+            "دفع إلكتروني",
+            "دفع دوري",
+            "فاتورة",
+            "استرداد",
+            "قسيمة"
+          ]
+        },
+        {
+          "key": "view",
+          "label": {
+            "ar": "العرض",
+            "en": "View"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "الرصيد",
+            "الحركة",
+            "الرسوم",
+            "الأسعار",
+            "السجل",
+            "التنبيهات"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "payment_rail",
+          "label": "payment_rail",
+          "values": [
+            "بطاقة",
+            "تحويل بنكي",
+            "محفظة رقمية",
+            "دفع إلكتروني",
+            "دفع دوري",
+            "نقد/نقاط بيع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "payment_flow",
+          "label": "payment_flow",
+          "values": [
+            "دفع",
+            "تحصيل",
+            "استرداد",
+            "تسوية",
+            "تفويض",
+            "نزاع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "currency_scope",
+          "label": "currency_scope",
+          "values": [
+            "محلي",
+            "دولي",
+            "متعدد العملات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "status",
+          "label": "status",
+          "values": [
+            "معلق",
+            "مكتمل",
+            "فشل",
+            "مسترد",
+            "متنازع عليه"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 20
+    },
+    {
+      "serviceId": "work-banking-financial-services",
+      "name": "Banking & Financial Services",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "finance",
+          "label": {
+            "ar": "الخدمة المالية",
+            "en": "Finance service"
+          },
+          "choiceCount": 14,
+          "choices": [
+            "حسابات بنكية",
+            "بطاقات",
+            "تحويلات",
+            "دفع فواتير",
+            "قروض",
+            "تمويل",
+            "ادخار",
+            "استثمار",
+            "تأمين",
+            "ضرائب",
+            "ميزانية شخصية",
+            "أسعار الذهب",
+            "عملات",
+            "أسواق"
+          ]
+        },
+        {
+          "key": "payment",
+          "label": {
+            "ar": "طريقة الدفع",
+            "en": "Payment method"
+          },
+          "choiceCount": 8,
+          "choices": [
+            "بطاقة بنكية",
+            "تحويل مصرفي",
+            "محفظة رقمية",
+            "دفع إلكتروني",
+            "دفع دوري",
+            "فاتورة",
+            "استرداد",
+            "قسيمة"
+          ]
+        },
+        {
+          "key": "view",
+          "label": {
+            "ar": "العرض",
+            "en": "View"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "الرصيد",
+            "الحركة",
+            "الرسوم",
+            "الأسعار",
+            "السجل",
+            "التنبيهات"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "account_product",
+          "label": "account_product",
+          "values": [
+            "حساب جاري",
+            "حساب توفير",
+            "حساب أعمال",
+            "وديعة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "credit_product",
+          "label": "credit_product",
+          "values": [
+            "بطاقة ائتمان",
+            "تمويل شخصي",
+            "تمويل أعمال",
+            "رهن عقاري"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "transfer",
+          "label": "transfer",
+          "values": [
+            "محلي",
+            "دولي",
+            "تحويل فوري",
+            "حوالة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "banking_action",
+          "label": "banking_action",
+          "values": [
+            "فتح/طلب",
+            "إدارة",
+            "كشف",
+            "رسوم",
+            "دعم"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 17
+    },
+    {
+      "serviceId": "work-budget-personal-finance",
+      "name": "Budget & Personal Finance",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "finance",
+          "label": {
+            "ar": "الخدمة المالية",
+            "en": "Finance service"
+          },
+          "choiceCount": 14,
+          "choices": [
+            "حسابات بنكية",
+            "بطاقات",
+            "تحويلات",
+            "دفع فواتير",
+            "قروض",
+            "تمويل",
+            "ادخار",
+            "استثمار",
+            "تأمين",
+            "ضرائب",
+            "ميزانية شخصية",
+            "أسعار الذهب",
+            "عملات",
+            "أسواق"
+          ]
+        },
+        {
+          "key": "payment",
+          "label": {
+            "ar": "طريقة الدفع",
+            "en": "Payment method"
+          },
+          "choiceCount": 8,
+          "choices": [
+            "بطاقة بنكية",
+            "تحويل مصرفي",
+            "محفظة رقمية",
+            "دفع إلكتروني",
+            "دفع دوري",
+            "فاتورة",
+            "استرداد",
+            "قسيمة"
+          ]
+        },
+        {
+          "key": "view",
+          "label": {
+            "ar": "العرض",
+            "en": "View"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "الرصيد",
+            "الحركة",
+            "الرسوم",
+            "الأسعار",
+            "السجل",
+            "التنبيهات"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "budget_method",
+          "label": "budget_method",
+          "values": [
+            "ميزانية صفرية",
+            "50/30/20",
+            "مظاريف",
+            "مرن"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "goal",
+          "label": "goal",
+          "values": [
+            "طوارئ",
+            "ديون",
+            "منزل",
+            "تعليم",
+            "تقاعد",
+            "استثمار"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "cashflow",
+          "label": "cashflow",
+          "values": [
+            "دخل",
+            "مصروفات ثابتة",
+            "مصروفات متغيرة",
+            "ديون",
+            "اشتراكات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "analysis",
+          "label": "analysis",
+          "values": [
+            "إنفاق حسب الفئة",
+            "اتجاهات",
+            "صافي الثروة",
+            "توقع نقدي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 19
+    },
+    {
+      "serviceId": "work-gold-metals",
+      "name": "Gold & Metals",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "finance",
+          "label": {
+            "ar": "الخدمة المالية",
+            "en": "Finance service"
+          },
+          "choiceCount": 14,
+          "choices": [
+            "حسابات بنكية",
+            "بطاقات",
+            "تحويلات",
+            "دفع فواتير",
+            "قروض",
+            "تمويل",
+            "ادخار",
+            "استثمار",
+            "تأمين",
+            "ضرائب",
+            "ميزانية شخصية",
+            "أسعار الذهب",
+            "عملات",
+            "أسواق"
+          ]
+        },
+        {
+          "key": "payment",
+          "label": {
+            "ar": "طريقة الدفع",
+            "en": "Payment method"
+          },
+          "choiceCount": 8,
+          "choices": [
+            "بطاقة بنكية",
+            "تحويل مصرفي",
+            "محفظة رقمية",
+            "دفع إلكتروني",
+            "دفع دوري",
+            "فاتورة",
+            "استرداد",
+            "قسيمة"
+          ]
+        },
+        {
+          "key": "view",
+          "label": {
+            "ar": "العرض",
+            "en": "View"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "الرصيد",
+            "الحركة",
+            "الرسوم",
+            "الأسعار",
+            "السجل",
+            "التنبيهات"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "metal",
+          "label": "metal",
+          "values": [
+            "ذهب",
+            "فضة",
+            "بلاتين",
+            "بلاديوم"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "instrument",
+          "label": "instrument",
+          "values": [
+            "سبائك",
+            "عملات",
+            "مجوهرات",
+            "حساب/أداة استثمارية"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "market_view",
+          "label": "market_view",
+          "values": [
+            "سعر فوري",
+            "سعر تاريخي",
+            "عملة التسعير",
+            "فروق شراء/بيع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "transaction",
+          "label": "transaction",
+          "values": [
+            "شراء",
+            "بيع",
+            "مقارنة",
+            "تخزين/حفظ"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 16
+    },
+    {
+      "serviceId": "work-marketplace",
+      "name": "Marketplace",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "category",
+          "label": {
+            "ar": "الفئة",
+            "en": "Category"
+          },
+          "choiceCount": 14,
+          "choices": [
+            "إلكترونيات",
+            "أزياء",
+            "منزل",
+            "بقالة",
+            "جمال وعناية",
+            "أطفال",
+            "رياضة",
+            "سيارات",
+            "كتب",
+            "هدايا",
+            "مكتبيات",
+            "أجهزة",
+            "قطع غيار",
+            "حيوانات أليفة"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "نوع الطلب",
+            "en": "Mode"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "شراء",
+            "مقارنة",
+            "عرض",
+            "طلب",
+            "حجز",
+            "توصيل"
+          ]
+        },
+        {
+          "key": "delivery",
+          "label": {
+            "ar": "التسليم",
+            "en": "Delivery"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استلام من المتجر",
+            "توصيل عادي",
+            "توصيل سريع",
+            "توصيل في نفس اليوم",
+            "توصيل مجدول",
+            "توصيل مبرد"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "listing_type",
+          "label": "listing_type",
+          "values": [
+            "منتج جديد",
+            "مستعمل",
+            "خدمة",
+            "عرض محلي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "category_scope",
+          "label": "category_scope",
+          "values": [
+            "إلكترونيات",
+            "أزياء",
+            "منزل",
+            "سيارات",
+            "كتب",
+            "رياضة",
+            "أطفال",
+            "أجهزة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "fulfillment",
+          "label": "fulfillment",
+          "values": [
+            "استلام",
+            "شحن",
+            "توصيل سريع",
+            "موعد مجدول"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "commerce_action",
+          "label": "commerce_action",
+          "values": [
+            "بحث",
+            "مقارنة",
+            "شراء",
+            "بيع",
+            "حجز"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 21
+    },
+    {
+      "serviceId": "exp-business-dashboard",
+      "name": "Business Dashboard",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "business_area",
+          "label": "business_area",
+          "values": [
+            "المبيعات",
+            "العملاء",
+            "الطلبات",
+            "المنتجات",
+            "الخدمات",
+            "المخزون",
+            "التسويق",
+            "المالية"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "time_scope",
+          "label": "time_scope",
+          "values": [
+            "اليوم",
+            "أسبوع",
+            "شهر",
+            "ربع سنة",
+            "سنة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "access_scope",
+          "label": "access_scope",
+          "values": [
+            "مالك",
+            "مدير",
+            "موظف",
+            "محاسب",
+            "مسوق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "output",
+          "label": "output",
+          "values": [
+            "لوحة مؤشرات",
+            "تقرير",
+            "تنبيه",
+            "إجراء"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 22
+    },
+    {
+      "serviceId": "exp-business-profile",
+      "name": "Business Profile",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "listing_entity",
+          "label": "listing_entity",
+          "values": [
+            "شركة",
+            "منتج",
+            "خدمة",
+            "عرض"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "visibility",
+          "label": "visibility",
+          "values": [
+            "عام",
+            "محلي",
+            "مخفي/مسودة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "discovery",
+          "label": "discovery",
+          "values": [
+            "بحث نصي",
+            "فئة",
+            "موقع",
+            "مرشح/فلتر"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "quality",
+          "label": "quality",
+          "values": [
+            "موثق",
+            "بيانات مكتملة",
+            "صور",
+            "ساعات/توافر"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 15
+    },
+    {
+      "serviceId": "exp-merchant-registration",
+      "name": "Merchant Registration",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "business_stage",
+          "label": "business_stage",
+          "values": [
+            "فكرة",
+            "تأسيس",
+            "تشغيل",
+            "نمو",
+            "توسع",
+            "إغلاق/بيع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "legal_structure",
+          "label": "legal_structure",
+          "values": [
+            "مؤسسة فردية",
+            "شركة أشخاص",
+            "شركة ذات مسؤولية محدودة",
+            "شركة مساهمة",
+            "غير ربحي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "business_need",
+          "label": "business_need",
+          "values": [
+            "تسجيل",
+            "ترخيص",
+            "ضرائب",
+            "تمويل",
+            "تأمين",
+            "محاسبة",
+            "موارد بشرية",
+            "تسويق",
+            "مشتريات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "location_scope",
+          "label": "location_scope",
+          "values": [
+            "محلي",
+            "وطني",
+            "دولي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 23
+    },
+    {
+      "serviceId": "exp-business-verification",
+      "name": "Business Verification",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "business_stage",
+          "label": "business_stage",
+          "values": [
+            "فكرة",
+            "تأسيس",
+            "تشغيل",
+            "نمو",
+            "توسع",
+            "إغلاق/بيع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "legal_structure",
+          "label": "legal_structure",
+          "values": [
+            "مؤسسة فردية",
+            "شركة أشخاص",
+            "شركة ذات مسؤولية محدودة",
+            "شركة مساهمة",
+            "غير ربحي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "business_need",
+          "label": "business_need",
+          "values": [
+            "تسجيل",
+            "ترخيص",
+            "ضرائب",
+            "تمويل",
+            "تأمين",
+            "محاسبة",
+            "موارد بشرية",
+            "تسويق",
+            "مشتريات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "location_scope",
+          "label": "location_scope",
+          "values": [
+            "محلي",
+            "وطني",
+            "دولي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 23
+    },
+    {
+      "serviceId": "exp-business-listings",
+      "name": "Business Listings",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "listing_entity",
+          "label": "listing_entity",
+          "values": [
+            "شركة",
+            "منتج",
+            "خدمة",
+            "عرض"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "visibility",
+          "label": "visibility",
+          "values": [
+            "عام",
+            "محلي",
+            "مخفي/مسودة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "discovery",
+          "label": "discovery",
+          "values": [
+            "بحث نصي",
+            "فئة",
+            "موقع",
+            "مرشح/فلتر"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "quality",
+          "label": "quality",
+          "values": [
+            "موثق",
+            "بيانات مكتملة",
+            "صور",
+            "ساعات/توافر"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 15
+    },
+    {
+      "serviceId": "exp-products",
+      "name": "Products",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "category",
+          "label": {
+            "ar": "الفئة",
+            "en": "Category"
+          },
+          "choiceCount": 14,
+          "choices": [
+            "إلكترونيات",
+            "أزياء",
+            "منزل",
+            "بقالة",
+            "جمال وعناية",
+            "أطفال",
+            "رياضة",
+            "سيارات",
+            "كتب",
+            "هدايا",
+            "مكتبيات",
+            "أجهزة",
+            "قطع غيار",
+            "حيوانات أليفة"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "نوع الطلب",
+            "en": "Mode"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "شراء",
+            "مقارنة",
+            "عرض",
+            "طلب",
+            "حجز",
+            "توصيل"
+          ]
+        },
+        {
+          "key": "delivery",
+          "label": {
+            "ar": "التسليم",
+            "en": "Delivery"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استلام من المتجر",
+            "توصيل عادي",
+            "توصيل سريع",
+            "توصيل في نفس اليوم",
+            "توصيل مجدول",
+            "توصيل مبرد"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "product_type",
+          "label": "product_type",
+          "values": [
+            "سلعة مادية",
+            "منتج رقمي",
+            "اشتراك",
+            "حزمة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "product_state",
+          "label": "product_state",
+          "values": [
+            "جديد",
+            "مستعمل",
+            "مجدد",
+            "حسب الطلب"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "commerce",
+          "label": "commerce",
+          "values": [
+            "شراء",
+            "مقارنة",
+            "بيع",
+            "إضافة للمفضلة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "fulfillment",
+          "label": "fulfillment",
+          "values": [
+            "شحن",
+            "استلام",
+            "توصيل سريع",
+            "توصيل مجدول"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 16
+    },
+    {
+      "serviceId": "exp-services",
+      "name": "Services",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "service_type",
+          "label": "service_type",
+          "values": [
+            "استشارة",
+            "تنفيذ",
+            "صيانة",
+            "دعم",
+            "اشتراك"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "provider",
+          "label": "provider",
+          "values": [
+            "فرد",
+            "شركة",
+            "وكالة",
+            "مؤسسة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "delivery",
+          "label": "delivery",
+          "values": [
+            "حضوري",
+            "عن بُعد",
+            "هجين"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "request",
+          "label": "request",
+          "values": [
+            "عرض سعر",
+            "حجز",
+            "طلب خدمة",
+            "متابعة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 16
+    },
+    {
+      "serviceId": "exp-offers",
+      "name": "Offers",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "offer_type",
+          "label": "offer_type",
+          "values": [
+            "خصم",
+            "سعر ترويجي",
+            "حزمة",
+            "هدية",
+            "شحن مجاني",
+            "عرض محدود"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "eligibility",
+          "label": "eligibility",
+          "values": [
+            "الجميع",
+            "عملاء جدد",
+            "أعضاء",
+            "حسب الموقع",
+            "حسب المنتج"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "validity",
+          "label": "validity",
+          "values": [
+            "محدد التاريخ",
+            "محدود الكمية",
+            "دائم"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "action",
+          "label": "action",
+          "values": [
+            "عرض التفاصيل",
+            "حفظ",
+            "استخدام"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 17
+    },
+    {
+      "serviceId": "exp-coupons",
+      "name": "Coupons",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "coupon_type",
+          "label": "coupon_type",
+          "values": [
+            "نسبة مئوية",
+            "مبلغ ثابت",
+            "شحن مجاني",
+            "اشترِ واحصل"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "restriction",
+          "label": "restriction",
+          "values": [
+            "حد أدنى للطلب",
+            "منتجات محددة",
+            "فئة محددة",
+            "متجر محدد"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "validity",
+          "label": "validity",
+          "values": [
+            "تاريخ انتهاء",
+            "عدد استخدامات",
+            "مرة لكل مستخدم"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "redemption",
+          "label": "redemption",
+          "values": [
+            "أونلاين",
+            "نقطة بيع",
+            "تطبيق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 14
+    },
+    {
+      "serviceId": "exp-orders",
+      "name": "Orders",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "order_stage",
+          "label": "order_stage",
+          "values": [
+            "مسودة",
+            "مؤكد",
+            "قيد التنفيذ",
+            "مشحون",
+            "مكتمل",
+            "ملغى"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "fulfillment",
+          "label": "fulfillment",
+          "values": [
+            "توصيل",
+            "استلام",
+            "خدمة مجدولة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "payment_state",
+          "label": "payment_state",
+          "values": [
+            "غير مدفوع",
+            "مدفوع",
+            "مسترد جزئياً",
+            "مسترد"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "order_action",
+          "label": "order_action",
+          "values": [
+            "تتبع",
+            "تعديل",
+            "إلغاء",
+            "استرداد",
+            "فاتورة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 18
+    },
+    {
+      "serviceId": "exp-customer-management",
+      "name": "Customer Management",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "customer_type",
+          "label": "customer_type",
+          "values": [
+            "فرد",
+            "شركة",
+            "عميل محتمل",
+            "عميل حالي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "lifecycle",
+          "label": "lifecycle",
+          "values": [
+            "جديد",
+            "نشط",
+            "غير نشط",
+            "محتمل",
+            "مفقود"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "record",
+          "label": "record",
+          "values": [
+            "بيانات اتصال",
+            "تفضيلات",
+            "مشتريات",
+            "طلبات دعم",
+            "ملاحظات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "action",
+          "label": "action",
+          "values": [
+            "إضافة",
+            "تعديل",
+            "تقسيم",
+            "تواصل",
+            "حذف/أرشفة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 19
+    },
+    {
+      "serviceId": "exp-reviews",
+      "name": "Reviews",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "review_target",
+          "label": "review_target",
+          "values": [
+            "منتج",
+            "خدمة",
+            "شركة",
+            "بائع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "rating",
+          "label": "rating",
+          "values": [
+            "نجمة/درجة",
+            "جودة",
+            "قيمة",
+            "سرعة",
+            "خدمة عملاء"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "review_state",
+          "label": "review_state",
+          "values": [
+            "جديد",
+            "منشور",
+            "مبلغ عنه",
+            "مراجَع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "action",
+          "label": "action",
+          "values": [
+            "كتابة",
+            "قراءة",
+            "رد",
+            "إبلاغ"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 17
+    },
+    {
+      "serviceId": "exp-business-analytics",
+      "name": "Business Analytics",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "metric",
+          "label": "metric",
+          "values": [
+            "مبيعات",
+            "عملاء",
+            "طلبات",
+            "تحويل",
+            "احتفاظ",
+            "تكلفة اكتساب",
+            "هامش"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "dimension",
+          "label": "dimension",
+          "values": [
+            "زمن",
+            "منتج",
+            "خدمة",
+            "قناة",
+            "موقع",
+            "شريحة عملاء"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "analysis",
+          "label": "analysis",
+          "values": [
+            "وصفي",
+            "تشخيصي",
+            "تنبؤي",
+            "مقارنة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "output",
+          "label": "output",
+          "values": [
+            "لوحة",
+            "تقرير",
+            "تنبيه",
+            "تصدير"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 21
+    },
+    {
+      "serviceId": "exp-revenue-analytics",
+      "name": "Revenue Analytics",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "revenue_stream",
+          "label": "revenue_stream",
+          "values": [
+            "مبيعات",
+            "اشتراكات",
+            "رسوم",
+            "عمولات",
+            "إعلانات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "metric",
+          "label": "metric",
+          "values": [
+            "إيراد إجمالي",
+            "إيراد صافٍ",
+            "MRR",
+            "ARR",
+            "ARPU",
+            "هامش"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "dimension",
+          "label": "dimension",
+          "values": [
+            "منتج",
+            "خدمة",
+            "قناة",
+            "منطقة",
+            "عميل"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "forecast",
+          "label": "forecast",
+          "values": [
+            "فعلي",
+            "متوقع",
+            "سيناريو متفائل",
+            "سيناريو محافظ"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 20
+    },
+    {
+      "serviceId": "exp-marketing-tools",
+      "name": "Marketing Tools",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "channel",
+          "label": "channel",
+          "values": [
+            "بحث",
+            "اجتماعي",
+            "بريد",
+            "رسائل",
+            "إعلانات عرض",
+            "إعلانات فيديو"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "campaign_goal",
+          "label": "campaign_goal",
+          "values": [
+            "وعي",
+            "زيارات",
+            "عملاء محتملون",
+            "مبيعات",
+            "احتفاظ"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "audience",
+          "label": "audience",
+          "values": [
+            "جديدة",
+            "إعادة استهداف",
+            "مشابهة",
+            "عملاء حاليون"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "measurement",
+          "label": "measurement",
+          "values": [
+            "نقرات",
+            "تحويلات",
+            "CPA",
+            "ROAS",
+            "احتفاظ"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 20
+    },
+    {
+      "serviceId": "exp-sponsored-listings",
+      "name": "Sponsored Listings",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "ad_format",
+          "label": "ad_format",
+          "values": [
+            "بحث",
+            "عرض",
+            "فيديو",
+            "اجتماعي",
+            "رعاية/إدراج"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "objective",
+          "label": "objective",
+          "values": [
+            "وعي",
+            "زيارات",
+            "عملاء محتملون",
+            "مبيعات",
+            "تثبيت"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "targeting",
+          "label": "targeting",
+          "values": [
+            "موقع",
+            "اهتمامات",
+            "كلمات مفتاحية",
+            "سياق",
+            "جمهور أولي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "budget",
+          "label": "budget",
+          "values": [
+            "يومي",
+            "إجمالي الحملة",
+            "مزاد",
+            "سقف إنفاق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 19
+    },
+    {
+      "serviceId": "exp-advertising-center",
+      "name": "Advertising Center",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "ad_format",
+          "label": "ad_format",
+          "values": [
+            "بحث",
+            "عرض",
+            "فيديو",
+            "اجتماعي",
+            "رعاية/إدراج"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "objective",
+          "label": "objective",
+          "values": [
+            "وعي",
+            "زيارات",
+            "عملاء محتملون",
+            "مبيعات",
+            "تثبيت"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "targeting",
+          "label": "targeting",
+          "values": [
+            "موقع",
+            "اهتمامات",
+            "كلمات مفتاحية",
+            "سياق",
+            "جمهور أولي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "budget",
+          "label": "budget",
+          "values": [
+            "يومي",
+            "إجمالي الحملة",
+            "مزاد",
+            "سقف إنفاق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 19
+    },
+    {
+      "serviceId": "exp-business-messaging",
+      "name": "Business Messaging",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "channel",
+          "label": "channel",
+          "values": [
+            "بريد",
+            "SMS",
+            "دردشة",
+            "إشعارات",
+            "رسائل داخل التطبيق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "purpose",
+          "label": "purpose",
+          "values": [
+            "دعم",
+            "مبيعات",
+            "تحديث طلب",
+            "تنبيه",
+            "تسويق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "audience",
+          "label": "audience",
+          "values": [
+            "فرد",
+            "شريحة",
+            "عميل طلب",
+            "موظف"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "automation",
+          "label": "automation",
+          "values": [
+            "يدوي",
+            "قالب",
+            "مجدول",
+            "حدثي"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 18
+    },
+    {
+      "serviceId": "exp-business-staff-accounts",
+      "name": "Business Staff Accounts",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "role",
+          "label": "role",
+          "values": [
+            "مالك",
+            "مدير",
+            "موظف",
+            "محاسب",
+            "مسوق",
+            "دعم"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "permission",
+          "label": "permission",
+          "values": [
+            "قراءة",
+            "إنشاء",
+            "تعديل",
+            "حذف",
+            "اعتماد",
+            "إدارة مالية"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "account_state",
+          "label": "account_state",
+          "values": [
+            "نشط",
+            "معلق",
+            "دعوة معلقة",
+            "مغلق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "security",
+          "label": "security",
+          "values": [
+            "2FA",
+            "جلسات",
+            "سجل نشاط",
+            "استرداد"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 20
+    },
+    {
+      "serviceId": "exp-business-subscription-plans",
+      "name": "Business Subscription Plans",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "billing_model",
+          "label": "billing_model",
+          "values": [
+            "شهري",
+            "سنوي",
+            "حسب الاستخدام",
+            "طبقات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "plan_feature",
+          "label": "plan_feature",
+          "values": [
+            "مقاعد",
+            "تخزين",
+            "طلبات",
+            "تقارير",
+            "دعم",
+            "API"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "change",
+          "label": "change",
+          "values": [
+            "ترقية",
+            "تخفيض",
+            "إيقاف مؤقت",
+            "إلغاء",
+            "استئناف"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "billing_state",
+          "label": "billing_state",
+          "values": [
+            "تجريبي",
+            "نشط",
+            "متأخر",
+            "ملغى"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 19
+    },
+    {
+      "serviceId": "exp-ai-business-assistant",
+      "name": "AI Business Assistant",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "task",
+          "label": {
+            "ar": "المهمة",
+            "en": "AI task"
+          },
+          "choiceCount": 12,
+          "choices": [
+            "بحث",
+            "تلخيص",
+            "ترجمة",
+            "كتابة",
+            "تحليل مستند",
+            "تعلم",
+            "مسار وظيفي",
+            "مساعدة أعمال",
+            "مساعدة مالية",
+            "معلومات صحية",
+            "تخطيط سفر",
+            "تنظيم يومي"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "سريع",
+            "تفصيلي",
+            "محادثة",
+            "مستند",
+            "تحليل",
+            "تخطيط"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "task",
+          "label": "task",
+          "values": [
+            "تلخيص مستند",
+            "تحليل بيانات",
+            "صياغة",
+            "بحث",
+            "تخطيط",
+            "تحليل قرار",
+            "مساعدة عمليات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "input",
+          "label": "input",
+          "values": [
+            "مستند",
+            "نص",
+            "جدول",
+            "سجل أعمال",
+            "سؤال"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "output",
+          "label": "output",
+          "values": [
+            "ملخص",
+            "تقرير",
+            "خطة",
+            "مسودة",
+            "تحليل",
+            "قائمة إجراءات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "control",
+          "label": "control",
+          "values": [
+            "مراجعة بشرية",
+            "مصادر",
+            "درجة ثقة",
+            "حفظ"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 22
+    },
+    {
+      "serviceId": "exp-ai-career-assistant",
+      "name": "AI Career Assistant",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "role",
+          "label": {
+            "ar": "نوع الفرصة",
+            "en": "Opportunity"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "employment",
+          "label": {
+            "ar": "التوظيف",
+            "en": "Employment"
+          },
+          "choiceCount": 9,
+          "choices": [
+            "دوام كامل",
+            "دوام جزئي",
+            "عن بُعد",
+            "هجين",
+            "مستقل",
+            "عقد",
+            "مؤقت",
+            "تدريب",
+            "موسمي"
+          ]
+        },
+        {
+          "key": "seniority",
+          "label": {
+            "ar": "الخبرة",
+            "en": "Seniority"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "مبتدئ",
+            "متوسط",
+            "خبير",
+            "إدارة",
+            "تنفيذي",
+            "تدريب"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "career_task",
+          "label": "career_task",
+          "values": [
+            "اكتشاف وظائف",
+            "مطابقة مهارات",
+            "تحليل فجوة",
+            "تخطيط مسار",
+            "تحسين CV",
+            "تحضير مقابلة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "profile",
+          "label": "profile",
+          "values": [
+            "المهنة",
+            "المهارات",
+            "الخبرة",
+            "التعليم",
+            "الموقع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "job_preference",
+          "label": "job_preference",
+          "values": [
+            "دوام",
+            "عن بعد",
+            "هجين",
+            "نوع عقد",
+            "راتب"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "output",
+          "label": "output",
+          "values": [
+            "وظائف مطابقة",
+            "مهارات ناقصة",
+            "خطة تعلم",
+            "مقترحات CV"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 20
+    },
+    {
+      "serviceId": "exp-cv-resume-builder",
+      "name": "CV / Resume Builder",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "document_type",
+          "label": "document_type",
+          "values": [
+            "CV",
+            "Resume",
+            "ملف مهني",
+            "خطاب تقديم"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "target",
+          "label": "target",
+          "values": [
+            "وظيفة محددة",
+            "مهنة",
+            "صناعة",
+            "بلد"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "content",
+          "label": "content",
+          "values": [
+            "خبرة",
+            "مهارات",
+            "إنجازات",
+            "تعليم",
+            "مشاريع",
+            "شهادات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "format",
+          "label": "format",
+          "values": [
+            "ATS",
+            "PDF",
+            "نسخة مختصرة",
+            "نسخة مفصلة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 18
+    },
+    {
+      "serviceId": "exp-career-profile",
+      "name": "Career Profile",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "role",
+          "label": {
+            "ar": "نوع الفرصة",
+            "en": "Opportunity"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "employment",
+          "label": {
+            "ar": "التوظيف",
+            "en": "Employment"
+          },
+          "choiceCount": 9,
+          "choices": [
+            "دوام كامل",
+            "دوام جزئي",
+            "عن بُعد",
+            "هجين",
+            "مستقل",
+            "عقد",
+            "مؤقت",
+            "تدريب",
+            "موسمي"
+          ]
+        },
+        {
+          "key": "seniority",
+          "label": {
+            "ar": "الخبرة",
+            "en": "Seniority"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "مبتدئ",
+            "متوسط",
+            "خبير",
+            "إدارة",
+            "تنفيذي",
+            "تدريب"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "profile_component",
+          "label": "profile_component",
+          "values": [
+            "المهنة",
+            "المهارات",
+            "الخبرة",
+            "التعليم",
+            "الشهادات",
+            "مشاريع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "visibility",
+          "label": "visibility",
+          "values": [
+            "خاص",
+            "رابط عام",
+            "لأصحاب العمل"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "verification",
+          "label": "verification",
+          "values": [
+            "غير موثق",
+            "موثق جزئياً",
+            "موثق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "goal",
+          "label": "goal",
+          "values": [
+            "بحث عن عمل",
+            "تطوير مهني",
+            "تغيير مهنة",
+            "شبكات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 16
+    },
+    {
+      "serviceId": "exp-job-applications",
+      "name": "Job Applications",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "application_state",
+          "label": "application_state",
+          "values": [
+            "مسودة",
+            "مقدمة",
+            "قيد المراجعة",
+            "مقابلة",
+            "عرض",
+            "مرفوضة",
+            "منسحبة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "application_material",
+          "label": "application_material",
+          "values": [
+            "CV",
+            "خطاب تقديم",
+            "نماذج أعمال",
+            "شهادات",
+            "مراجع"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "tracking",
+          "label": "tracking",
+          "values": [
+            "موعد",
+            "تذكير",
+            "رسالة",
+            "حالة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "action",
+          "label": "action",
+          "values": [
+            "تقديم",
+            "تعديل",
+            "سحب",
+            "متابعة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 20
+    },
+    {
+      "serviceId": "exp-interview-preparation",
+      "name": "Interview Preparation",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "interview_type",
+          "label": "interview_type",
+          "values": [
+            "هاتفية",
+            "فيديو",
+            "حضورية",
+            "جماعية",
+            "تقنية"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "practice",
+          "label": "practice",
+          "values": [
+            "أسئلة سلوكية",
+            "تقنية",
+            "دراسة حالة",
+            "عرض تقديمي",
+            "تفاوض راتب"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "level",
+          "label": "level",
+          "values": [
+            "مبتدئ",
+            "متوسط",
+            "خبير",
+            "إدارة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "feedback",
+          "label": "feedback",
+          "values": [
+            "إجابة",
+            "وضوح",
+            "تقنية",
+            "لغة",
+            "ثقة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 19
+    },
+    {
+      "serviceId": "exp-career-matching",
+      "name": "Career Matching",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "role",
+          "label": {
+            "ar": "نوع الفرصة",
+            "en": "Opportunity"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "employment",
+          "label": {
+            "ar": "التوظيف",
+            "en": "Employment"
+          },
+          "choiceCount": 9,
+          "choices": [
+            "دوام كامل",
+            "دوام جزئي",
+            "عن بُعد",
+            "هجين",
+            "مستقل",
+            "عقد",
+            "مؤقت",
+            "تدريب",
+            "موسمي"
+          ]
+        },
+        {
+          "key": "seniority",
+          "label": {
+            "ar": "الخبرة",
+            "en": "Seniority"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "مبتدئ",
+            "متوسط",
+            "خبير",
+            "إدارة",
+            "تنفيذي",
+            "تدريب"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "match_basis",
+          "label": "match_basis",
+          "values": [
+            "مهارات",
+            "خبرة",
+            "تعليم",
+            "مهنة",
+            "موقع",
+            "تفضيلات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "job_type",
+          "label": "job_type",
+          "values": [
+            "دوام كامل",
+            "جزئي",
+            "عن بُعد",
+            "هجين",
+            "عقد",
+            "مستقل"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "seniority",
+          "label": "seniority",
+          "values": [
+            "مبتدئ",
+            "متوسط",
+            "خبير",
+            "إدارة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "result",
+          "label": "result",
+          "values": [
+            "وظائف",
+            "مسارات مهنية",
+            "فجوات مهارية",
+            "شركات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 20
+    },
+    {
+      "serviceId": "exp-remote-work",
+      "name": "Remote Work",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "remote_mode",
+          "label": "remote_mode",
+          "values": [
+            "كامل عن بُعد",
+            "هجين",
+            "مرن حسب المنطقة الزمنية"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "timezone",
+          "label": "timezone",
+          "values": [
+            "محلي",
+            "منطقة زمنية محددة",
+            "متعدد المناطق"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "work_setup",
+          "label": "work_setup",
+          "values": [
+            "من المنزل",
+            "مساحة مشتركة",
+            "مكتب شركة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "support",
+          "label": "support",
+          "values": [
+            "معدات",
+            "إنترنت",
+            "تعويضات",
+            "تأمين/مزايا"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 13
+    },
+    {
+      "serviceId": "exp-freelancing",
+      "name": "Freelancing",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "role",
+          "label": {
+            "ar": "نوع الفرصة",
+            "en": "Opportunity"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "employment",
+          "label": {
+            "ar": "التوظيف",
+            "en": "Employment"
+          },
+          "choiceCount": 9,
+          "choices": [
+            "دوام كامل",
+            "دوام جزئي",
+            "عن بُعد",
+            "هجين",
+            "مستقل",
+            "عقد",
+            "مؤقت",
+            "تدريب",
+            "موسمي"
+          ]
+        },
+        {
+          "key": "seniority",
+          "label": {
+            "ar": "الخبرة",
+            "en": "Seniority"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "مبتدئ",
+            "متوسط",
+            "خبير",
+            "إدارة",
+            "تنفيذي",
+            "تدريب"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "freelance_model",
+          "label": "freelance_model",
+          "values": [
+            "مشروع ثابت",
+            "بالساعة",
+            "عقد مستمر",
+            "استشارة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "service_area",
+          "label": "service_area",
+          "values": [
+            "برمجة",
+            "تصميم",
+            "كتابة",
+            "ترجمة",
+            "تسويق",
+            "استشارات",
+            "بيانات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "engagement",
+          "label": "engagement",
+          "values": [
+            "عرض سعر",
+            "دعوة",
+            "تعاقد",
+            "تسليم"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "payment",
+          "label": "payment",
+          "values": [
+            "دفعة مقدمة",
+            "مراحل",
+            "بالساعة",
+            "عند التسليم"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 19
+    },
+    {
+      "serviceId": "exp-internships",
+      "name": "Internships",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "internship_type",
+          "label": "internship_type",
+          "values": [
+            "مدفوع",
+            "غير مدفوع",
+            "صيفي",
+            "تعاوني",
+            "تخرج"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "field",
+          "label": "field",
+          "values": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "تسويق",
+            "صحة",
+            "تعليم",
+            "قانون"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "duration",
+          "label": "duration",
+          "values": [
+            "قصيرة",
+            "3-6 أشهر",
+            "6-12 شهراً"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "eligibility",
+          "label": "eligibility",
+          "values": [
+            "طالب",
+            "خريج حديث",
+            "مؤهل حسب البرنامج"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 18
+    },
+    {
+      "serviceId": "exp-professional-networking",
+      "name": "Professional Networking",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "network_goal",
+          "label": "network_goal",
+          "values": [
+            "توظيف",
+            "شراكة",
+            "مبيعات",
+            "إرشاد",
+            "تعلم",
+            "تبادل خبرة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "connection_type",
+          "label": "connection_type",
+          "values": [
+            "فرد",
+            "شركة",
+            "مجتمع",
+            "حدث"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "profile_signal",
+          "label": "profile_signal",
+          "values": [
+            "مهارات",
+            "صناعة",
+            "موقع",
+            "اهتمامات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "action",
+          "label": "action",
+          "values": [
+            "اكتشاف",
+            "اتصال",
+            "رسالة",
+            "متابعة",
+            "حفظ"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 19
+    },
+    {
+      "serviceId": "exp-financial-literacy",
+      "name": "Financial Literacy",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "topic",
+          "label": "topic",
+          "values": [
+            "ميزانية",
+            "ادخار",
+            "ديون",
+            "استثمار",
+            "تأمين",
+            "ضرائب",
+            "تقاعد",
+            "مخاطر"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "audience",
+          "label": "audience",
+          "values": [
+            "طالب",
+            "موظف",
+            "مستقل",
+            "أسرة",
+            "صاحب عمل"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "format",
+          "label": "format",
+          "values": [
+            "شرح",
+            "مثال",
+            "آلة حاسبة",
+            "خطة",
+            "اختبار معرفة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "goal",
+          "label": "goal",
+          "values": [
+            "فهم",
+            "تطبيق",
+            "تخطيط",
+            "مقارنة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 22
+    },
+    {
+      "serviceId": "exp-job-and-skills-matching",
+      "name": "Job & Skills Matching",
+      "category": "Work & Economy",
+      "legacyBaseline": [
+        {
+          "key": "action",
+          "label": {
+            "ar": "ماذا تريد أن تفعل؟",
+            "en": "What do you want to do?"
+          },
+          "choiceCount": 6,
+          "choices": [
+            "استكشف",
+            "تقديم",
+            "مطابقة",
+            "توظيف",
+            "إدارة",
+            "استشارة"
+          ]
+        },
+        {
+          "key": "focus",
+          "label": {
+            "ar": "الخدمة",
+            "en": "Service"
+          },
+          "choiceCount": 19,
+          "choices": [
+            "تقنية",
+            "هندسة",
+            "تمويل",
+            "صحة",
+            "تعليم",
+            "تسويق",
+            "مبيعات",
+            "قانون",
+            "تصميم",
+            "بيانات",
+            "إدارة",
+            "موارد بشرية",
+            "خدمة عملاء",
+            "لوجستيات",
+            "ضيافة",
+            "إعلام",
+            "بحث",
+            "حكومة",
+            "منظمات غير ربحية"
+          ]
+        },
+        {
+          "key": "mode",
+          "label": {
+            "ar": "النمط",
+            "en": "Mode"
+          },
+          "choiceCount": 5,
+          "choices": [
+            "بحث",
+            "طلب",
+            "مقارنة",
+            "استشارة",
+            "تعلم"
+          ]
+        }
+      ],
+      "optionUniverse": [
+        {
+          "key": "match_method",
+          "label": "match_method",
+          "values": [
+            "مهارات مباشرة",
+            "مهارات قابلة للنقل",
+            "خبرة",
+            "مؤهلات"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "skill_type",
+          "label": "skill_type",
+          "values": [
+            "تقنية",
+            "رقمية",
+            "لغات",
+            "ناعمة",
+            "مهنية"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "gap",
+          "label": "gap",
+          "values": [
+            "مطابقة عالية",
+            "فجوة صغيرة",
+            "فجوة متوسطة",
+            "فجوة كبيرة"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        },
+        {
+          "key": "action",
+          "label": "action",
+          "values": [
+            "وظائف",
+            "مهارات مقترحة",
+            "تعلم",
+            "تقييم"
+          ],
+          "basis": [
+            "domain_research"
+          ]
+        }
+      ],
+      "structuredInputCandidates": [],
+      "validationState": "RESEARCH_BASELINE",
+      "atomCount": 17
+    }
+  ],
+  "summary": {
+    "serviceCount": 44,
+    "groupCount": 176,
+    "atomCount": 836
+  }
+}

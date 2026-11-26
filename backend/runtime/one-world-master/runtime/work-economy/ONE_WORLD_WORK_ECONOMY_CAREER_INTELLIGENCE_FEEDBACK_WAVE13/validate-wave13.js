@@ -1,0 +1,12 @@
+'use strict';
+const e=require('./career-intelligence-feedback-loop');
+const r=e.buildFeedbackLoop({profile:{skills:['javascript']},applications:[{id:'a1',jobId:'j1',status:'INTERVIEW',requiredSkills:['javascript','sql'],matchedSkills:['javascript']},{id:'a2',jobId:'j2',status:'REJECTED',requiredSkills:['sql'],matchedSkills:[]}],readinessHistory:[{date:'2026-09-01',score:42},{date:'2026-09-10',score:55}]});
+if(r.capability!=='CAREER_INTELLIGENCE_FEEDBACK_LOOP') throw Error('capability');
+if(r.safety.autoApply||r.safety.autoReject||r.safety.causalClaims||r.safety.fabrication) throw Error('safety');
+if(r.applicationCount!==2) throw Error('applicationCount');
+if(r.insights.readinessDelta!==13) throw Error('delta');
+if(!Array.isArray(r.skillSignals)||!Array.isArray(r.recommendations)) throw Error('shape');
+console.log('WAVE13_STRUCTURAL_VALIDATION=PASS');
+console.log('CAUSAL_CLAIMS=DISABLED');
+console.log('AUTO_APPLICATION=DISABLED');
+console.log('FABRICATION=DISABLED');

@@ -1,0 +1,10 @@
+/data/data/com.termux/files/home/one-world/app/js/service-options-v2.js
+/data/data/com.termux/files/home/one-world/backend/api/contracts.js
+/data/data/com.termux/files/home/one-world/backend/routes/contracts.js
+/data/data/com.termux/files/home/one-world/backend/runtime/one-world-master/contracts/travel/ONE_WORLD_TRAVEL_SERVICE_CONTRACTS_V2/ONE_WORLD_TRAVEL_SERVICE_CONTRACTS_V2.json
+/data/data/com.termux/files/home/one-world/backend/runtime/one-world-master/contracts/work-economy/ONE_WORLD_WORK_ECONOMY_SERVICE_CONTRACTS_V2/ONE_WORLD_WORK_ECONOMY_SERVICE_CONTRACTS_V2.json
+/data/data/com.termux/files/home/one-world/backend/runtime/one-world-master/research/work-economy/ONE_WORLD_WORK_ECONOMY_OPTION_UNIVERSE_RESEARCH_WAVE2/ONE_WORLD_WORK_ECONOMY_OPTION_UNIVERSE_RESEARCH_WAVE2.json
+/data/data/com.termux/files/home/one-world/backend/runtime/one-world-master/runtime/travel/ONE_WORLD_TRAVEL_RUNTIME_CONTRACT_ENGINE_V1/ONE_WORLD_TRAVEL_RUNTIME_CONTRACT_REGISTRY_V1.json
+/data/data/com.termux/files/home/one-world/backend/runtime/one-world-master/runtime/travel/ONE_WORLD_TRAVEL_RUNTIME_CONTRACT_ENGINE_V1/travel-runtime-contract-engine.js
+/data/data/com.termux/files/home/one-world/backend/runtime/one-world-master/runtime/travel/ONE_WORLD_TRAVEL_RUNTIME_CONTRACT_ENGINE_V1/validate-travel-runtime-contract-engine.js
+/data/data/com.termux/files/home/one-world/backend/runtime/one-world-master/runtime/travel/ONE_WORLD_TRAVEL_RUNTIME_V11_INTEGRATION_V1/travel-runtime-contract-route.js

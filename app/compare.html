@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مصفوفة المقارنة — One World Matrix</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="css/owm-fixes-2026.css?v=20261126.8" />
+</head>
+<body data-page="compare" style="margin:0;font-family:system-ui,-apple-system,sans-serif;background:#070b14;color:#f8fafc;">
+  <main style="max-width:1040px;margin:0 auto;padding:16px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+      <div>
+        <h1 style="margin:0;font-size:1.3rem;">مصفوفة مقارنة الخدمات والخيارات (620 خدمة • +33,000 خيار)</h1>
+        <p style="margin:4px 0 0;color:#94a3b8;font-size:0.88rem;">قارن بين الخدمات والمجالات والدول والباقات جنباً إلى جنب.</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="/index.html" style="padding:8px 12px;border-radius:10px;background:#1e293b;color:#f8fafc;text-decoration:none;font-size:0.85rem;">الرئيسية</a>
+        <a href="/workspace.html" style="padding:8px 12px;border-radius:10px;background:#0284c7;color:#fff;text-decoration:none;font-size:0.85rem;">مساحتي</a>
+        <a href="/money.html" style="padding:8px 12px;border-radius:10px;background:#0d9488;color:#fff;text-decoration:none;font-size:0.85rem;">الاشتراكات والمال</a>
+      </div>
+    </div>
+
+    <div class="owm-card-surface">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;">
+        <label style="display:grid;gap:4px;font-size:0.85rem;">
+          <span>اختر خدمة أو مساراً أولاً</span>
+          <select id="cmpLeft" style="padding:8px;border-radius:10px;background:#0f172a;color:#fff;border:1px solid #334155;">
+            <option value="business-incorporation">تأسيس الشركات والأعمال (196 دولة • خيارات متعددة)</option>
+            <option value="global-payments">حلول الدفع والمحافظ المالية (حوكمة وامتثال)</option>
+            <option value="travel-aviation">الطيران والسفر والفعاليات العالمية</option>
+            <option value="education-scholarships">التعليم والمنح والقبول الجامعي</option>
+            <option value="real-estate-pro">العقارات والخدمات المهنية والوظائف</option>
+          </select>
+        </label>
+        <label style="display:grid;gap:4px;font-size:0.85rem;">
+          <span>اختر خدمة أو مساراً ثانياً</span>
+          <select id="cmpRight" style="padding:8px;border-radius:10px;background:#0f172a;color:#fff;border:1px solid #334155;">
+            <option value="global-payments">حلول الدفع والمحافظ المالية (حوكمة وامتثال)</option>
+            <option value="business-incorporation">تأسيس الشركات والأعمال (196 دولة • خيارات متعددة)</option>
+            <option value="travel-aviation">الطيران والسفر والفعاليات العالمية</option>
+            <option value="education-scholarships">التعليم والمنح والقبول الجامعي</option>
+            <option value="real-estate-pro">العقارات والخدمات المهنية والوظائف</option>
+          </select>
+        </label>
+      </div>
+      <div id="cmpGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:6px;"></div>
+    </div>
+  </main>
+
+  <script>
+    const SPECS = {
+      'business-incorporation': { title: 'تأسيس الشركات والأعمال', scope: '13 مجال • 620 خدمة', variants: '+11,400 خيار فرعي', mode: 'متابعة طلبات ومسودات عبر الحساب', governance: 'تحقق كيان وامتثال حسب الدولة' },
+      'global-payments': { title: 'حلول الدفع والمحافظ المالية', scope: 'عملات متعددة + تحويل مرجعي', variants: '+6,800 خيار فرعي', mode: 'وضع تجهيز آمن (staging_hold) قبل التفعيل التجاري', governance: 'حماية بيانات وعدم تخزين أسرار بطاقات' },
+      'travel-aviation': { title: 'الطيران والسفر والفعاليات', scope: 'تغطية دولية وفعاليات كبرى', variants: '+7,500 خيار فرعي', mode: 'حفظ في المفضلة ومساحتي', governance: 'تأكيد التوافر حسب الوجهة والتاريخ' },
+      'education-scholarships': { title: 'التعليم والمنح والقبول الجامعي', scope: 'برامج ومكاتب تمثيل دولية', variants: '+4,100 خيار فرعي', mode: 'مسارات طلب وتوثيق مستندات', governance: 'مراجعة المتطلبات الرسمية لكل جهة' },
+      'real-estate-pro': { title: 'العقارات والخدمات المهنية والوظائف', scope: 'أفراد وشركات ومزودون', variants: '+3,200 خيار فرعي', mode: 'مقارنة ومشاركة في مساحة العمل', governance: 'حوكمة صلاحيات وأدوار' }
+    };
+    function renderCmp(){
+      const l = SPECS[document.getElementById('cmpLeft').value];
+      const r = SPECS[document.getElementById('cmpRight').value];
+      const card = (x) => `
+        <div style="padding:14px;border-radius:14px;background:#0f172a;border:1px solid #334155;display:grid;gap:8px;">
+          <strong style="font-size:1rem;color:#38bdf8;">${x.title}</strong>
+          <div><small style="color:#94a3b8;">النطاق:</small> ${x.scope}</div>
+          <div><small style="color:#94a3b8;">الخيارات الفرعية:</small> ${x.variants}</div>
+          <div><small style="color:#94a3b8;">التشغيل:</small> ${x.mode}</div>
+          <div><small style="color:#94a3b8;">الحوكمة:</small> ${x.governance}</div>
+        </div>`;
+      document.getElementById('cmpGrid').innerHTML = card(l) + card(r);
+    }
+    document.getElementById('cmpLeft').onchange = renderCmp;
+    document.getElementById('cmpRight').onchange = renderCmp;
+    renderCmp();
+  </script>
+  <script src="js/owm-global-i18n-and-shell.js?v=20261126.8"></script>
+  <script src="js/owm-v2-client.js?v=20261126.8"></script>
+  <script src="js/owm-top-nav-bar.js?v=20261126.9"></script>
+  <script src="js/owm-i18n-live.js?v=20261126.16"></script>
+</body>
+</html>

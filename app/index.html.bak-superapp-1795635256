@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<link rel="stylesheet" href="css/owm-platform.css?v=20261124.1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b18"><meta name="color-scheme" content="dark light">
+<meta name="description" content="One World Matrix connects multi-domain service discovery, business workflows and digital tools in one platform.">
+<title>One World Matrix | Global Digital Services &amp; Business Platform</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌍%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="home">
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+ <a class="brand" href="index.html"><span class="brand-globe" aria-label="One World Matrix global mark">🌍🛜</span><span class="brand-word"><b>One World</b><small> MATRIX</small></span></a>
+ <div class="side-caption" data-ar="مساحة العمل العالمية" data-en="GLOBAL WORKSPACE">مساحة العمل العالمية</div>
+ <nav class="side-nav" aria-label="Primary navigation"><a class="nav-link active" href="index.html" aria-label="Home"><span class="nav-ico">⌂</span><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a><a class="nav-link " href="services.html" aria-label="Services"><span class="nav-ico">◈</span><span data-ar="الخدمات" data-en="Services">الخدمات</span><em>620</em></a><a class="nav-link " href="ai.html" aria-label="One World AI"><span class="nav-ico">✦</span><span data-ar="One World AI" data-en="One World AI">One World AI</span></a><a class="nav-link " href="workspace.html" aria-label="Workspace"><span class="nav-ico">▣</span><span data-ar="مساحتي" data-en="Workspace">مساحتي</span></a><a class="nav-link " href="money.html" aria-label="Money & payments"><span class="nav-ico">◉</span><span data-ar="المال والمدفوعات" data-en="Money &amp; payments">المال والمدفوعات</span></a><a class="nav-link " href="account.html" aria-label="Account & security"><span class="nav-ico">◈</span><span data-ar="الحساب والأمان" data-en="Account &amp; security">الحساب والأمان</span></a><a class="nav-link " href="provider.html" aria-label="Business & providers"><span class="nav-ico">◆</span><span data-ar="الأعمال والمزودون" data-en="Business &amp; providers">الأعمال والمزودون</span></a><a class="nav-link " href="support.html" aria-label="Help & trust"><span class="nav-ico">?</span><span data-ar="المساعدة والثقة" data-en="Help &amp; trust">المساعدة والثقة</span></a></nav>
+ <div class="sidebar-bottom"><div class="world-status"><span class="pulse-dot"></span><div><b data-ar="منصة عالمية" data-en="Global platform">منصة عالمية</b><small data-ar="كتالوج متعدد المجالات" data-en="Multi-domain catalog">كتالوج متعدد المجالات</small></div></div><div class="version-mark">GLOBAL DIGITAL PLATFORM · OWM</div></div>
+</aside>
+<div class="main-column">
+<header class="topbar">
+ <button id="menuBtn" class="icon-button mobile-menu" aria-label="Open menu">☰</button>
+ <div class="global-search-wrap"><span class="search-glyph">⌕</span><input id="globalSearch" type="search" autocomplete="off" placeholder="ابحث عن خدمة أو مجال…" data-ph-ar="ابحث عن خدمة أو مجال…" data-ph-en="Search services and domains…" aria-label="Search services"><div id="searchDrop" class="search-dropdown" hidden></div></div>
+ <div class="top-actions"><label class="language-control" aria-label="Language"><span>文</span><select id="languageSelect" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option></select></label><button id="themeToggle" class="icon-button" type="button" aria-label="Change theme" title="Change theme">◐</button><a class="user-shortcut" href="account.html"><span class="avatar-mini">◎</span><span data-ar="الحساب" data-en="Account">الحساب</span></a></div>
+</header>
+<main class="page-main v8-home" id="pageMain">
+<section class="v8-hero" aria-labelledby="v8HeroTitle">
+  <div class="v8-hero-copy">
+    <div class="v8-kicker-row"><span class="v8-brand-pulse"></span><span data-ar="ون وورلد ماتريكس" data-en="ONE WORLD MATRIX">ون وورلد ماتريكس</span><span class="v8-kicker-sep">/</span><span data-ar="منظومة رقمية عالمية" data-en="GLOBAL DIGITAL ECOSYSTEM">منظومة رقمية عالمية</span></div>
+    <div class="v8-manifesto"><span class="v8-fire-mark" aria-hidden="true"></span><span>GLOBAL DIGITAL SERVICES &amp; BUSINESS PLATFORM</span></div>
+    <h1 id="v8HeroTitle"><span data-ar="خدمات العالم." data-en="Services for a connected world.">خدمات العالم.</span><br><em data-ar="في تجربة رقمية واحدة." data-en="One connected digital experience.">في تجربة رقمية واحدة.</em></h1>
+    <p class="v8-hero-lead" data-ar="اكتشف خدمات من 13 مجالاً، تعرّف على نطاق كل خدمة، واستكشف مسارات الأعمال والطلبات من واجهة موحدة. نعرض حالة التوفر والتكامل بوضوح، دون ادعاء تشغيل غير متحقق." data-en="Explore services across 13 domains, understand each service scope, and access business and request workflows from one interface. Availability and integration status are shown transparently.">اكتشف خدمات من 13 مجالاً، تعرّف على نطاق كل خدمة، واستكشف مسارات الأعمال والطلبات من واجهة موحدة. نعرض حالة التوفر والتكامل بوضوح، دون ادعاء تشغيل غير متحقق.</p>
+    <form class="v8-need-form" id="v8NeedForm" action="ai.html" method="get">
+      <span class="v8-need-icon" aria-hidden="true">✦</span>
+      <label class="v8-sr-only" for="v8NeedInput" data-ar="صف ما تريد إنجازه" data-en="Describe what you want to do">صف ما تريد إنجازه</label>
+      <input id="v8NeedInput" name="q" type="search" autocomplete="off" placeholder="ماذا تريد أن تفعل؟ ابحث بلغتك…" data-ph-ar="ماذا تريد أن تفعل؟ ابحث بلغتك…" data-ph-en="What are you trying to do? Describe it…">
+      <button type="submit"><span data-ar="اكتشف المسار" data-en="Find my path">اكتشف المسار</span><b aria-hidden="true">↗</b></button>
+    </form>
+    <div class="v8-hero-actions">
+      <a class="v8-button v8-button-hot" href="services.html"><span aria-hidden="true">🌍</span><span data-ar="استكشف عوالم الخدمات" data-en="Explore service worlds">استكشف عوالم الخدمات</span><b aria-hidden="true">↗</b></a>
+      <a class="v8-button v8-button-glass" href="ai.html"><span aria-hidden="true">✧</span><span data-ar="صف احتياجك" data-en="Describe your need">صف احتياجك</span></a>
+    </div>
+    <div class="v8-hero-proof"><span><i class="proof-dot proof-cyan"></i><span data-ar="620 خدمة في الكتالوج" data-en="620 catalog services">620 خدمة في الكتالوج</span></span><span><i class="proof-dot proof-violet"></i><span data-ar="13 مجالاً" data-en="13 domains">13 مجالاً</span></span><span><i class="proof-dot proof-fire"></i><span data-ar="حالة تشغيل واضحة" data-en="Transparent status">حالة تشغيل واضحة</span></span></div>
+  </div>
+  <aside class="v9-platform-board" aria-label="One World Matrix platform overview">
+    <div class="v9-board-topline"><span>ONE WORLD / PLATFORM OVERVIEW</span><small>GLOBAL SERVICES NETWORK</small></div>
+    <h2 class="v9-board-title" data-ar="اكتشف. افهم. ابدأ." data-en="Discover. Understand. Get started.">اكتشف. افهم. ابدأ.</h2>
+    <p class="v9-board-lead" data-ar="منصة متعددة المجالات تجمع دليل الخدمات ومسارات الأعمال وأدوات الحساب في نقطة وصول واحدة." data-en="A multi-domain platform bringing service discovery, business workflows and account tools into one access point.">منصة متعددة المجالات تجمع دليل الخدمات ومسارات الأعمال وأدوات الحساب في نقطة وصول واحدة.</p>
+    <div class="v9-board-metrics">
+      <div class="v9-board-stat"><strong>620</strong><span data-ar="خدمة مدرجة في الكتالوج" data-en="Services in the catalog">خدمة مدرجة في الكتالوج</span></div>
+      <div class="v9-board-stat"><strong>13</strong><span data-ar="مجالاً للخدمات" data-en="Service domains">مجالاً للخدمات</span></div>
+    </div>
+    <ol class="v9-board-steps">
+      <li><b>01</b><span data-ar="ابحث عن الخدمة المناسبة من الكتالوج" data-en="Find a relevant service in the catalog">ابحث عن الخدمة المناسبة من الكتالوج</span></li>
+      <li><b>02</b><span data-ar="راجع الخيارات والمتطلبات قبل المتابعة" data-en="Review options and requirements before proceeding">راجع الخيارات والمتطلبات قبل المتابعة</span></li>
+      <li><b>03</b><span data-ar="انتقل إلى مسار الطلب أو تواصل مع المزود عند توفره" data-en="Continue to a request flow or provider when available">انتقل إلى مسار الطلب أو تواصل مع المزود عند توفره</span></li>
+    </ol>
+    <p class="v9-board-note" data-ar="الأرقام تمثل حجم الكتالوج، ولا تعني أن كل الخدمات متاحة للتنفيذ في كل بلد." data-en="These figures describe catalog scope; they do not imply every service is fulfillable in every country.">الأرقام تمثل حجم الكتالوج، ولا تعني أن كل الخدمات متاحة للتنفيذ في كل بلد.</p>
+  </aside>
+</section>
+
+
+<!-- OWM_GLOBAL_EVENTS_HUB_2027_2030: homepage event travel experience -->
+<section class="owm-event-hub" id="owmGlobalEventsHub" aria-labelledby="owmEventHubTitle">
+  <div class="owm-event-visual" aria-hidden="true">
+    <div class="owm-event-orbit orbit-one"></div><div class="owm-event-orbit orbit-two"></div>
+    <div class="owm-event-globe">🌍</div><span class="owm-event-plane">✈</span>
+    <span class="owm-event-stamp">2027 — 2030</span>
+  </div>
+  <div class="owm-event-copy">
+    <span class="owm-event-badge" data-ar="جديد • بوابة الفعاليات العالمية 2027–2030" data-en="NEW • GLOBAL EVENTS HUB 2027–2030">جديد • بوابة الفعاليات العالمية 2027–2030</span>
+    <h2 id="owmEventHubTitle" data-ar="وجهتك نحو أكبر أحداث العالم.. في باقة واحدة ذكية" data-en="Your Gateway to the World’s Biggest Events — All in One Smart Itinerary">وجهتك نحو أكبر أحداث العالم.. في باقة واحدة ذكية</h2>
+    <p data-ar="خطّط لرحلتك إلى كأس آسيا 2027، أولمبياد لوس أنجلوس 2028، يورو 2028، وكأس العالم 2030 وإكسبو الرياض 2030. اجمع خيارات السفر والإقامة والتأمين في مسار واحد." data-en="Plan for the AFC Asian Cup 2027, LA 2028 Olympics, UEFA EURO 2028, FIFA World Cup 2030 and Expo 2030 Riyadh. Bring travel, stays and insurance planning into one itinerary.">خطّط لرحلتك إلى كأس آسيا 2027، أولمبياد لوس أنجلوس 2028، يورو 2028، وكأس العالم 2030 وإكسبو الرياض 2030. اجمع خيارات السفر والإقامة والتأمين في مسار واحد.</p>
+    <div class="owm-event-tags"><span>⚽ World Cup 2030</span><span>🏅 LA 2028</span><span>🏙 Expo Riyadh 2030</span></div>
+    <div class="owm-event-actions">
+      <button type="button" class="owm-event-primary" id="owmEventPlanBtn" data-ar="صمّم رحلة الحدث الآن" data-en="Plan Your Event Trip">صمّم رحلة الحدث الآن <span>↗</span></button>
+      <button type="button" class="owm-event-secondary" id="owmEventCalendarBtn" data-ar="استكشف جدول الفعاليات" data-en="Explore 2027–2030 Calendar">استكشف جدول الفعاليات</button>
+    </div>
+    <small class="owm-event-footnote" data-ar="الأسعار تقديرية للتخطيط؛ تأكيد التوفر والحجز يخضع لعروض المزودين." data-en="Planning estimates only; availability and booking are subject to provider confirmation.">الأسعار تقديرية للتخطيط؛ تأكيد التوفر والحجز يخضع لعروض المزودين.</small>
+  </div>
+</section>
+<div class="owm-event-modal" id="owmEventModal" hidden>
+ <div class="owm-event-backdrop" data-event-close></div>
+ <section class="owm-event-dialog" role="dialog" aria-modal="true" aria-labelledby="owmEventModalTitle">
+  <header class="owm-event-dialog-head"><div><span data-ar="مخطط الرحلات الذكي" data-en="SMART TRIP PLANNER">مخطط الرحلات الذكي</span><h2 id="owmEventModalTitle" data-ar="صمّم باقة فعاليتك" data-en="Build your event bundle">صمّم باقة فعاليتك</h2></div><button type="button" class="owm-event-close" data-event-close aria-label="Close">×</button></header>
+  <div class="owm-event-steps"><span class="active" data-step-indicator="1">01 <b data-ar="الفعالية والمسار" data-en="Event & route">الفعالية والمسار</b></span><span data-step-indicator="2">02 <b data-ar="الخدمات والميزانية" data-en="Services & budget">الخدمات والميزانية</b></span><span data-step-indicator="3">03 <b data-ar="مراجعة الباقة" data-en="Review bundle">مراجعة الباقة</b></span></div>
+  <div class="owm-event-step" data-event-step="1">
+   <label><span data-ar="اختر الفعالية" data-en="Choose an event">اختر الفعالية</span><select id="owmEventSelect">
+    <option value="world2030" data-ar="كأس العالم 2030 — المغرب وإسبانيا والبرتغال" data-en="FIFA World Cup 2030 — Morocco, Spain & Portugal">كأس العالم 2030 — المغرب وإسبانيا والبرتغال</option>
+    <option value="expo2030" data-ar="إكسبو الرياض 2030 — السعودية" data-en="Expo 2030 Riyadh — Saudi Arabia">إكسبو الرياض 2030 — السعودية</option>
+    <option value="la2028" data-ar="أولمبياد لوس أنجلوس 2028 — الولايات المتحدة" data-en="LA Olympics 2028 — United States">أولمبياد لوس أنجلوس 2028 — الولايات المتحدة</option>
+    <option value="euro2028" data-ar="يورو 2028 — المملكة المتحدة وأيرلندا" data-en="UEFA EURO 2028 — UK & Ireland">يورو 2028 — المملكة المتحدة وأيرلندا</option>
+    <option value="asian2027" data-ar="كأس آسيا 2027 — السعودية (الموعد بانتظار التأكيد النهائي)" data-en="AFC Asian Cup 2027 — Saudi Arabia (dates pending final confirmation)">كأس آسيا 2027 — السعودية (الموعد بانتظار التأكيد النهائي)</option>
+   </select></label>
+   <label><span data-ar="المدن أو محطات الرحلة" data-en="Cities or itinerary stops">المدن أو محطات الرحلة</span><input id="owmEventCities" type="text" value="الدار البيضاء، مدريد، لشبونة" data-default-ar="الدار البيضاء، مدريد، لشبونة" data-default-en="Casablanca, Madrid, Lisbon" placeholder="افصل المدن بفاصلة"></label>
+   <div class="owm-event-date-grid"><label><span data-ar="تاريخ الوصول" data-en="Arrival date">تاريخ الوصول</span><input type="date" id="owmEventStart"></label><label><span data-ar="تاريخ المغادرة" data-en="Departure date">تاريخ المغادرة</span><input type="date" id="owmEventEnd"></label></div>
+  </div>
+  <div class="owm-event-step" data-event-step="2" hidden>
+   <p class="owm-event-hint" data-ar="اختر الخدمات التي تريد تضمينها. المبلغ المعروض ميزانية تخطيطية وليس عرض سعر من مزود." data-en="Select the services to include. The amount is a planning estimate, not a provider quote.">اختر الخدمات التي تريد تضمينها. المبلغ المعروض ميزانية تخطيطية وليس عرض سعر من مزود.</p>
+   <div class="owm-event-services">
+    <label><input type="checkbox" value="flight" checked><span>✈️ <b data-ar="الطيران" data-en="Flights">الطيران</b><small data-ar="ميزانية مبدئية" data-en="Planning allowance">ميزانية مبدئية</small></span><strong data-base="420">420 USD</strong></label>
+    <label><input type="checkbox" value="hotel" checked><span>🏨 <b data-ar="الإقامة" data-en="Accommodation">الإقامة</b><small data-ar="ميزانية مبدئية" data-en="Planning allowance">ميزانية مبدئية</small></span><strong data-base="360">360 USD</strong></label>
+    <label><input type="checkbox" value="esim"><span>📶 <b data-ar="شريحة eSIM دولية" data-en="International eSIM">شريحة eSIM دولية</b><small data-ar="تُضاف عند توفر مزود" data-en="Added when a provider is available">تُضاف عند توفر مزود</small></span><strong data-base="25">25 USD</strong></label>
+    <label><input type="checkbox" value="insurance" checked><span>🩺 <b data-ar="تأمين سفر صحي" data-en="Travel medical insurance">تأمين سفر صحي</b><small data-ar="ميزانية مبدئية" data-en="Planning allowance">ميزانية مبدئية</small></span><strong data-base="45">45 USD</strong></label>
+   </div>
+   <div class="owm-event-estimate"><span data-ar="إجمالي الميزانية التقديرية" data-en="Estimated planning total">إجمالي الميزانية التقديرية</span><strong id="owmEventEstimate">825 USD</strong><small data-ar="تقدير مرجعي بالدولار؛ التحويل للعملة المختارة تقديري عند توفر سعر صرف." data-en="USD reference estimate; conversion to your selected currency is indicative when FX is available.">تقدير مرجعي بالدولار؛ التحويل للعملة المختارة تقديري عند توفر سعر صرف.</small></div>
+  </div>
+  <div class="owm-event-step" data-event-step="3" hidden>
+   <div class="owm-event-review" id="owmEventReview"></div>
+   <p class="owm-event-hint" data-ar="إضافة الخدمات المتاحة تنشئ عناصر منفصلة في سلتك الحالية. لا يتم خصم أي مبلغ هنا." data-en="Available services are added as separate items to your existing cart. No payment is taken here.">إضافة الخدمات المتاحة تنشئ عناصر منفصلة في سلتك الحالية. لا يتم خصم أي مبلغ هنا.</p>
+  </div>
+  <footer class="owm-event-dialog-foot"><button type="button" id="owmEventPrev" hidden data-ar="السابق" data-en="Back">السابق</button><button type="button" id="owmEventNext" class="owm-event-primary" data-ar="متابعة" data-en="Continue">متابعة</button><button type="button" id="owmEventAdd" class="owm-event-primary" hidden data-ar="إضافة الباقة إلى السلة" data-en="Add bundle to cart">إضافة الباقة إلى السلة</button></footer>
+ </section>
+</div>
+
+<section class="v8-quick-rail" aria-label="Quick actions">
+  <a href="services.html" class="v8-quick-action"><span class="v8-qa-icon qa-cyan">◈</span><span><b data-ar="الخدمات" data-en="Services">الخدمات</b><small data-ar="اعثر على ما تحتاجه" data-en="Find what you need">اعثر على ما تحتاجه</small></span><i>↗</i></a>
+  <a href="ai.html" class="v8-quick-action"><span class="v8-qa-icon qa-violet">✦</span><span><b data-ar="البحث الذكي" data-en="Smart finder">البحث الذكي</b><small data-ar="ابدأ بوصف هدفك" data-en="Start with your goal">ابدأ بوصف هدفك</small></span><i>↗</i></a>
+  <a href="workspace.html" class="v8-quick-action"><span class="v8-qa-icon qa-orange">▣</span><span><b data-ar="مساحتي" data-en="My space">مساحتي</b><small data-ar="مفضلاتك ومسوداتك" data-en="Favorites and drafts">مفضلاتك ومسوداتك</small></span><i>↗</i></a>
+  <a href="provider.html" class="v8-quick-action"><span class="v8-qa-icon qa-pink">◆</span><span><b data-ar="للأعمال" data-en="For business">للأعمال</b><small data-ar="ابدأ ملف مزود" data-en="Create a provider draft">ابدأ ملف مزود</small></span><i>↗</i></a>
+</section>
+
+<section class="section-block v8-section" id="domains">
+  <div class="v8-section-heading"><div><span class="v8-section-overline" data-ar="استكشف العالم" data-en="EXPLORE THE UNIVERSE">استكشف العالم</span><h2 data-ar="عوالم مختلفة. تجربة واحدة." data-en="Different worlds. One experience.">عوالم مختلفة. تجربة واحدة.</h2><p data-ar="انتقل مباشرة إلى المجال المناسب بدل التنقل بين قوائم طويلة." data-en="Go straight to the right domain instead of navigating long lists.">انتقل مباشرة إلى المجال المناسب بدل التنقل بين قوائم طويلة.</p></div><a class="v8-section-link" href="services.html"><span data-ar="كل الخدمات" data-en="All services">كل الخدمات</span><b>↗</b></a></div>
+  <div id="homeDomains" class="domain-grid v8-domain-grid"></div>
+</section>
+
+<section class="v8-connection-band">
+  <div class="v8-band-symbol">🛜</div><div class="v8-band-copy"><span class="v8-section-overline" data-ar="مصممة لتجمع احتياجات متعددة" data-en="BUILT FOR MANY NEEDS">مصممة لتجمع احتياجات متعددة</span><h2 data-ar="لا تحتاج إلى معرفة اسم الخدمة." data-en="You don't need to know the service name.">لا تحتاج إلى معرفة اسم الخدمة.</h2><p data-ar="اكتب هدفك بلغتك؛ سيبحث موجّه الخدمات في فهرس المنصة المحلي ويقترح النتائج المطابقة المتاحة في الكتالوج." data-en="Describe your goal. The service finder searches the local platform catalog and suggests matching catalog entries.">اكتب هدفك بلغتك؛ سيبحث موجّه الخدمات في فهرس المنصة المحلي ويقترح النتائج المطابقة المتاحة في الكتالوج.</p></div><a class="v8-button v8-button-light" href="ai.html"><span data-ar="ابدأ من احتياجك" data-en="Start from your need">ابدأ من احتياجك</span><b>↗</b></a>
+</section>
+
+<section class="section-block v8-section v8-featured-section">
+  <div class="v8-section-heading"><div><span class="v8-section-overline" data-ar="ابدأ الآن" data-en="GET STARTED">ابدأ الآن</span><h2 data-ar="مسارات شائعة لاكتشاف المنصة" data-en="Popular ways to explore">مسارات شائعة لاكتشاف المنصة</h2><p data-ar="خدمات مختارة من مجالات مختلفة لتريك اتساع الكتالوج، لا لتوحي بأن تنفيذها متاح في كل مكان." data-en="A cross-domain sample of catalog entries, not a claim of live fulfillment everywhere.">خدمات مختارة من مجالات مختلفة لتريك اتساع الكتالوج، لا لتوحي بأن تنفيذها متاح في كل مكان.</p></div><a class="v8-section-link" href="services.html"><span data-ar="افتح الدليل" data-en="Open directory">افتح الدليل</span><b>↗</b></a></div>
+  <div id="homeFeatured" class="service-grid featured-grid v8-featured-grid"></div>
+</section>
+
+<section class="v8-centers-section">
+  <div class="v8-section-heading"><div><span class="v8-section-overline" data-ar="أكثر من كتالوج" data-en="MORE THAN A DIRECTORY">أكثر من كتالوج</span><h2 data-ar="مراكز المنصة" data-en="Platform centers">مراكز المنصة</h2><p data-ar="لكل جزء غرض واضح: اكتشاف، تنظيم، مال، حساب، أعمال، ومساندة." data-en="Every center has a clear purpose: discover, organize, money, account, business and support.">لكل جزء غرض واضح: اكتشاف، تنظيم، مال، حساب، أعمال، ومساندة.</p></div></div>
+  <div class="v8-center-launchpad">
+    <a href="workspace.html" class="v8-center-tile tile-workspace"><span class="v8-center-icon">▣</span><span class="v8-center-meta">YOUR SPACE</span><b data-ar="مساحة العمل" data-en="Your workspace">مساحة العمل</b><small data-ar="مفضلاتك وطلباتك ومساحة عملك" data-en="Local favorites and drafts">مفضلاتك ومساحة عملك</small><i>↗</i></a>
+    <a href="account.html" class="v8-center-tile tile-account"><span class="v8-center-icon">◇</span><span class="v8-center-meta">IDENTITY & CONTROL</span><b data-ar="الحساب والأمان" data-en="Account & security">الحساب والأمان</b><small data-ar="تفضيلات وحالة اتصال الخادم" data-en="Account and identity management">تفضيلات وحالة اتصال الخادم</small><i>↗</i></a>
+    <a href="money.html" class="v8-center-tile tile-money"><span class="v8-center-icon">◎</span><span class="v8-center-meta">MONEY TOOLS</span><b data-ar="أدوات المال" data-en="Money tools">أدوات المال</b><small data-ar="المحفظة والمدفوعات العالمية" data-en="Global wallet and payments">أرصدة وطلبات وفواتير في مكان واحد</small><i>↗</i></a>
+    <a href="support.html" class="v8-center-tile tile-support"><span class="v8-center-icon">?</span><span class="v8-center-meta">HELP & TRUST</span><b data-ar="المساعدة والثقة" data-en="Help & trust">المساعدة والثقة</b><small data-ar="إرشادات ومسودة قابلة للتصدير" data-en="Guidance and exportable draft">إرشادات ومسودة قابلة للتصدير</small><i>↗</i></a>
+  </div>
+</section>
+
+<section class="v8-final-cta"><div class="v8-final-world">🌍<span>✦</span></div><div><span class="v8-section-overline" data-ar="ابدأ من أي نقطة" data-en="START ANYWHERE">ابدأ من أي نقطة</span><h2 data-ar="العالم كبير. ابدأ بخطوة واحدة." data-en="The world is big. Start with one step.">العالم كبير. ابدأ بخطوة واحدة.</h2><p data-ar="استكشف الخدمات، صف احتياجك، أو أنشئ مساحتك الشخصية." data-en="Explore services, describe a need or set up your personal space.">استكشف الخدمات، صف احتياجك، أو أنشئ مساحتك الشخصية.</p></div><a class="v8-button v8-button-hot" href="services.html"><span data-ar="ابدأ الاستكشاف" data-en="Start exploring">ابدأ الاستكشاف</span><b>↗</b></a></section>
+
+<section class="v8-transparency"><span>i</span><p data-ar="شفافية التشغيل: وجود خدمة في الكتالوج لا يعني توفر مزود أو حجز أو دفع مباشر في بلدك. موجّه الخدمات يطابق الوصف مع بيانات الكتالوج المحلية؛ ولا يدّعي أنه نموذج ذكاء اصطناعي خارجي." data-en="Operational transparency: a catalog entry does not confirm an available provider, booking or live payment in your country. The service finder matches your description against the local catalog; it does not claim to be an external AI model.">شفافية التشغيل: وجود خدمة في الكتالوج لا يعني توفر مزود أو حجز أو دفع مباشر في بلدك. موجّه الخدمات يطابق الوصف مع بيانات الكتالوج المحلية؛ ولا يدّعي أنه نموذج ذكاء اصطناعي خارجي.</p></section>
+</main>
+<footer class="app-footer"><a href="index.html">🌍 <b>One World Matrix</b></a><span data-ar="منصة متعددة المجالات — حالة الكتالوج لا تعني أن التنفيذ متاح في كل دولة." data-en="A multi-domain platform — catalog availability does not imply live execution in every country.">منصة متعددة المجالات — حالة الكتالوج لا تعني أن التنفيذ متاح في كل دولة.</span><a href="support.html" data-ar="المساعدة والسياسات" data-en="Help & policies">المساعدة والسياسات</a></footer>
+</div></div>
+<nav class="mobile-bottom-nav" aria-label="Mobile navigation"><a class="bottom-link active" href="index.html"><span>⌂</span><small data-ar="الرئيسية" data-en="Home">الرئيسية</small></a><a class="bottom-link " href="services.html"><span>◈</span><small data-ar="الخدمات" data-en="Services">الخدمات</small></a><a class="bottom-link " href="ai.html"><span>✦</span><small data-ar="One World AI" data-en="One World AI">One World AI</small></a><a class="bottom-link " href="workspace.html"><span>▣</span><small data-ar="مساحتي" data-en="Workspace">مساحتي</small></a><a class="bottom-link " href="account.html"><span>◈</span><small data-ar="الحساب والأمان" data-en="Account &amp; security">الحساب والأمان</small></a></nav><div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/owm-option-pack-2026.js?v=20261123.2" defer></script><script src="js/owm-platform.js?v=20261123.2" defer></script><script src="js/owm-experience-2026.js?v=20261123.2" defer></script>
+
+
+</body></html>

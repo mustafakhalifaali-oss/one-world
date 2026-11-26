@@ -1,6 +1,7 @@
 const { searchCommerce } = require('../providers/commerce-orchestrator');
-const { read, write, id } = require('../core/repository');
+const { read, append, id } = require('../core/repository');
 const { ONE_WORLD_SERVICES = [] } = require('../../app/data/services.js');
+const { currentUser } = require('../core/auth');
 
 function json(res, status, data) {
   res.writeHead(status, {
@@ -11,19 +12,7 @@ function json(res, status, data) {
 }
 
 async function getUser(req) {
-  const header = req.headers.authorization || '';
-
-  if (!header.startsWith('Bearer ')) return null;
-
-  const token = header.slice(7).trim();
-  const sessions = await read('sessions', []);
-  const session = sessions.find(x => x.token === token);
-
-  if (!session) return null;
-
-  return (await read('users', [])).find(
-    x => x.id === session.userId
-  ) || null;
+  return currentUser(req);
 }
 
 async function body(req) {
@@ -226,8 +215,6 @@ async function commerceRoute(req, res) {
     try {
       const payload = await body(req);
 
-      const orders = await read('orders', []);
-
       const order = {
         id: id('ord'),
         userId: user.id,
@@ -238,16 +225,15 @@ async function commerceRoute(req, res) {
         status: 'pending',
         paymentStatus: 'not_paid',
         fulfillmentStatus: 'pending',
-        details: payload.details || {},
-        amount: Number(payload.amount || 0),
-        currency: String(
-          payload.currency || 'USD'
-        ).toUpperCase(),
+        details: payload.details && typeof payload.details === 'object' && !Array.isArray(payload.details) ? payload.details : {},
+        amount: 0,
+        currency: 'USD',
+        pricingStatus: 'quote_required',
+        quoteRequired: true,
         createdAt: new Date().toISOString()
       };
 
-      orders.push(order);
-      await write('orders', orders);
+      await append('orders', order);
 
       return json(res, 201, {
         success: true,

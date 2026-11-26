@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One World Matrix Global Account Profile V1",
+  "type": "object",
+  "required": ["user_id","identity","account_context","localization","security","privacy","notifications","audit"],
+  "properties": {
+    "user_id": {"type":"string"},
+    "entity_status": {"enum":["active","suspended","pending_deletion","deleted"]},
+    "identity": {
+      "type":"object",
+      "properties": {
+        "first_name":{"type":"string"},
+        "last_name":{"type":"string"},
+        "display_name":{"type":"string"},
+        "email":{"type":"string","format":"email"},
+        "phone_e164":{"type":"string"},
+        "date_of_birth":{"type":"string","format":"date"},
+        "avatar_object_ref":{"type":"string"},
+        "residence_country":{"type":"string"},
+        "citizenship_country":{"type":"string"}
+      },
+      "additionalProperties":false
+    },
+    "account_context": {
+      "type":"object",
+      "properties": {
+        "active_context":{"enum":["personal","provider","organization"]},
+        "role_assignments":{"type":"array","items":{"type":"object","required":["role"],"properties":{"role":{"type":"string"},"scope":{"type":"string"}}}},
+        "active_organization_id":{"type":["string","null"]}
+      },
+      "additionalProperties":false
+    },
+    "localization": {
+      "type":"object",
+      "properties": {
+        "current_country":{"type":"string"},
+        "residence_country":{"type":"string"},
+        "language":{"type":"string"},
+        "fallback_language":{"type":"string"},
+        "currency":{"type":"string","minLength":3,"maxLength":3},
+        "time_zone":{"type":"string"},
+        "locale":{"type":"string"},
+        "theme":{"enum":["system","dark","light"]}
+      },
+      "additionalProperties":false
+    },
+    "kyc": {
+      "type":"object",
+      "properties": {
+        "status":{"enum":["not_required","not_started","pending","verified","failed","expired","restricted"]},
+        "provider":{"type":["string","null"]},
+        "case_id":{"type":["string","null"]},
+        "document_type":{"type":["string","null"]},
+        "verified_at":{"type":["string","null"]},
+        "expires_at":{"type":["string","null"]}
+      },
+      "additionalProperties":false
+    },
+    "payments": {
+      "type":"object",
+      "properties": {
+        "customer_ref":{"type":["string","null"]},
+        "payment_methods":{"type":"array","items":{"type":"object","properties":{"provider":{"type":"string"},"method_ref":{"type":"string"},"brand":{"type":["string","null"]},"last4":{"type":["string","null"]},"is_default":{"type":"boolean"}}}},
+        "wallet_refs":{"type":"array","items":{"type":"object","properties":{"currency":{"type":"string"},"wallet_ref":{"type":"string"}}}},
+        "payout_account_ref":{"type":["string","null"]}
+      },
+      "additionalProperties":false
+    },
+    "security": {
+      "type":"object",
+      "properties": {
+        "mfa_enabled":{"type":"boolean"},
+        "mfa_methods":{"type":"array","items":{"type":"string"}},
+        "passkey_enabled":{"type":"boolean"},
+        "sessions":{"type":"array","items":{"type":"object","properties":{"session_id":{"type":"string"},"device_label":{"type":"string"},"last_seen_at":{"type":"string"},"revoked_at":{"type":["string","null"]},"ip_prefix":{"type":["string","null"]}}}},
+        "recovery_email_verified":{"type":"boolean"},
+        "phone_verified":{"type":"boolean"}
+      },
+      "additionalProperties":false
+    },
+    "privacy": {
+      "type":"object",
+      "properties": {
+        "consent_version":{"type":"string"},
+        "consents":{"type":"array","items":{"type":"object","required":["purpose","status","recorded_at"],"properties":{"purpose":{"type":"string"},"status":{"enum":["granted","denied","withdrawn"]},"recorded_at":{"type":"string"},"source":{"type":"string"},"policy_version":{"type":"string"}}}},
+        "dsar_requests":{"type":"array","items":{"type":"object","properties":{"request_id":{"type":"string"},"type":{"enum":["access","correct","export","delete","restrict","object","opt_out"]},"status":{"type":"string"},"submitted_at":{"type":"string"},"completed_at":{"type":["string","null"]}}}},
+        "legal_hold":{"type":"boolean"}
+      },
+      "additionalProperties":false
+    },
+    "notifications": {
+      "type":"object",
+      "properties": {
+        "channels":{"type":"object","properties":{"push":{"type":"boolean"},"email":{"type":"boolean"},"sms":{"type":"boolean"},"whatsapp":{"type":"boolean"}}},
+        "quiet_hours":{"type":"object","properties":{"enabled":{"type":"boolean"},"start":{"type":"string"},"end":{"type":"string"},"time_zone":{"type":"string"}}}
+      },
+      "additionalProperties":false
+    },
+    "audit": {
+      "type":"object",
+      "properties":{"created_at":{"type":"string"},"updated_at":{"type":"string"},"version":{"type":"string"}},
+      "additionalProperties":false
+    }
+  },
+  "additionalProperties":false
+}

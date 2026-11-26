@@ -1,0 +1,66 @@
+/* One World Matrix — Responsive Layout & Live Visuals (2026) */
+html, body {
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+  padding-bottom: 88px !important;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+main {
+  max-width: 100% !important;
+  padding-inline: 10px !important;
+  padding-bottom: 88px !important;
+}
+
+header select,
+.topbar select,
+nav select {
+  max-width: 112px;
+  padding-inline: 6px !important;
+  font-size: 0.75rem !important;
+}
+
+/* Fix overlapping text in money.html operational status cards */
+[data-page="money"] .status-row,
+[data-page="money"] .health-card,
+[data-page="money"] .ops-item,
+[data-page="money"] [class*="status"] {
+  display: flex;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+[data-page="money"] .status-row *,
+[data-page="money"] .health-card *,
+[data-page="money"] .ops-item * {
+  position: static !important;
+  transform: none !important;
+  line-height: 1.45 !important;
+}
+
+.owm-card-surface {
+  margin: 12px 0;
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  color: #f8fafc;
+  display: grid;
+  gap: 10px;
+}
+
+@keyframes owmDomainFloat {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-4px) scale(1.06); }
+}
+
+.owm-live-domain-img {
+  animation: owmDomainFloat 2.6s ease-in-out infinite;
+}

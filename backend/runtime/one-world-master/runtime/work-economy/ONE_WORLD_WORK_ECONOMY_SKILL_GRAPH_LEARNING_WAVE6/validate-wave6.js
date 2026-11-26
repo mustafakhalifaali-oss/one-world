@@ -1,0 +1,13 @@
+'use strict';
+const e = require('./skill-graph-engine');
+const graph = e.buildSkillGraph({skills:[{id:'s1',name:'Skill 1'}],relations:[{from:'s1',to:'s2'}]});
+if (graph.nodes.length !== 1 || graph.edges.length !== 1) throw new Error('GRAPH_FAILED');
+const gaps = e.prioritizeSkillGaps({required:['s1','s2'],preferred:['s3'],candidate:['s1']});
+if (gaps.matchScore !== 50 || gaps.requiredMissing.length !== 1) throw new Error('GAP_FAILED');
+const path = e.buildLearningPath({missingSkills:['s2'],learningItems:[{id:'l1',title:'Learning',skills:['s2']}]});
+if (path.steps[0].opportunities.length !== 1) throw new Error('LEARNING_FAILED');
+const alt = e.suggestCareerAlternatives({currentSkills:['s1'],occupations:[{id:'o1',title:'Role',skills:['s1'],brightOutlook:true}]});
+if (alt[0].overlap !== 100) throw new Error('ALTERNATIVE_FAILED');
+console.log('WAVE6_STRUCTURAL_VALIDATION=PASS');
+console.log('CAPABILITY=CAREER_SKILL_GRAPH_AND_LEARNING_PATH');
+console.log('FABRICATION=DISABLED');

@@ -1,0 +1,22 @@
+{
+  "artifact": "ONE_WORLD_WORK_ECONOMY_CAREER_PERSONALIZATION_WAVE14",
+  "version": "V1",
+  "canonicalServices": 44,
+  "numericCeiling": null,
+  "capabilities": [
+    "PROFILE_SNAPSHOT",
+    "SIGNAL_INGESTION",
+    "PERSONALIZED_JOB_RANKING",
+    "PERSONALIZED_LEARNING_RANKING",
+    "CAREER_PATH_RANKING"
+  ],
+  "principles": [
+    "evidence-aware",
+    "user-controlled",
+    "explainable",
+    "no causal claims",
+    "no fabrication",
+    "no automatic job submission"
+  ],
+  "status": "GENERATED_NOT_APPLIED"
+}

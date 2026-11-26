@@ -1,4 +1,5 @@
-const { read, write, id } = require('../core/repository');
+const { read, transaction, id } = require('../core/repository');
+const { currentUser } = require('../core/auth');
 const { latestRates } = require('../providers/frankfurter');
 
 function json(res, status, data) {
@@ -7,17 +8,6 @@ function json(res, status, data) {
     'Cache-Control': 'no-store'
   });
   res.end(JSON.stringify(data));
-}
-
-async function auth(req) {
-  const header = req.headers.authorization || '';
-  if (!header.startsWith('Bearer ')) return null;
-  const token = header.slice(7).trim();
-  const sessions = await read('sessions', []);
-  const session = sessions.find(x => x.token === token);
-  if (!session) return null;
-  const users = await read('users', []);
-  return users.find(x => x.id === session.userId) || null;
 }
 
 async function body(req) {
@@ -55,7 +45,7 @@ async function financeRoute(req, res) {
     }
   }
 
-  const user = await auth(req);
+  const user = await currentUser(req);
   const protectedPaths = [
     '/api/finance/wallet',
     '/api/finance/payment-methods',
@@ -68,13 +58,16 @@ async function financeRoute(req, res) {
   }
 
   if (req.method === 'GET' && path === '/api/finance/wallet') {
-    const wallets = await read('wallets', []);
-    let wallet = wallets.find(x => x.userId === user.id);
-    if (!wallet) {
-      wallet = { id: id('wlt'), userId: user.id, defaultCurrency: 'USD', balance: 0, status: 'active', createdAt: new Date().toISOString() };
-      wallets.push(wallet);
-      await write('wallets', wallets);
-    }
+    let wallet;
+    await transaction(['wallets'], async tx => {
+      const wallets = await tx.read('wallets', []);
+      wallet = wallets.find(x => x.userId === user.id);
+      if (!wallet) {
+        wallet = { id: id('wlt'), userId: user.id, defaultCurrency: 'USD', balance: 0, status: 'active', createdAt: new Date().toISOString() };
+        wallets.push(wallet);
+        await tx.write('wallets', wallets);
+      }
+    });
     return json(res, 200, wallet);
   }
 
@@ -91,16 +84,19 @@ async function financeRoute(req, res) {
         return json(res, 400, { error: 'Unsupported payment method type' });
       }
       const label = String(payload.label || type).trim().slice(0, 80);
-      const methods = await read('payment_methods', []);
-      const record = {
-        id: id('pm'), userId: user.id, type, label,
-        display: type === 'card' ? String(payload.display || 'Saved card').slice(0, 50) : label,
-        providerCustomerRef: null,
-        status: 'configured_pending_provider',
-        createdAt: new Date().toISOString()
-      };
-      methods.push(record);
-      await write('payment_methods', methods);
+      let record;
+      await transaction(['payment_methods'], async tx => {
+        const methods = await tx.read('payment_methods', []);
+        record = {
+          id: id('pm'), userId: user.id, type, label,
+          display: type === 'card' ? String(payload.display || 'Saved card').slice(0, 50) : label,
+          providerCustomerRef: null,
+          status: 'configured_pending_provider',
+          createdAt: new Date().toISOString()
+        };
+        methods.push(record);
+        await tx.write('payment_methods', methods);
+      });
       return json(res, 201, record);
     } catch (error) {
       return json(res, 400, { error: error.message || 'Payment method creation failed' });

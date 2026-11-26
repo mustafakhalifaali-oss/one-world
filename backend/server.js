@@ -5,13 +5,17 @@ const path = require('path');
 
 require('../app/data/services.js');
 
+const { compatibilityRoute } = require('./routes/compatibility-v3');
+const { compatibilityRoute: compatibilityRouteV4 } = require('./routes/compatibility-v4');
 const { healthRoute } = require('./routes/health');
 const { databaseRoute } = require('./routes/database');
 const { servicesRoute } = require('./routes/services');
 const { coreRoute } = require('./routes/core');
 const { productRoute } = require('./routes/product');
+const { experience2026Route } = require('./routes/experience-2026');
 const { providerRoute } = require('./routes/provider');
 const { businessRoute } = require('./routes/business');
+const { paymentsRoute } = require('./routes/payments');
 const { marketplaceRoute } = require('./routes/marketplace');
 const { commerceRoute } = require('./routes/commerce');
 const { monetizationRoute } = require('./routes/monetization');
@@ -22,7 +26,6 @@ const { searchRoute, officialRoute } = require('./routes/search');
 const { platformRoute } = require('./routes/platform');
 const { imagesRoute } = require('./routes/images');
 const { serviceActionsRoute } = require('./routes/service-actions');
-const { all285OperationalRoute } = require('./routes/all-285-operational');
 const { providerStatusRoute } = require('./routes/provider-status');
 const { coverageRoute: providerCoverageRoute } = require('./routes/provider-coverage');
 const { providerExecutionRoute } = require('./routes/provider-execution');
@@ -38,11 +41,9 @@ const { providerDashboardRoute } = require('./routes/provider-dashboard');
 const { readinessRoute } = require('./routes/readiness');
 const { providerConnectivityRoute } = require('./routes/provider-connectivity');
 const { contractsRoute } = require('./routes/contracts');
-const { financeRoute } = require('./routes/finance');
-const { aiRoute } = require('./routes/ai');
-const { supportRoute } = require('./routes/support');
 const { runtimeRoute } = require('./routes/service-runtime');
 const { v1Route } = require('./routes/v1');
+const { v2CoreRoute } = require('./routes/v2-core');
 const {
   requestId,
   rateLimit,
@@ -62,6 +63,7 @@ const MIME = {
   '.js': 'application/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
@@ -114,9 +116,17 @@ function serveStatic(res, pathname) {
 
     const ext = path.extname(filePath).toLowerCase();
 
+    const isServiceImage = decoded.startsWith('/assets/service-images/') && ext === '.svg';
+    const isMutableAppAsset = ext === '.html' || ext === '.js' || ext === '.css' || ext === '.json' || decoded === '/sw.js';
+    const cacheControl = isServiceImage
+      ? 'public, max-age=31536000, immutable'
+      : isMutableAppAsset
+        ? 'no-store'
+        : 'no-cache';
+
     res.writeHead(200, {
       'Content-Type': MIME[ext] || 'application/octet-stream',
-      'Cache-Control': 'no-cache'
+      'Cache-Control': cacheControl
     });
 
     res.end(data);
@@ -132,7 +142,9 @@ function applySecurityHeaders(res) {
   res.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
 }
 
-const server = http.createServer(async (req, res) => {
+const server = http.createServer((req, res) => {
+  // OWM_RUNTIME_HARDENING_V1: contain rejected async route handlers.
+  const OWM_RUNTIME_HARDENING_V1 = (async () => {
   const id = requestId();
   const started = Date.now();
   applySecurityHeaders(res);
@@ -147,7 +159,9 @@ const server = http.createServer(async (req, res) => {
     return sendRateLimited(res, limited.resetAt, id);
   }
 
-  res.setHeader('X-RateLimit-Remaining', String(limited.remaining));
+  if (Number.isFinite(limited.remaining)) {
+    res.setHeader('X-RateLimit-Remaining', String(limited.remaining));
+  }
 
   req.setTimeout(15000, () => {
     if (!res.headersSent) {
@@ -162,6 +176,13 @@ const server = http.createServer(async (req, res) => {
     `http://${req.headers.host || '127.0.0.1'}`
   );
 
+  const handledCompatibility = await compatibilityRoute(req, res);
+  if (handledCompatibility !== false) {
+    return handledCompatibility;
+  }
+  const handledCompatibilityV4 = await compatibilityRouteV4(req, res);
+  if (handledCompatibilityV4 !== false) return handledCompatibilityV4;
+
   const handledRuntime = runtimeRoute(req, res);
   if (handledRuntime !== false) {
     return handledRuntime;
@@ -170,6 +191,23 @@ const server = http.createServer(async (req, res) => {
   const handledContracts = contractsRoute(req, res);
   if (handledContracts !== false) {
     return handledContracts;
+  }
+
+  const cleanRoutes = {
+    '/account': '/account.html',
+    '/money': '/money.html',
+    '/provider': '/provider.html',
+    '/workspace': '/workspace.html',
+    '/compare': '/compare.html',
+    '/subscriptions': '/money.html'
+  };
+  if (req.method === 'GET' && cleanRoutes[requestUrl.pathname]) {
+    req.url = cleanRoutes[requestUrl.pathname] + (requestUrl.search || '');
+  }
+
+  const handledV2 = await v2CoreRoute(req, res);
+  if (handledV2 !== false) {
+    return handledV2;
   }
 
   const handledV1 = await v1Route(req, res);
@@ -182,6 +220,9 @@ const server = http.createServer(async (req, res) => {
   if (handledProduct !== false) {
     return;
   }
+
+  const handledExperience2026 = await experience2026Route(req, res);
+  if (handledExperience2026 !== false) return handledExperience2026;
 
   const handledProvider = await providerRoute(req, res);
 
@@ -266,23 +307,8 @@ const server = http.createServer(async (req, res) => {
   }
 
 
-  const handledFinance = await financeRoute(req, res);
-
-  if (handledFinance !== false) {
-    return;
-  }
-
-  const handledAi = await aiRoute(req, res);
-
-  if (handledAi !== false) {
-    return;
-  }
-
-  const handledSupport = await supportRoute(req, res);
-
-  if (handledSupport !== false) {
-    return;
-  }
+  const handledPayments = await paymentsRoute(req, res);
+  if (handledPayments !== false) return handledPayments;
 
   const handledBusiness = await businessRoute(req, res);
 
@@ -348,11 +374,6 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
-  const handledAll285Operational = await all285OperationalRoute(req, res);
-  if (handledAll285Operational !== false) {
-    return handledAll285Operational;
-  }
-
   const handledServiceActions = await serviceActionsRoute(req, res);
 
   if (handledServiceActions !== false) {
@@ -397,6 +418,29 @@ if (req.method === 'GET' && requestUrl.pathname === '/api/services') {
   }
 
   return sendJSON(res, 405, { error: 'Method Not Allowed' });
+  })();
+
+  Promise.resolve(OWM_RUNTIME_HARDENING_V1).catch((error) => {
+    const requestIdHeader = res.getHeader('X-Request-ID') || null;
+    const safeCode = error && typeof error.code === 'string' ? error.code : 'INTERNAL_ERROR';
+    console.error(JSON.stringify({
+      event: 'request_handler_error',
+      requestId: requestIdHeader,
+      code: safeCode,
+      method: req.method || null,
+      timestamp: new Date().toISOString()
+    }));
+    if (res.destroyed || res.writableEnded) return;
+    if (res.headersSent) {
+      res.destroy();
+      return;
+    }
+    res.writeHead(500, {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': 'no-store'
+    });
+    res.end(JSON.stringify({ error: 'Internal Server Error', requestId: requestIdHeader }));
+  });
 });
 
 server.keepAliveTimeout = 5000;
@@ -406,7 +450,30 @@ server.requestTimeout = 15000;
 installProcessErrorHandlers(console);
 installGracefulShutdown(server, { logger: console });
 
-server.listen(PORT, '0.0.0.0', () => {
+// OWM_RUNTIME_HARDENING_V1: close the lazy PostgreSQL pool after HTTP shutdown.
+const { close: closePostgresPool } = require('./core/postgres');
+let postgresPoolClosePromise = null;
+server.once('close', () => {
+  if (postgresPoolClosePromise) return;
+  postgresPoolClosePromise = Promise.resolve()
+    .then(() => closePostgresPool())
+    .then(() => {
+      console.log(JSON.stringify({ event: 'postgres_pool_closed', timestamp: new Date().toISOString() }));
+    })
+    .catch((error) => {
+      const safeCode = error && typeof error.code === 'string' ? error.code : 'POSTGRES_POOL_CLOSE_FAILED';
+      console.error(JSON.stringify({ event: 'postgres_pool_close_error', code: safeCode, timestamp: new Date().toISOString() }));
+      process.exitCode = 1;
+    });
+});
+
+server.on('error', (error) => {
+  const safeCode = error && typeof error.code === 'string' ? error.code : 'HTTP_SERVER_ERROR';
+  console.error(JSON.stringify({ event: 'http_server_error', code: safeCode, timestamp: new Date().toISOString() }));
+  process.exitCode = 1;
+});
+
+server.listen(PORT, () => {
   console.log(JSON.stringify({
     event: 'server_started',
     url: `http://127.0.0.1:${PORT}`,

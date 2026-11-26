@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="140" viewBox="0 0 320 140">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="140" rx="14" fill="url(#bg)"/>
+  <circle cx="262" cy="70" r="42" fill="#ffffff" opacity="0.12"/>
+  <circle cx="262" cy="70" r="20" fill="#ffffff" opacity="0.22"/>
+  <rect x="16" y="14" width="128" height="22" rx="6" fill="#020617" opacity="0.38"/>
+  <text x="24" y="29" fill="#ffffff" font-family="system-ui,sans-serif" font-size="10.5" font-weight="800">UEFA EURO 2028</text>
+  <text x="16" y="106" fill="#ffffff" font-family="system-ui,sans-serif" font-size="14" font-weight="700">بطولة أوروبا 2028</text>
+  <text x="16" y="126" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="10" opacity="0.85">320x140 • ONE WORLD MATRIX</text>
+</svg>

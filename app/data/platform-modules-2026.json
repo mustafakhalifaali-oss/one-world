@@ -1,0 +1,321 @@
+{
+  "intelligence": [
+    {
+      "id": "intelligence-universal-search",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "🔎",
+      "name": "Universal Search",
+      "description": "Search the entire One World platform.",
+      "global": true
+    },
+    {
+      "id": "intelligence-visual-service-search",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "🖼️",
+      "name": "Visual Service Search",
+      "description": "Search services visually and surface relevant imagery before service details.",
+      "global": true
+    },
+    {
+      "id": "intelligence-ai-recommendations",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "🧠",
+      "name": "AI Recommendations",
+      "description": "Recommend relevant services and options from user intent.",
+      "global": true
+    },
+    {
+      "id": "intelligence-nearby-services",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "📍",
+      "name": "Nearby Services",
+      "description": "Discover relevant services near the user's selected location.",
+      "global": true
+    },
+    {
+      "id": "intelligence-location-aware-results",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "🗺️",
+      "name": "Location-aware Results",
+      "description": "Adapt results to country, city and selected location context.",
+      "global": true
+    },
+    {
+      "id": "intelligence-ai-assisted-forms",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "💬",
+      "name": "AI-assisted Forms",
+      "description": "Help users complete forms and service requests.",
+      "global": true
+    },
+    {
+      "id": "intelligence-ai-document-assistance",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "📄",
+      "name": "AI Document Assistance",
+      "description": "Help users understand, prepare and organize documents.",
+      "global": true
+    },
+    {
+      "id": "intelligence-ai-translation",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "🌐",
+      "name": "AI Translation",
+      "description": "Translate service content and user requests across supported languages.",
+      "global": true
+    },
+    {
+      "id": "intelligence-ai-budget-assistance",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "💰",
+      "name": "AI Budget Assistance",
+      "description": "Help users compare costs and plan spending.",
+      "global": true
+    },
+    {
+      "id": "intelligence-ai-travel-planning",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "✈️",
+      "name": "AI Travel Planning",
+      "description": "Plan trips, routes, stays and related travel services.",
+      "global": true
+    },
+    {
+      "id": "intelligence-ai-education-guidance",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "🎓",
+      "name": "AI Education Guidance",
+      "description": "Guide users toward education, courses and scholarship options.",
+      "global": true
+    },
+    {
+      "id": "intelligence-one-world-ai",
+      "type": "intelligence",
+      "category": "One World Intelligence",
+      "icon": "🤖",
+      "name": "One World AI",
+      "description": "The central AI assistant connecting users to the entire platform.",
+      "global": true
+    }
+  ],
+  "platformCore": [
+    {
+      "id": "platform-account-login",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "👤",
+      "name": "Account / Login",
+      "description": "Account / Login capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-notifications",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🔔",
+      "name": "Notifications",
+      "description": "Notifications capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-favorites",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "❤️",
+      "name": "Favorites",
+      "description": "Favorites capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-history",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🕘",
+      "name": "History",
+      "description": "History capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-bookings-orders",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "📋",
+      "name": "Bookings & Orders",
+      "description": "Bookings & Orders capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-payments",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "💳",
+      "name": "Payments",
+      "description": "Payments capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-security-privacy",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🔐",
+      "name": "Security & Privacy",
+      "description": "Security & Privacy capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-languages",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🌐",
+      "name": "Languages",
+      "description": "Languages capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-countries",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🌍",
+      "name": "Countries",
+      "description": "Countries capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-nearby",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "📍",
+      "name": "Nearby",
+      "description": "Nearby capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-navigation",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "☰",
+      "name": "Navigation",
+      "description": "Navigation capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-support-center",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🆘",
+      "name": "Support Center",
+      "description": "Support Center capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-complaints-feedback",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "💬",
+      "name": "Complaints & Feedback",
+      "description": "Complaints & Feedback capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-ratings-reviews",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "⭐",
+      "name": "Ratings & Reviews",
+      "description": "Ratings & Reviews capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-sharing",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🔗",
+      "name": "Sharing",
+      "description": "Sharing capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-mobile-first",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "📱",
+      "name": "Mobile-first",
+      "description": "Mobile-first capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-desktop",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "💻",
+      "name": "Desktop",
+      "description": "Desktop capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-responsive-design",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "📲",
+      "name": "Responsive Design",
+      "description": "Responsive Design capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-animations-micro-interactions",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "✨",
+      "name": "Animations & Micro-interactions",
+      "description": "Animations & Micro-interactions capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-image-based-service-cards",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🖼️",
+      "name": "Image-based Service Cards",
+      "description": "Image-based Service Cards capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-backend-ready-architecture",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🔌",
+      "name": "Backend-ready Architecture",
+      "description": "Backend-ready Architecture capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-database-ready-architecture",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🗄️",
+      "name": "Database-ready Architecture",
+      "description": "Database-ready Architecture capability of One World.",
+      "global": true
+    },
+    {
+      "id": "platform-api-ready-architecture",
+      "type": "platform",
+      "category": "Platform Core",
+      "icon": "🔗",
+      "name": "API-ready Architecture",
+      "description": "API-ready Architecture capability of One World.",
+      "global": true
+    }
+  ]
+}

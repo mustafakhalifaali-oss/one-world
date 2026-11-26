@@ -1,4 +1,5 @@
-const { read, write, id } = require('../core/repository');
+const { read, append, id } = require('../core/repository');
+const { currentUser } = require('../core/auth');
 
 function json(res, status, data) {
   res.writeHead(status, {
@@ -9,20 +10,7 @@ function json(res, status, data) {
 }
 
 async function auth(req) {
-  const header = req.headers.authorization || '';
-
-  if (!header.startsWith('Bearer ')) {
-    return null;
-  }
-
-  const token = header.slice(7).trim();
-  const sessions = await read('sessions', []);
-  const session = sessions.find(x => x.token === token);
-
-  if (!session) return null;
-
-  const users = await read('users', []);
-  return users.find(x => x.id === session.userId) || null;
+  return currentUser(req);
 }
 
 async function body(req) {
@@ -148,7 +136,7 @@ async function marketplaceRoute(req, res) {
       50
     );
 
-    const results = await publicListings(q).slice(0, limit);
+    const results = (await publicListings(q)).slice(0, limit);
 
     return json(res, 200, {
       query: q,
@@ -202,8 +190,6 @@ async function marketplaceRoute(req, res) {
 
     try {
       const payload = await body(req);
-      const leads = await read('leads', []);
-
       const lead = {
         id: id('lead'),
         businessId: listing.businessId,
@@ -220,8 +206,7 @@ async function marketplaceRoute(req, res) {
         createdAt: new Date().toISOString()
       };
 
-      leads.push(lead);
-      await write('leads', leads);
+      await append('leads', lead);
 
       return json(res, 201, {
         success: true,

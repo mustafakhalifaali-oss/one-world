@@ -10,7 +10,7 @@ const LOGIN_MAX_FAILURES = 5;
 const LOGIN_RATE = new Map();
 const PASSWORD_MAX_LENGTH = 128;
 
-const { read, write, id } = require('../core/repository');
+const { read, mutate, append, transaction, id } = require('../core/repository');
 const { ONE_WORLD_SERVICES = [] } = require('../../app/data/services.js');
 
 function json(res, status, data) {
@@ -82,7 +82,15 @@ async function parseAuth(req) {
   });
 
   if (validSessions.length !== sessions.length) {
-    await write('sessions', validSessions);
+    const nowForCleanup = Date.now();
+    await mutate('sessions', current => current.filter(session => {
+      const created = Date.parse(session.createdAt || '');
+      const expires = Date.parse(session.expiresAt || '');
+      const expiry = Number.isFinite(expires)
+        ? expires
+        : (Number.isFinite(created) ? created + SESSION_TTL_MS : 0);
+      return expiry > nowForCleanup;
+    }));
   }
 
   const session = validSessions.find(x => x.token === value);
@@ -190,29 +198,29 @@ async function productRoute(req, res) {
         });
       }
 
-      const users = await read('users', []);
-
-      if (users.some(x => x.email === email)) {
-        return json(res, 409, {
-          error: 'Email already registered'
-        });
-      }
-
       const user = {
-        id: id('usr'),
-        name,
-        email,
-        passwordHash: scryptHash(password),
-        country: payload.country || null,
-        createdAt: new Date().toISOString()
+        id: id('usr'), name, email, passwordHash: scryptHash(password),
+        country: payload.country || null, createdAt: new Date().toISOString()
       };
-
-      users.push(user);
-      await write('users', users);
-
-      return json(res, 201, {
-        user: safeUser(user)
+      const accessToken = token();
+      const outcome = await transaction(['users', 'sessions'], async tx => {
+        const users = await tx.read('users', []);
+        if (users.some(x => x.email === email)) return { conflict: true };
+        const sessions = await tx.read('sessions', []);
+        const now = new Date();
+        users.push(user);
+        sessions.push({
+          id: id('ses'), token: accessToken, userId: user.id,
+          createdAt: now.toISOString(),
+          expiresAt: new Date(now.getTime() + SESSION_TTL_MS).toISOString()
+        });
+        await tx.write('users', users);
+        await tx.write('sessions', sessions);
+        return { conflict: false };
       });
+      if (outcome.conflict) return json(res, 409, { error: 'Email already registered' });
+
+      return json(res, 201, { accessToken, user: safeUser(user) });
     } catch (error) {
       return json(res, 400, {
         error: error.message || 'Registration failed'
@@ -248,22 +256,23 @@ async function productRoute(req, res) {
       clearLoginFailures(key);
 
       if (verified.needsUpgrade) {
-        user.passwordHash = scryptHash(password);
-        await write('users', users);
+        const upgradedHash = scryptHash(password);
+        await mutate('users', current => {
+          const currentUser = current.find(x => x.id === user.id);
+          if (currentUser) currentUser.passwordHash = upgradedHash;
+          return current;
+        });
+        user.passwordHash = upgradedHash;
       }
 
-      const sessions = await read('sessions', []);
       const accessToken = token();
-
-      sessions.push({
+      await append('sessions', {
         id: id('ses'),
         token: accessToken,
         userId: user.id,
         createdAt: new Date().toISOString(),
         expiresAt: new Date(Date.now() + SESSION_TTL_MS).toISOString()
       });
-
-      await write('sessions', sessions);
 
       return json(res, 200, {
         accessToken,
@@ -286,8 +295,7 @@ async function productRoute(req, res) {
       return json(res, 200, { loggedOut: true });
     }
 
-    const sessions = await read('sessions', []);
-    await write('sessions', sessions.filter(x => x.token !== value));
+    await mutate('sessions', sessions => sessions.filter(x => x.token !== value));
 
     return json(res, 200, {
       loggedOut: true
@@ -348,15 +356,6 @@ async function productRoute(req, res) {
         });
       }
 
-      const saved = await read('saved', []);
-
-      if (saved.some(x => x.userId === user.id && x.serviceId === serviceId)) {
-        return json(res, 200, {
-          saved: true,
-          serviceId
-        });
-      }
-
       const record = {
         id: id('sav'),
         userId: user.id,
@@ -364,8 +363,14 @@ async function productRoute(req, res) {
         createdAt: new Date().toISOString()
       };
 
-      saved.push(record);
-      await write('saved', saved);
+      const outcome = await append(
+        'saved',
+        record,
+        x => x.userId === user.id && x.serviceId === serviceId
+      );
+      if (!outcome.inserted) {
+        return json(res, 200, { saved: true, serviceId });
+      }
 
       return json(res, 201, record);
     } catch (error) {
@@ -416,8 +421,6 @@ async function productRoute(req, res) {
         });
       }
 
-      const requests = await read('requests', []);
-
       const request = {
         id: id('req'),
         userId: user.id,
@@ -428,8 +431,7 @@ async function productRoute(req, res) {
         createdAt: new Date().toISOString()
       };
 
-      requests.push(request);
-      await write('requests', requests);
+      await append('requests', request);
 
       return json(res, 201, request);
     } catch (error) {

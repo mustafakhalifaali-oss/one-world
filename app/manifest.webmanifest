@@ -1,11 +1,16 @@
 {
   "name": "One World Matrix",
-  "short_name": "One World",
-  "description": "Global digital platform for travel, work, education, finance, health, shopping, technology and everyday services.",
-  "start_url": "/",
-  "scope": "/",
+  "short_name": "OWM",
+  "description": "One World Matrix — Global digital services & business platform across 196 countries and 13 domains.",
+  "start_url": "/index.html",
   "display": "standalone",
-  "background_color": "#061827",
-  "theme_color": "#061827",
-  "orientation": "portrait-primary"
+  "background_color": "#070b14",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "img/services/default.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
 }

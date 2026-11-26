@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('fs'), e=require('./intelligence-engine');
+const sample=e.buildIntelligence({profile:{skills:['javascript']},applications:[{id:'a1',jobId:'j1',skills:['javascript']}],jobs:[{id:'j1',title:'Engineer',requiredSkills:['javascript','testing'],preferredSkills:['docker'],occupation:'engineer'}],outcomes:[{skills:['javascript'],result:'interview'}],careerAlternatives:[{occupation:'engineer',requiredSkills:['javascript','testing']} ]});
+if(sample.state!=='ANALYSIS_ONLY') throw new Error('STATE');
+if(sample.safety.autoApply||sample.safety.hiringClaim||sample.safety.fabrication) throw new Error('SAFETY');
+if(!Array.isArray(sample.applicationOptimization)||sample.applicationOptimization[0].missingRequiredSkills[0]!=='testing') throw new Error('MATCH');
+if(sample.careerAlternatives[0].skillGapCount!==1) throw new Error('GAP');
+console.log('WAVE12_STRUCTURAL_VALIDATION=PASS');
+console.log('AUTO_APPLICATION=DISABLED');
+console.log('HIRING_CLAIMS=DISABLED');
+console.log('FABRICATION=DISABLED');

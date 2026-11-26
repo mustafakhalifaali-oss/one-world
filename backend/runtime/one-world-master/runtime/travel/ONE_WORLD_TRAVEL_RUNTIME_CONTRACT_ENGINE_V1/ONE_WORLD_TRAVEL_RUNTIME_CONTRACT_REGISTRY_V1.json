@@ -1,0 +1,1731 @@
+{
+  "artifact": "ONE_WORLD_TRAVEL_RUNTIME_CONTRACT_REGISTRY_V1",
+  "version": "V1",
+  "date": "2026-09-10",
+  "canonicalServices": 13,
+  "numericCeiling": null,
+  "sourceContractArtifact": "ONE_WORLD_TRAVEL_SERVICE_CONTRACTS_V2",
+  "sourceContractVersion": "V2",
+  "policy": "ONE_WORLD_285_SERVICE_OPTION_UNIVERSE_POLICY_V1",
+  "optionAtomCount": 545,
+  "services": {
+    "travel-travel": {
+      "serviceId": "travel-travel",
+      "name": "Travel",
+      "domain": "Travel & Mobility",
+      "capability": "DISCOVERY",
+      "executionMode": "FALLBACK",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "trip intent",
+        "trip structure",
+        "traveller profile",
+        "origin",
+        "destination",
+        "dates",
+        "date flexibility",
+        "traveller count",
+        "budget",
+        "currency",
+        "cabin preference",
+        "baggage needs",
+        "airport preference",
+        "hotel preference",
+        "ground transport",
+        "activities",
+        "visa requirement",
+        "passport requirement",
+        "travel insurance",
+        "duration",
+        "language",
+        "accessibility",
+        "dietary needs",
+        "pet travel",
+        "vehicle needs",
+        "save itinerary",
+        "compare",
+        "share",
+        "continue/book where supported"
+      ],
+      "structuredInputs": [],
+      "conditionalInputs": [],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "save"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "discovery_fallback",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-flights": {
+      "serviceId": "travel-flights",
+      "name": "Flights",
+      "domain": "Travel & Mobility",
+      "capability": "LIVE_FLIGHT_SEARCH",
+      "executionMode": "SPECIALIZED_PROVIDER",
+      "providerCapabilities": [
+        "SerpAPI/Google Flights discovery",
+        "IATA NDC/airline retailing when integrated"
+      ],
+      "optionUniverse": [
+        "one-way",
+        "round-trip",
+        "multi-city",
+        "open-jaw",
+        "adults",
+        "children",
+        "infants",
+        "economy",
+        "premium economy",
+        "business",
+        "first",
+        "direct",
+        "one stop",
+        "multiple stops",
+        "flexible dates",
+        "departure window",
+        "arrival window",
+        "preferred airline",
+        "excluded airline",
+        "origin airport",
+        "destination airport",
+        "nearby airports",
+        "connection time",
+        "lowest fare",
+        "shortest duration",
+        "best value",
+        "baggage",
+        "seat selection",
+        "assistance",
+        "meal preference",
+        "fare family",
+        "refundable",
+        "changeable",
+        "cancellation",
+        "fare rules",
+        "taxes/fees",
+        "currency",
+        "country/market",
+        "loyalty",
+        "corporate travel",
+        "compare",
+        "view",
+        "select",
+        "continue to booking when supported"
+      ],
+      "structuredInputs": [
+        {
+          "name": "origin",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "destination",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "tripType",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "departureDate",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "returnDate",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "passengers",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "cabinClass",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "stops",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "currency",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "country",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "baggage",
+        "seatSelection",
+        "mealPreference",
+        "loyalty",
+        "booking",
+        "payment"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "select",
+        "continue",
+        "book"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "specialized:travel-flights",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-hotels": {
+      "serviceId": "travel-hotels",
+      "name": "Hotels",
+      "domain": "Travel & Mobility",
+      "capability": "LIVE_ACCOMMODATION_SEARCH",
+      "executionMode": "SPECIALIZED_PROVIDER",
+      "providerCapabilities": [
+        "Booking.com Demand API when configured"
+      ],
+      "optionUniverse": [
+        "destination",
+        "check-in",
+        "check-out",
+        "flexible dates",
+        "nights",
+        "adults",
+        "children",
+        "infants",
+        "rooms",
+        "hotel",
+        "apartment",
+        "hostel",
+        "guest house",
+        "motel",
+        "resort",
+        "villa",
+        "chalet",
+        "brand",
+        "rating",
+        "review score",
+        "price",
+        "currency",
+        "distance from center",
+        "distance from airport",
+        "neighborhood",
+        "room type",
+        "bed configuration",
+        "occupancy",
+        "room size",
+        "smoking/non-smoking",
+        "air conditioning",
+        "heating",
+        "private bathroom",
+        "wifi",
+        "parking",
+        "pool",
+        "restaurant",
+        "gym",
+        "spa",
+        "family facilities",
+        "pets",
+        "minimum age",
+        "cots",
+        "extra beds",
+        "breakfast",
+        "half board",
+        "full board",
+        "free cancellation",
+        "pay now",
+        "pay later",
+        "payment method",
+        "photos",
+        "facilities",
+        "policies",
+        "rooms",
+        "compare",
+        "details",
+        "select room",
+        "book/redirect",
+        "post-booking where supported"
+      ],
+      "structuredInputs": [
+        {
+          "name": "destination",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "checkIn",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "checkOut",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "rooms",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "adults",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "children",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "currency",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "country",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "paymentTiming",
+        "paymentMethod",
+        "cancellation",
+        "roomSelection",
+        "booking",
+        "payment"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "select",
+        "continue",
+        "book"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "specialized:travel-hotels",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-hospitality": {
+      "serviceId": "travel-hospitality",
+      "name": "Hospitality",
+      "domain": "Travel & Mobility",
+      "capability": "HOSPITALITY_DISCOVERY",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "hotels",
+        "resorts",
+        "hostels",
+        "guest houses",
+        "serviced apartments",
+        "villas",
+        "chalets",
+        "short stay",
+        "long stay",
+        "business accommodation",
+        "family accommodation",
+        "accessible accommodation",
+        "pet-friendly",
+        "spa",
+        "wellness",
+        "pool",
+        "gym",
+        "restaurant",
+        "bar",
+        "breakfast",
+        "wifi",
+        "parking",
+        "airport proximity",
+        "city-center proximity",
+        "beach proximity",
+        "occupancy",
+        "check-in/out",
+        "price",
+        "cancellation",
+        "payment",
+        "photos",
+        "facilities",
+        "policies",
+        "reviews",
+        "compare",
+        "details",
+        "book where supported"
+      ],
+      "structuredInputs": [
+        {
+          "name": "destination",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "dates",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "guests",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "propertyType",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "budget",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "accessibility",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "availability",
+        "booking"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "save",
+        "continue"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "discovery:places",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-transport-trips": {
+      "serviceId": "travel-transport-trips",
+      "name": "Transport & Trips",
+      "domain": "Travel & Mobility",
+      "capability": "TRIP_TRANSPORT_PLANNING",
+      "executionMode": "SPECIALIZED_OR_FALLBACK",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "flight",
+        "train",
+        "bus",
+        "coach",
+        "ferry",
+        "metro",
+        "tram",
+        "subway",
+        "local rail",
+        "intercity",
+        "international",
+        "airport transfer",
+        "multimodal",
+        "origin",
+        "destination",
+        "waypoints",
+        "departure date",
+        "departure time",
+        "arrival time",
+        "duration",
+        "direct",
+        "connections",
+        "adult",
+        "child",
+        "infant",
+        "group",
+        "accessible passenger",
+        "standard",
+        "premium",
+        "business where supported",
+        "operator",
+        "station/terminal",
+        "nearby stations",
+        "lowest price",
+        "shortest duration",
+        "fewest changes",
+        "earliest departure",
+        "latest arrival",
+        "baggage",
+        "seat",
+        "bike",
+        "wheelchair",
+        "pet",
+        "ticket conditions",
+        "compare",
+        "route details",
+        "schedule details",
+        "book where supported"
+      ],
+      "structuredInputs": [
+        {
+          "name": "origin",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "destination",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "tripType",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "departureDate",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "returnDate",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "passengers",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "transportMode",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "ticketing",
+        "booking",
+        "payment"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "plan",
+        "select",
+        "continue"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "discovery_fallback",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-transportation": {
+      "serviceId": "travel-transportation",
+      "name": "Transportation",
+      "domain": "Travel & Mobility",
+      "capability": "TRANSPORT_SEARCH",
+      "executionMode": "SPECIALIZED_OR_FALLBACK",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "driving",
+        "walking",
+        "bicycling",
+        "motorcycle/two-wheeler",
+        "transit",
+        "truck",
+        "car",
+        "taxi",
+        "rideshare",
+        "bus",
+        "train",
+        "tram",
+        "subway",
+        "ferry",
+        "origin",
+        "destination",
+        "waypoints",
+        "departure time",
+        "arrival time",
+        "avoid tolls",
+        "avoid highways",
+        "avoid ferries",
+        "alternative routes",
+        "traffic-aware routing",
+        "distance",
+        "duration",
+        "route matrix",
+        "vehicle dimensions",
+        "vehicle weight",
+        "hazardous-material constraints",
+        "transit preferences",
+        "walking segments",
+        "bicycle segments",
+        "compare routes",
+        "navigate",
+        "share route"
+      ],
+      "structuredInputs": [
+        {
+          "name": "origin",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "destination",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "transportMode",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "departureDate",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "departureTime",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "passengers",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "fare",
+        "ticketing",
+        "booking"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "select",
+        "continue"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "discovery_fallback",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-relocation": {
+      "serviceId": "travel-relocation",
+      "name": "Relocation",
+      "domain": "Travel & Mobility",
+      "capability": "RELOCATION_DISCOVERY",
+      "executionMode": "DISCOVERY_PROVIDER",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "origin country",
+        "origin city",
+        "destination country",
+        "destination city",
+        "move date",
+        "temporary relocation",
+        "permanent relocation",
+        "single person",
+        "couple",
+        "family",
+        "children",
+        "pets",
+        "elderly dependents",
+        "housing",
+        "rent",
+        "buy",
+        "temporary housing",
+        "utilities",
+        "employment",
+        "jobs",
+        "schooling",
+        "healthcare",
+        "banking",
+        "insurance",
+        "transportation",
+        "moving company",
+        "shipping",
+        "storage",
+        "cleaning",
+        "legal services",
+        "immigration",
+        "visa",
+        "residence permit",
+        "work permit",
+        "document checklist",
+        "identity documents",
+        "translation",
+        "cost of living",
+        "budget",
+        "currency",
+        "neighborhood comparison",
+        "compare destinations",
+        "relocation plan",
+        "connect related services"
+      ],
+      "structuredInputs": [
+        {
+          "name": "origin",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "destination",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "moveDate",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "householdSize",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "budget",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "duration",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "housing",
+        "shipping",
+        "professionalBooking"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "save",
+        "continue"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "discovery:places",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-destinations-places": {
+      "serviceId": "travel-destinations-places",
+      "name": "Destinations & Places",
+      "domain": "Travel & Mobility",
+      "capability": "PLACE_DESTINATION_DISCOVERY",
+      "executionMode": "SPECIALIZED_OR_FALLBACK",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "cities",
+        "countries",
+        "regions",
+        "neighborhoods",
+        "airports",
+        "stations",
+        "landmarks",
+        "museums",
+        "galleries",
+        "parks",
+        "beaches",
+        "nature",
+        "historical places",
+        "cultural places",
+        "religious places",
+        "restaurants",
+        "cafes",
+        "shops",
+        "markets",
+        "hotels",
+        "parking",
+        "transport hubs",
+        "entertainment",
+        "sports venues",
+        "family attractions",
+        "accessible places",
+        "pet-friendly places",
+        "wifi",
+        "wheelchair access",
+        "dogs allowed",
+        "halal",
+        "kosher",
+        "vegan",
+        "organic",
+        "gluten-free",
+        "sugar-free",
+        "egg-free",
+        "soy-free",
+        "nearby",
+        "radius",
+        "bounding area",
+        "city search",
+        "country filter",
+        "distance",
+        "compare",
+        "details",
+        "directions",
+        "save",
+        "share"
+      ],
+      "structuredInputs": [
+        {
+          "name": "destination",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "travelDates",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "placeType",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "category",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "radius",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "accessibility",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "openingHours",
+        "booking"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "save",
+        "route",
+        "continue"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "discovery_fallback",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-visas-immigration": {
+      "serviceId": "travel-visas-immigration",
+      "name": "Visas & Immigration",
+      "domain": "Travel & Mobility",
+      "capability": "VISA_INFORMATION_AND_NAVIGATION",
+      "executionMode": "OFFICIAL_SOURCE_ROUTING",
+      "providerCapabilities": [
+        "official government/consular sources"
+      ],
+      "optionUniverse": [
+        "nationality",
+        "passport type",
+        "passport validity",
+        "destination country",
+        "tourism",
+        "business",
+        "study",
+        "work",
+        "transit",
+        "family",
+        "medical",
+        "residence",
+        "visa required",
+        "visa exempt",
+        "visa on arrival",
+        "electronic visa",
+        "electronic travel authorization",
+        "single entry",
+        "multiple entry",
+        "duration of stay",
+        "validity period",
+        "application form",
+        "photo",
+        "passport copy",
+        "proof of funds",
+        "accommodation evidence",
+        "return/onward ticket",
+        "invitation",
+        "employment evidence",
+        "education evidence",
+        "insurance",
+        "biometrics",
+        "appointment",
+        "consular submission",
+        "online submission",
+        "fee",
+        "processing time",
+        "status tracking",
+        "extension",
+        "residence permit",
+        "work permit",
+        "official government source",
+        "requirements by nationality",
+        "document checklist",
+        "eligibility check",
+        "application handoff"
+      ],
+      "structuredInputs": [
+        {
+          "name": "nationality",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "passportType",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "destinationCountry",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "travelPurpose",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "arrivalDate",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "stayDuration",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "visaRequired",
+        "documents",
+        "application",
+        "fees"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "country/market where provider or official source is jurisdiction-specific"
+      ],
+      "actions": [
+        "checkRequirements",
+        "viewOfficialSource",
+        "save",
+        "continue"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "official-source-routing",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": true
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-parking": {
+      "serviceId": "travel-parking",
+      "name": "Parking",
+      "domain": "Travel & Mobility",
+      "capability": "PARKING_DISCOVERY",
+      "executionMode": "SPECIALIZED_OR_FALLBACK",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "street parking",
+        "parking lot",
+        "parking garage",
+        "airport parking",
+        "station parking",
+        "private parking",
+        "public parking",
+        "reserved parking",
+        "location",
+        "near destination",
+        "near airport",
+        "near station",
+        "arrival date",
+        "arrival time",
+        "departure date",
+        "departure time",
+        "duration",
+        "hourly",
+        "daily",
+        "weekly",
+        "monthly",
+        "price",
+        "currency",
+        "availability",
+        "reservation",
+        "covered",
+        "outdoor",
+        "security",
+        "ev charging",
+        "accessible parking",
+        "height restriction",
+        "vehicle restriction",
+        "compare",
+        "directions",
+        "details",
+        "reserve where supported"
+      ],
+      "structuredInputs": [
+        {
+          "name": "location",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "arrivalDate",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "arrivalTime",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "duration",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "vehicleType",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "reservation",
+        "payment"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "route",
+        "select",
+        "continue"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "discovery_fallback",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "travel-local-transport": {
+      "serviceId": "travel-local-transport",
+      "name": "Local Transport",
+      "domain": "Travel & Mobility",
+      "capability": "LOCAL_TRANSPORT_DISCOVERY",
+      "executionMode": "SPECIALIZED_OR_FALLBACK",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "bus",
+        "metro",
+        "subway",
+        "tram",
+        "train",
+        "ferry",
+        "taxi",
+        "rideshare",
+        "walking connection",
+        "bicycle",
+        "motorcycle/two-wheeler",
+        "origin",
+        "destination",
+        "waypoints",
+        "departure time",
+        "arrival time",
+        "fastest",
+        "cheapest",
+        "fewest transfers",
+        "least walking",
+        "fare",
+        "ticket",
+        "pass",
+        "operator",
+        "line",
+        "station",
+        "wheelchair accessibility",
+        "bike carriage",
+        "pet rules where published",
+        "real-time status where supported",
+        "service alerts",
+        "route details",
+        "directions",
+        "compare",
+        "navigate",
+        "save"
+      ],
+      "structuredInputs": [
+        {
+          "name": "origin",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "destination",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "departureDate",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "departureTime",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "passengers",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "transportMode",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "liveDeparture",
+        "fare",
+        "ticketing"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "compare",
+        "route",
+        "select",
+        "continue"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "discovery_fallback",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "exp-my-trips": {
+      "serviceId": "exp-my-trips",
+      "name": "My Trips",
+      "domain": "Travel & Mobility",
+      "capability": "TRIP_MANAGEMENT",
+      "executionMode": "PLATFORM",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "trip name",
+        "trip ID",
+        "start date",
+        "end date",
+        "destination",
+        "flights",
+        "hotels",
+        "transport",
+        "parking",
+        "activities",
+        "visas",
+        "reservations",
+        "tickets",
+        "booking references",
+        "traveller details",
+        "passport/document reminders",
+        "check-in reminders",
+        "departure reminders",
+        "weather information",
+        "travel alerts",
+        "road alerts",
+        "service alerts",
+        "maps",
+        "directions",
+        "saved places",
+        "notes",
+        "documents",
+        "share trip",
+        "collaborators",
+        "export itinerary",
+        "print itinerary",
+        "edit trip",
+        "add service",
+        "remove item",
+        "reorder itinerary",
+        "archive trip"
+      ],
+      "structuredInputs": [
+        {
+          "name": "trip",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "dateRange",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "bookingChange",
+        "cancellation",
+        "refund"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "origin/destination or service location where applicable"
+      ],
+      "actions": [
+        "view",
+        "organize",
+        "share",
+        "modify",
+        "cancel",
+        "openService"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "platform:trip-management",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": false
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    },
+    "exp-immigration-navigation": {
+      "serviceId": "exp-immigration-navigation",
+      "name": "Immigration Navigation",
+      "domain": "Travel & Mobility",
+      "capability": "IMMIGRATION_JOURNEY_NAVIGATION",
+      "executionMode": "OFFICIAL_SOURCE_ROUTING",
+      "providerCapabilities": [],
+      "optionUniverse": [
+        "immigration goal",
+        "destination country",
+        "origin country",
+        "nationality",
+        "passport type",
+        "tourism",
+        "study",
+        "work",
+        "family",
+        "residence",
+        "relocation",
+        "transit",
+        "visa pathway",
+        "residence pathway",
+        "work permit pathway",
+        "study permit pathway",
+        "family reunification pathway",
+        "eligibility assessment",
+        "requirements checklist",
+        "official source discovery",
+        "application steps",
+        "forms",
+        "documents",
+        "translation",
+        "biometrics",
+        "appointments",
+        "fees",
+        "processing time",
+        "status tracking",
+        "extension",
+        "renewal",
+        "change of status",
+        "arrival requirements",
+        "departure requirements",
+        "government/consular contact",
+        "country-specific guidance",
+        "save case",
+        "track case",
+        "related services: visas",
+        "related services: documents",
+        "related services: relocation",
+        "related services: jobs",
+        "related services: education",
+        "related services: housing"
+      ],
+      "structuredInputs": [
+        {
+          "name": "nationality",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "currentCountry",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "destinationCountry",
+          "required": true,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "purpose",
+          "required": false,
+          "source": "contract.structuredInputs"
+        },
+        {
+          "name": "timeline",
+          "required": false,
+          "source": "contract.structuredInputs"
+        }
+      ],
+      "conditionalInputs": [
+        "visa",
+        "residency",
+        "workPermit",
+        "studyPermit",
+        "documents"
+      ],
+      "qualificationRules": [],
+      "locationRequirements": [
+        "country/market where provider or official source is jurisdiction-specific"
+      ],
+      "actions": [
+        "checkPath",
+        "viewOfficialSource",
+        "save",
+        "continue"
+      ],
+      "transactionPolicy": {
+        "transactionalActions": "CONDITIONAL",
+        "rule": "Only executable when provider execution and payment/transaction prerequisites are present."
+      },
+      "route": "official-source-routing",
+      "resultSchema": [
+        "items",
+        "provider",
+        "source",
+        "retrievedAt",
+        "freshness",
+        "capabilities",
+        "actions"
+      ],
+      "relationshipPolicy": "Related services are journey edges, never option chips.",
+      "fallback": "Discovery/information fallback may remain available when specialized execution is unavailable; never label fallback as transaction.",
+      "trust": {
+        "sourceRequired": true,
+        "freshnessRequired": true,
+        "officialSourceRequired": true
+      },
+      "localization": [
+        "language",
+        "country",
+        "currency"
+      ],
+      "visual": [
+        "semantic service-specific imagery, not generic travel imagery"
+      ],
+      "monetization": [
+        "referral",
+        "commission",
+        "sponsored discovery where legally/provider appropriate"
+      ]
+    }
+  }
+}

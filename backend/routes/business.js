@@ -1,4 +1,5 @@
-const { read, write, id } = require('../core/repository');
+const { read, append, id, transaction } = require('../core/repository');
+const { currentUser } = require('../core/auth');
 const { ONE_WORLD_SERVICES = [] } = require('../../app/data/services.js');
 
 function json(res, status, data) {
@@ -7,22 +8,6 @@ function json(res, status, data) {
     'Cache-Control': 'no-store'
   });
   res.end(JSON.stringify(data));
-}
-
-async function auth(req) {
-  const header = req.headers.authorization || '';
-
-  if (!header.startsWith('Bearer ')) {
-    return null;
-  }
-
-  const token = header.slice(7).trim();
-  const sessions = await read('sessions', []);
-  const session = sessions.find(x => x.token === token);
-
-  if (!session) return null;
-
-  return (await read('users', [])).find(x => x.id === session.userId) || null;
 }
 
 async function body(req) {
@@ -67,7 +52,7 @@ async function businessRoute(req, res) {
     });
   }
 
-  const user = auth(req);
+  const user = await currentUser(req);
 
   if ([
     '/api/business/profile',
@@ -84,10 +69,7 @@ async function businessRoute(req, res) {
   if (req.method === 'POST' && path === '/api/business/profile') {
     try {
       const payload = await body(req);
-      const businesses = await read('businesses', []);
-
-      const existing = businesses.find(x => x.userId === user.id);
-
+      const existing = (await read('businesses', [])).find(x => x.userId === user.id);
       if (existing) {
         return json(res, 409, {
           error: 'Business profile already exists',
@@ -115,8 +97,13 @@ async function businessRoute(req, res) {
         });
       }
 
-      businesses.push(business);
-      await write('businesses', businesses);
+      const outcome = await append('businesses', business, x => x.userId === user.id);
+      if (!outcome.inserted) {
+        return json(res, 409, {
+          error: 'Business profile already exists',
+          business: outcome.existing
+        });
+      }
 
       return json(res, 201, business);
     } catch (error) {
@@ -142,61 +129,84 @@ async function businessRoute(req, res) {
   if (req.method === 'POST' && path === '/api/business/subscription') {
     try {
       const payload = await body(req);
-      const plans = await read('business_plans', []);
-      const plan = plans.find(x => x.id === payload.planId);
+      const planId = String(payload.planId || '').trim();
+      if (!planId) return json(res, 400, { error: 'planId is required' });
 
-      if (!plan) {
-        return json(res, 404, {
-          error: 'Plan not found'
-        });
-      }
+      let subscription;
+      await transaction(
+        ['businesses', 'business_plans', 'business_subscriptions'],
+        async tx => {
+          const plans = await tx.read('business_plans', []);
+          const plan = plans.find(x => String(x.id) === planId);
+          if (!plan) {
+            const error = new Error('Plan not found');
+            error.status = 404;
+            throw error;
+          }
 
-      const businesses = await read('businesses', []);
-      const business = businesses.find(x => x.userId === user.id);
+          const businesses = await tx.read('businesses', []);
+          const business = businesses.find(x => x.userId === user.id);
+          if (!business) {
+            const error = new Error('Create a business profile first');
+            error.status = 400;
+            throw error;
+          }
 
-      if (!business) {
-        return json(res, 400, {
-          error: 'Create a business profile first'
-        });
-      }
+          const monthlyPrice = Number(plan.monthlyPrice);
+          if (!Number.isFinite(monthlyPrice) || monthlyPrice < 0) {
+            const error = new Error('Business plan has an invalid monthlyPrice');
+            error.status = 422;
+            throw error;
+          }
 
-      const subscriptions = await read('business_subscriptions', []);
+          const currency = String(plan.currency || 'USD').trim().toUpperCase();
+          if (!/^[A-Z]{3}$/.test(currency)) {
+            const error = new Error('Business plan has an invalid currency');
+            error.status = 422;
+            throw error;
+          }
 
-      const existing = subscriptions.find(
-        x => x.businessId === business.id && x.status === 'active'
+          const subscriptions = await tx.read('business_subscriptions', []);
+          const existing = subscriptions.find(x =>
+            x.businessId === business.id &&
+            ['active', 'pending_payment'].includes(String(x.status || '').toLowerCase())
+          );
+          if (existing) {
+            const error = new Error('An active or pending subscription already exists');
+            error.status = 409;
+            error.subscription = existing;
+            throw error;
+          }
+
+          const isFree = monthlyPrice === 0;
+          subscription = {
+            id: id('sub'),
+            businessId: business.id,
+            userId: user.id,
+            planId: plan.id,
+            planName: String(plan.name || ''),
+            monthlyPrice,
+            currency,
+            status: isFree ? 'active' : 'pending_payment',
+            paymentStatus: isFree ? 'not_required' : 'pending',
+            billingProvider: null,
+            createdAt: new Date().toISOString()
+          };
+
+          subscriptions.push(subscription);
+          await tx.write('business_subscriptions', subscriptions);
+        }
       );
-
-      if (existing) {
-        return json(res, 409, {
-          error: 'Active subscription already exists',
-          subscription: existing
-        });
-      }
-
-      const subscription = {
-        id: id('sub'),
-        businessId: business.id,
-        userId: user.id,
-        planId: plan.id,
-        planName: plan.name,
-        monthlyPrice: plan.monthlyPrice,
-        currency: plan.currency,
-        status: 'active',
-        paymentStatus: plan.monthlyPrice === 0 ? 'not_required' : 'pending',
-        billingProvider: null,
-        createdAt: new Date().toISOString()
-      };
-
-      subscriptions.push(subscription);
-      await write('business_subscriptions', subscriptions);
 
       return json(res, 201, subscription);
     } catch (error) {
-      return json(res, 400, {
-        error: error.message || 'Subscription creation failed'
+      return json(res, error.status || 400, {
+        error: error.message || 'Subscription creation failed',
+        ...(error.subscription ? { subscription: error.subscription } : {})
       });
     }
   }
+
 
   if (req.method === 'GET' && path === '/api/business/subscription') {
     const subscriptions = (await read('business_subscriptions', []))
@@ -232,23 +242,27 @@ async function businessRoute(req, res) {
         });
       }
 
-      const listings = await read('business_listings', []);
-
+      const priceAmount = payload.priceAmount == null || payload.priceAmount === '' ? null : Number(payload.priceAmount);
+      if (priceAmount != null && (!Number.isFinite(priceAmount) || priceAmount < 0 || priceAmount > 100000000)) {
+        return json(res, 400, { error: 'Invalid listing price' });
+      }
+      const currency = String(payload.currency || 'USD').trim().toUpperCase();
+      if (!/^[A-Z]{3}$/.test(currency)) return json(res, 400, { error: 'Invalid currency code' });
+      const imageUrls = Array.isArray(payload.imageUrls) ? payload.imageUrls.slice(0, 8).map(x => String(x || '').trim()).filter(x => /^https:\/\//i.test(x) && x.length <= 1500) : [];
+      const lat = payload.latitude == null ? null : Number(payload.latitude);
+      const lon = payload.longitude == null ? null : Number(payload.longitude);
+      const coordinates = Number.isFinite(lat) && Number.isFinite(lon) && Math.abs(lat) <= 90 && Math.abs(lon) <= 180 ? { latitude: lat, longitude: lon } : null;
       const listing = {
-        id: id('lst'),
-        businessId: business.id,
-        userId: user.id,
-        serviceId: service.id,
-        serviceName: service.name,
-        title: String(payload.title || service.name).trim(),
-        description: String(payload.description || service.description || '').trim(),
-        status: 'active',
-        sponsored: Boolean(payload.sponsored),
-        createdAt: new Date().toISOString()
+        id: id('lst'), businessId: business.id, userId: user.id,
+        serviceId: service.id, serviceName: service.name,
+        title: String(payload.title || service.name).trim().slice(0, 180),
+        description: String(payload.description || service.description || '').trim().slice(0, 5000),
+        priceAmount: priceAmount && priceAmount > 0 ? priceAmount : null,
+        currency, imageUrls, coordinates,
+        status: 'active', sponsored: false, createdAt: new Date().toISOString()
       };
 
-      listings.push(listing);
-      await write('business_listings', listings);
+      await append('business_listings', listing);
 
       return json(res, 201, listing);
     } catch (error) {

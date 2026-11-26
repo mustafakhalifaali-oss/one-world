@@ -1,0 +1,29 @@
+{
+  "name": "One World Matrix Account Center API Contract V1",
+  "base": "/api/account",
+  "authentication": "Required for all user-owned operations; use verified server-side session/JWT claims.",
+  "routes": [
+    {"method":"GET","path":"/me","purpose":"Return normalized account profile, role context, localization, KYC status, payment references, privacy state."},
+    {"method":"PATCH","path":"/profile","purpose":"Update allowed identity/profile fields with audit event."},
+    {"method":"PATCH","path":"/preferences","purpose":"Update country/language/currency/timezone/theme."},
+    {"method":"POST","path":"/roles/switch-context","purpose":"Switch personal/provider/organization context without changing identity."},
+    {"method":"POST","path":"/kyc/start","purpose":"Create KYC case through provider adapter; do not store public document URLs."},
+    {"method":"GET","path":"/security/sessions","purpose":"List current user's sessions/devices."},
+    {"method":"POST","path":"/security/sessions/{sessionId}/revoke","purpose":"Revoke a session."},
+    {"method":"POST","path":"/consents","purpose":"Append consent/withdrawal record; never overwrite history."},
+    {"method":"GET","path":"/privacy/requests","purpose":"List data subject requests."},
+    {"method":"POST","path":"/privacy/requests","purpose":"Create access/correct/export/delete/restrict/object/opt_out request."},
+    {"method":"GET","path":"/billing","purpose":"Return provider-backed payment refs, invoices, wallet and payout status."},
+    {"method":"GET","path":"/support/tickets","purpose":"List user's support tickets."},
+    {"method":"POST","path":"/support/tickets","purpose":"Create support ticket."},
+    {"method":"POST","path":"/delete/request","purpose":"Start authenticated account-deletion workflow with retention/legal-hold evaluation."}
+  ],
+  "non_negotiables": [
+    "Never accept user_id from the browser as the authorization source.",
+    "Never store raw card PAN/CVV in application tables.",
+    "Never expose KYC document object storage directly to the public web.",
+    "Deletion must fan out to identity provider, application DB, storage, analytics, messaging and provider-side systems where legally required.",
+    "Legal retention and fraud/regulatory holds must be explicit and disclosed.",
+    "Consent records are append-only audit data."
+  ]
+}

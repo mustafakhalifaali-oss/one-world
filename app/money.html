@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<link rel="stylesheet" href="css/owm-platform.css?v=20261123.2">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b18"><meta name="color-scheme" content="dark light">
+<meta name="description" content="One World Matrix — global digital service platform.">
+<title>🌍 One World Matrix — المال والمدفوعات</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌍%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/owm-fixes-2026.css?v=20261126.8">
+</head>
+<body data-page="money">
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+ <a class="brand" href="index.html"><span class="brand-globe" aria-label="One World Matrix global mark">🌍🛜</span><span class="brand-word"><b>One World</b><small> MATRIX</small></span></a>
+ <div class="side-caption" data-ar="مساحة العمل العالمية" data-en="GLOBAL WORKSPACE">مساحة العمل العالمية</div>
+ <nav class="side-nav" aria-label="Primary navigation"><a class="nav-link " href="index.html" aria-label="Home"><span class="nav-ico">⌂</span><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a><a class="nav-link " href="services.html" aria-label="Services"><span class="nav-ico">◈</span><span data-ar="الخدمات" data-en="Services">الخدمات</span><em>620</em></a><a class="nav-link " href="ai.html" aria-label="One World AI"><span class="nav-ico">✦</span><span data-ar="One World AI" data-en="One World AI">One World AI</span></a><a class="nav-link " href="workspace.html" aria-label="Workspace"><span class="nav-ico">▣</span><span data-ar="مساحتي" data-en="Workspace">مساحتي</span></a><a class="nav-link active" href="money.html" aria-label="Money & payments"><span class="nav-ico">◉</span><span data-ar="المال والمدفوعات" data-en="Money &amp; payments">المال والمدفوعات</span></a><a class="nav-link " href="account.html" aria-label="Account & security"><span class="nav-ico">◈</span><span data-ar="الحساب والأمان" data-en="Account &amp; security">الحساب والأمان</span></a><a class="nav-link " href="provider.html" aria-label="Business & providers"><span class="nav-ico">◆</span><span data-ar="الأعمال والمزودون" data-en="Business &amp; providers">الأعمال والمزودون</span></a><a class="nav-link " href="support.html" aria-label="Help & trust"><span class="nav-ico">?</span><span data-ar="المساعدة والثقة" data-en="Help &amp; trust">المساعدة والثقة</span></a></nav>
+ <div class="sidebar-bottom"><div class="world-status"><span class="pulse-dot"></span><div><b data-ar="منصة عالمية" data-en="Global platform">منصة عالمية</b><small data-ar="كتالوج متعدد المجالات" data-en="Multi-domain catalog">كتالوج متعدد المجالات</small></div></div><div class="version-mark">ONE PLATFORM. EVERYWHERE. · V8</div></div>
+</aside>
+<div class="main-column">
+<header class="topbar">
+ <button id="menuBtn" class="icon-button mobile-menu" aria-label="Open menu">☰</button>
+ <div class="global-search-wrap"><span class="search-glyph">⌕</span><input id="globalSearch" type="search" autocomplete="off" placeholder="ابحث عن خدمة أو مجال…" data-ph-ar="ابحث عن خدمة أو مجال…" data-ph-en="Search services and domains…" aria-label="Search services"><div id="searchDrop" class="search-dropdown" hidden></div></div>
+ <div class="top-actions"><label class="language-control" aria-label="Language"><span>文</span><select id="languageSelect" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option></select></label><button id="themeToggle" class="icon-button" type="button" aria-label="Change theme" title="Change theme">◐</button><a class="user-shortcut" href="account.html"><span class="avatar-mini">◎</span><span data-ar="الحساب" data-en="Account">الحساب</span></a></div>
+</header>
+<main class="page-main" id="pageMain"><header class="page-heading"><div><div class="eyebrow">🌍 ONE WORLD MATRIX</div><h1>المال والمدفوعات</h1><p>Money & payments</p></div></header>
+<section class="page-intro"><div><div class="eyebrow" data-ar="المال والبنية المالية" data-en="MONEY INFRASTRUCTURE">المال والبنية المالية</div><h1 data-ar="أدوات واضحة. بلا معاملات وهمية." data-en="Clear tools. No fake transactions.">أدوات واضحة. بلا معاملات وهمية.</h1><p data-ar="حاسبة عملات تستخدم سعرًا تدخله بنفسك، مع عرض حالة الخادم وتوضيح حالة الدفع الفعلية." data-en="A currency calculator with a manually entered rate, plus server health and transparent payment status.">حاسبة عملات تستخدم سعرًا تدخله بنفسك، مع عرض حالة الخادم وتوضيح حالة الدفع الفعلية.</p></div><span class="status-pill warning-pill" data-ar="الدفع غير مؤكد الاتصال" data-en="Payments not verified live">الدفع غير مؤكد الاتصال</span></section>
+<section class="money-layout"><article class="tool-panel currency-panel"><div class="tool-heading"><span class="tool-icon money-icon">⇄</span><div><div class="eyebrow" data-ar="حاسبة التحويل" data-en="CONVERSION CALCULATOR">حاسبة التحويل</div><h2 data-ar="احسب باستخدام سعر مرجعي" data-en="Calculate with a reference rate">احسب باستخدام سعر مرجعي</h2></div></div><form id="currencyForm" class="form-stack"><label class="field"><span data-ar="المبلغ" data-en="Amount">المبلغ</span><input id="currencyAmount" type="number" min="0" step="any" value="100" required></label><div class="currency-pair"><label class="field"><span data-ar="من العملة" data-en="From currency">من العملة</span><select id="currencyFrom"><option>USD</option><option>EUR</option><option>GBP</option><option>EGP</option><option>SAR</option><option>AED</option><option>SDG</option><option>CAD</option><option>JPY</option></select></label><span class="exchange-arrow">⇄</span><label class="field"><span data-ar="إلى العملة" data-en="To currency">إلى العملة</span><select id="currencyTo"><option>EUR</option><option>USD</option><option>GBP</option><option>EGP</option><option>SAR</option><option>AED</option><option>SDG</option><option>CAD</option><option>JPY</option></select></label></div><label class="field"><span data-ar="سعر التحويل اليدوي (1 من = ؟ من إلى)" data-en="Manual rate (1 source = ? target)">سعر التحويل اليدوي (1 من = ؟ من إلى)</span><input id="currencyRate" type="number" min="0.0000001" step="any" placeholder="مثال: 0.92" required></label><button class="btn btn-primary" type="submit" data-ar="احسب القيمة" data-en="Calculate amount">احسب القيمة</button></form><div id="currencyResult" class="conversion-result"><span data-ar="أدخل سعرًا مرجعيًا موثوقًا لحساب النتيجة." data-en="Enter a trusted reference rate to calculate the result.">أدخل سعرًا مرجعيًا موثوقًا لحساب النتيجة.</span></div><div class="subtle-warning" data-ar="لا يوجد مصدر أسعار صرف مباشر متصل في هذه الأداة؛ لا تستخدم النتيجة كعرض مالي رسمي." data-en="No live exchange-rate provider is connected here. Do not treat the result as an official financial quote.">لا يوجد مصدر أسعار صرف مباشر متصل في هذه الأداة؛ لا تستخدم النتيجة كعرض مالي رسمي.</div></article>
+<article class="info-card money-status-card"><div class="tool-heading"><span class="tool-icon teal-icon">⌁</span><div><div class="eyebrow" data-ar="حالة التشغيل" data-en="RUNTIME STATUS">حالة التشغيل</div><h2 data-ar="الاتصال والخدمات المالية" data-en="Connectivity & financial services">الاتصال والخدمات المالية</h2></div></div><div id="moneyRuntimeStatus" class="status-list"><div class="status-row"><span class="status-dot pending"></span><div><b data-ar="فحص الخادم" data-en="Checking backend">فحص الخادم</b><small data-ar="جارٍ التحقق" data-en="Checking">جارٍ التحقق</small></div></div></div><div class="status-separator"></div><div class="payment-warning"><span>!</span><div><b data-ar="عمليات الدفع" data-en="Payment processing">عمليات الدفع</b><p data-ar="لا تتوفر هنا جلسة دفع أو محفظة أو تحويل مالي فعلي. لن نعرض زر دفع زائفًا أو نطلب بيانات البطاقة." data-en="No live checkout, wallet or money transfer is exposed here. We will not show a fake payment button or request card details.">لا تتوفر هنا جلسة دفع أو محفظة أو تحويل مالي فعلي. لن نعرض زر دفع زائفًا أو نطلب بيانات البطاقة.</p></div></div><a class="text-link" href="support.html" data-ar="اسأل عن تفعيل المدفوعات ↗" data-en="Ask about payment integration ↗">اسأل عن تفعيل المدفوعات ↗</a></article></section>
+<section class="info-grid three"><article class="info-card"><span class="info-icon teal-icon">◇</span><h3 data-ar="لا تخزين لبيانات البطاقة" data-en="No card data stored">لا تخزين لبيانات البطاقة</h3><p data-ar="لا تدخل رقم بطاقة أو CVV أو أسرار مالية في مساحة العمل أو نماذج الدعم." data-en="Never enter card numbers, CVV or financial secrets in the workspace or support forms.">لا تدخل رقم بطاقة أو CVV أو أسرار مالية في مساحة العمل أو نماذج الدعم.</p></article><article class="info-card"><span class="info-icon blue-icon">⇄</span><h3 data-ar="العملة ليست سعرًا مباشرًا" data-en="A currency is not a live quote">العملة ليست سعرًا مباشرًا</h3><p data-ar="الأسعار تتغير وتحتاج مصدرًا معتمدًا وتوقيتًا ومصدرًا واضحًا قبل عرضها للمستخدمين." data-en="Rates change and need an approved provider, timestamp and source before publication.">الأسعار تتغير وتحتاج مصدرًا معتمدًا وتوقيتًا ومصدرًا واضحًا قبل عرضها للمستخدمين.</p></article><article class="info-card"><span class="info-icon gold-icon">▤</span><h3 data-ar="المعاملات تحتاج دفترًا موثوقًا" data-en="Transactions need a trusted ledger">المعاملات تحتاج دفترًا موثوقًا</h3><p data-ar="لا نعرض رصيدًا أو سجل معاملات دون مصدر خادمي حقيقي ومتطلبات الامتثال المناسبة." data-en="Balances and transaction history must come from a real backend and appropriate compliance controls.">لا نعرض رصيدًا أو سجل معاملات دون مصدر خادمي حقيقي ومتطلبات الامتثال المناسبة.</p></article></section>
+</main>
+<footer class="app-footer"><a href="index.html">🌍 <b>One World Matrix</b></a><span data-ar="منصة متعددة المجالات — حالة الكتالوج لا تعني أن التنفيذ متاح في كل دولة." data-en="A multi-domain platform — catalog availability does not imply live execution in every country.">منصة متعددة المجالات — حالة الكتالوج لا تعني أن التنفيذ متاح في كل دولة.</span><a href="support.html" data-ar="المساعدة والسياسات" data-en="Help & policies">المساعدة والسياسات</a></footer>
+</div></div>
+<nav class="mobile-bottom-nav" aria-label="Mobile navigation"><a class="bottom-link " href="index.html"><span>⌂</span><small data-ar="الرئيسية" data-en="Home">الرئيسية</small></a><a class="bottom-link " href="services.html"><span>◈</span><small data-ar="الخدمات" data-en="Services">الخدمات</small></a><a class="bottom-link " href="ai.html"><span>✦</span><small data-ar="One World AI" data-en="One World AI">One World AI</small></a><a class="bottom-link " href="workspace.html"><span>▣</span><small data-ar="مساحتي" data-en="Workspace">مساحتي</small></a><a class="bottom-link " href="account.html"><span>◈</span><small data-ar="الحساب والأمان" data-en="Account &amp; security">الحساب والأمان</small></a></nav><div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/owm-option-pack-2026.js?v=20261123.2" defer></script><script src="js/owm-platform.js?v=20261123.2" defer></script><script src="js/owm-experience-2026.js?v=20261123.2" defer></script>
+  <script src="js/owm-v2-client.js?v=20261126.7"></script>
+<!-- OWM_V2_UI_MONEY.HTML -->
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  if (!window.OWM_V2) return;
+  const page = document.body?.dataset?.page || '';
+  const main = document.querySelector('main') || document.body;
+  if (!main) return;
+
+  if (page === 'account' && !document.getElementById('owmV2AccountBox')) {
+    const box = document.createElement('section');
+    box.id = 'owmV2AccountBox';
+    box.style.cssText = 'margin:14px 0;padding:16px;border-radius:16px;background:rgba(15,23,42,0.92);border:1px solid rgba(56,189,248,0.3);color:#f8fafc;display:grid;gap:10px;';
+    box.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <b>حساب وجلسة المنصة (API v2 / PostgreSQL)</b>
+        <span id="owmV2SessionBadge" style="font-size:0.78rem;padding:4px 10px;border-radius:999px;background:rgba(30,41,59,0.9);">جارٍ الفحص...</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;">
+        <input id="owmV2Name" type="text" placeholder="الاسم الكامل (للتسجيل)" style="padding:8px 10px;border-radius:10px;border:1px solid #334155;background:#0f172a;color:#fff;">
+        <input id="owmV2Email" type="email" placeholder="البريد الإلكتروني" style="padding:8px 10px;border-radius:10px;border:1px solid #334155;background:#0f172a;color:#fff;">
+        <input id="owmV2Pass" type="password" placeholder="كلمة المرور" style="padding:8px 10px;border-radius:10px;border:1px solid #334155;background:#0f172a;color:#fff;">
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button id="owmV2BtnLogin" type="button" style="padding:8px 14px;border-radius:10px;border:0;background:#0284c7;color:#fff;cursor:pointer;">تسجيل الدخول</button>
+        <button id="owmV2BtnRegister" type="button" style="padding:8px 14px;border-radius:10px;border:0;background:#0d9488;color:#fff;cursor:pointer;">إنشاء حساب جديد</button>
+        <button id="owmV2BtnLogout" type="button" style="padding:8px 14px;border-radius:10px;border:1px solid #475569;background:transparent;color:#cbd5e1;cursor:pointer;">خروج</button>
+      </div>
+      <pre id="owmV2AccountOut" style="margin:0;padding:10px;border-radius:10px;background:#020617;color:#94a3b8;font-size:0.76rem;overflow:auto;max-height:140px;">جاهز.</pre>
+    `;
+    main.prepend(box);
+
+    const badge = document.getElementById('owmV2SessionBadge');
+    const out = document.getElementById('owmV2AccountOut');
+    const getInputs = () => ({
+      fullName: document.getElementById('owmV2Name').value.trim(),
+      email: document.getElementById('owmV2Email').value.trim(),
+      password: document.getElementById('owmV2Pass').value
+    });
+
+    const refreshMe = async () => {
+      if (!window.OWM_V2.getToken()) {
+        badge.textContent = 'غير مسجل دخول';
+        return;
+      }
+      try {
+        const me = await window.OWM_V2.me();
+        badge.textContent = `متصل: ${me.user.email} (${me.user.role})`;
+        out.textContent = JSON.stringify(me.user, null, 2);
+      } catch (e) {
+        badge.textContent = 'انتهت الجلسة';
+        out.textContent = e.message;
+      }
+    };
+
+    document.getElementById('owmV2BtnLogin').onclick = async () => {
+      try {
+        const d = await window.OWM_V2.login(getInputs());
+        badge.textContent = `متصل: ${d.user.email}`;
+        out.textContent = JSON.stringify(d.user, null, 2);
+      } catch (e) { out.textContent = 'خطأ: ' + e.message; }
+    };
+
+    document.getElementById('owmV2BtnRegister').onclick = async () => {
+      try {
+        const d = await window.OWM_V2.register(getInputs());
+        out.textContent = 'تم إنشاء الحساب:
+' + JSON.stringify(d.user, null, 2);
+      } catch (e) { out.textContent = 'خطأ: ' + e.message; }
+    };
+
+    document.getElementById('owmV2BtnLogout').onclick = () => {
+      window.OWM_V2.setToken('');
+      badge.textContent = 'تم تسجيل الخروج';
+      out.textContent = 'تم مسح رمز الجلسة المحلية.';
+    };
+
+    refreshMe();
+  }
+
+  if (page === 'money' && !document.getElementById('owmV2BillingBox')) {
+    const box = document.createElement('section');
+    box.id = 'owmV2BillingBox';
+    box.style.cssText = 'margin:14px 0;padding:16px;border-radius:16px;background:rgba(15,23,42,0.92);border:1px solid rgba(45,212,191,0.3);color:#f8fafc;display:grid;gap:10px;';
+    box.innerHTML = `
+      <b>الخطط وتجهيز الدفع الآمن (Staging Hold — بدون خصم فعلي)</b>
+      <div id="owmV2PlansList" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;">جارٍ تحميل الخطط...</div>
+      <pre id="owmV2PayOut" style="margin:0;padding:10px;border-radius:10px;background:#020617;color:#94a3b8;font-size:0.76rem;overflow:auto;max-height:140px;">اختر خطة لتجهيز نية دفع آمنة (يتطلب تسجيل دخول في صفحة الحساب).</pre>
+    `;
+    main.prepend(box);
+
+    const listEl = document.getElementById('owmV2PlansList');
+    const payOut = document.getElementById('owmV2PayOut');
+    window.OWM_V2.plans().then(({ plans }) => {
+      listEl.innerHTML = plans.map(p => `
+        <div style="padding:10px;border-radius:12px;border:1px solid #334155;background:#0f172a;display:grid;gap:6px;">
+          <b>${p.nameAr}</b>
+          <span style="color:#38bdf8;">$${p.monthlyUsd} / شهر</span>
+          <button type="button" data-usd="${p.monthlyUsd}" class="owm-prep-plan-btn" style="padding:6px 10px;border-radius:8px;border:0;background:#0d9488;color:#fff;cursor:pointer;">تجهيز نية دفع (آمن)</button>
+        </div>
+      `).join('');
+
+      listEl.querySelectorAll('.owm-prep-plan-btn').forEach(btn => {
+        btn.onclick = async () => {
+          try {
+            const usd = Number(btn.dataset.usd || 0);
+            const intent = await window.OWM_V2.preparePayment({ amountCents: usd * 100, currency: 'USD' });
+            payOut.textContent = JSON.stringify(intent, null, 2);
+          } catch (e) {
+            payOut.textContent = 'خطأ: ' + e.message;
+          }
+        };
+      });
+    }).catch(e => { listEl.textContent = e.message; });
+  }
+});
+</script>
+
+  <script src="js/owm-top-nav-bar.js?v=20261126.9"></script>
+  <script src="js/owm-i18n-live.js?v=20261126.16"></script>
+</body></html>

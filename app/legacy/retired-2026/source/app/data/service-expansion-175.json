@@ -1,0 +1,1410 @@
+{
+  "version": "L5-C.4",
+  "name": "One World Matrix Service Expansion",
+  "addedServices": 175,
+  "catalogServices": 285,
+  "operationalCoreServices": 110,
+  "note": "The 175 additions are catalog-first service modules. They are not falsely marked LIVE until a real capability/provider is implemented.",
+  "services": [
+    {
+      "id": "exp-user-dashboard",
+      "name": "User Dashboard",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-personal-profile",
+      "name": "Personal Profile",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-saved-services",
+      "name": "Saved Services",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-favorites",
+      "name": "Favorites",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-history",
+      "name": "History",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-recent-activity",
+      "name": "Recent Activity",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-personalized-recommendations",
+      "name": "Personalized Recommendations",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-my-documents",
+      "name": "My Documents",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-my-addresses",
+      "name": "My Addresses",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-my-trips",
+      "name": "My Trips",
+      "domain": "travel",
+      "category": "Travel & Mobility",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-my-applications",
+      "name": "My Applications",
+      "domain": "education",
+      "category": "Education & Knowledge",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-my-orders",
+      "name": "My Orders",
+      "domain": "food",
+      "category": "Food & Shopping",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-my-appointments",
+      "name": "My Appointments",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-my-payments",
+      "name": "My Payments",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-my-subscriptions",
+      "name": "My Subscriptions",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-my-notifications",
+      "name": "My Notifications",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-privacy-center",
+      "name": "Privacy Center",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-security-center",
+      "name": "Security Center",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-login-sessions-and-devices",
+      "name": "Login Sessions & Devices",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-two-factor-authentication",
+      "name": "Two-Factor Authentication",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-account-recovery",
+      "name": "Account Recovery",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-data-export",
+      "name": "Data Export",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-delete-my-account",
+      "name": "Delete My Account",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-one-world-wallet",
+      "name": "One World Wallet",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-balances",
+      "name": "Balances",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-currencies",
+      "name": "Currencies",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-live-exchange",
+      "name": "Live Exchange",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-transaction-history",
+      "name": "Transaction History",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-payment-methods",
+      "name": "Payment Methods",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-invoices",
+      "name": "Invoices",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-receipts",
+      "name": "Receipts",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-refunds",
+      "name": "Refunds",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-subscriptions-and-billing",
+      "name": "Subscriptions & Billing",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-promo-codes",
+      "name": "Promo Codes",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-credits",
+      "name": "Credits",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-gift-cards",
+      "name": "Gift Cards",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-merchant-payments",
+      "name": "Merchant Payments",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-business-dashboard",
+      "name": "Business Dashboard",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-business-profile",
+      "name": "Business Profile",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-merchant-registration",
+      "name": "Merchant Registration",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-business-verification",
+      "name": "Business Verification",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-business-listings",
+      "name": "Business Listings",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-products",
+      "name": "Products",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-services",
+      "name": "Services",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-offers",
+      "name": "Offers",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-coupons",
+      "name": "Coupons",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-bookings",
+      "name": "Bookings",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-orders",
+      "name": "Orders",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-customer-management",
+      "name": "Customer Management",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-reviews",
+      "name": "Reviews",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-business-analytics",
+      "name": "Business Analytics",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-revenue-analytics",
+      "name": "Revenue Analytics",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-marketing-tools",
+      "name": "Marketing Tools",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-sponsored-listings",
+      "name": "Sponsored Listings",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-advertising-center",
+      "name": "Advertising Center",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-business-messaging",
+      "name": "Business Messaging",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-business-staff-accounts",
+      "name": "Business Staff Accounts",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-business-subscription-plans",
+      "name": "Business Subscription Plans",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-universal-notifications",
+      "name": "Universal Notifications",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-inbox",
+      "name": "Inbox",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-one-world-messages",
+      "name": "One World Messages",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-support-center",
+      "name": "Support Center",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-contact-us",
+      "name": "Contact Us",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-complaints",
+      "name": "Complaints",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-reports",
+      "name": "Reports",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-dispute-center",
+      "name": "Dispute Center",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-fraud-reports",
+      "name": "Fraud Reports",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-safety-center",
+      "name": "Safety Center",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-trust-center",
+      "name": "Trust Center",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-community-guidelines",
+      "name": "Community Guidelines",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-privacy-center-and-controls",
+      "name": "Privacy Center & Controls",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-terms-center",
+      "name": "Terms Center",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-accessibility-center",
+      "name": "Accessibility Center",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-emergency-services",
+      "name": "Emergency Services",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-sos",
+      "name": "SOS",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-local-emergency-numbers",
+      "name": "Local Emergency Numbers",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-public-safety",
+      "name": "Public Safety",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-disaster-alerts",
+      "name": "Disaster Alerts",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-weather-alerts",
+      "name": "Weather Alerts",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-travel-alerts",
+      "name": "Travel Alerts",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-road-alerts",
+      "name": "Road Alerts",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-missing-persons",
+      "name": "Missing Persons",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-lost-and-found",
+      "name": "Lost & Found",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-scam-and-fraud-protection",
+      "name": "Scam & Fraud Protection",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-identity-protection",
+      "name": "Identity Protection",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-digital-safety",
+      "name": "Digital Safety",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-cybersecurity-help",
+      "name": "Cybersecurity Help",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-health-emergency-guidance",
+      "name": "Health Emergency Guidance",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-one-world-ai",
+      "name": "One World AI",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-personal-assistant",
+      "name": "AI Personal Assistant",
+      "domain": "health",
+      "category": "Health & Care",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-search",
+      "name": "AI Search",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-service-router",
+      "name": "AI Service Router",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-document-assistant",
+      "name": "AI Document Assistant",
+      "domain": "health",
+      "category": "Health & Care",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-translation",
+      "name": "AI Translation",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-writing",
+      "name": "AI Writing",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-learning-assistant",
+      "name": "AI Learning Assistant",
+      "domain": "education",
+      "category": "Education & Knowledge",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-travel-assistant",
+      "name": "AI Travel Assistant",
+      "domain": "health",
+      "category": "Health & Care",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-business-assistant",
+      "name": "AI Business Assistant",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-finance-assistant",
+      "name": "AI Finance Assistant",
+      "domain": "health",
+      "category": "Health & Care",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-health-information-assistant",
+      "name": "AI Health Information Assistant",
+      "domain": "health",
+      "category": "Health & Care",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-ai-career-assistant",
+      "name": "AI Career Assistant",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-personal-learning",
+      "name": "Personal Learning",
+      "domain": "education",
+      "category": "Education & Knowledge",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-learning-paths",
+      "name": "Learning Paths",
+      "domain": "education",
+      "category": "Education & Knowledge",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-certifications",
+      "name": "Certifications",
+      "domain": "education",
+      "category": "Education & Knowledge",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-skills-profile",
+      "name": "Skills Profile",
+      "domain": "education",
+      "category": "Education & Knowledge",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-cv-resume-builder",
+      "name": "CV / Resume Builder",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-career-profile",
+      "name": "Career Profile",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-job-applications",
+      "name": "Job Applications",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-interview-preparation",
+      "name": "Interview Preparation",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-career-matching",
+      "name": "Career Matching",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-remote-work",
+      "name": "Remote Work",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-freelancing",
+      "name": "Freelancing",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-internships",
+      "name": "Internships",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-professional-networking",
+      "name": "Professional Networking",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-local-events",
+      "name": "Local Events",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-community-services",
+      "name": "Community Services",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-volunteering",
+      "name": "Volunteering",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-charities",
+      "name": "Charities",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-donations",
+      "name": "Donations",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-public-initiatives",
+      "name": "Public Initiatives",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-local-organizations",
+      "name": "Local Organizations",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-cultural-discovery",
+      "name": "Cultural Discovery",
+      "domain": "entertainment",
+      "category": "Entertainment & Culture",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-local-guides",
+      "name": "Local Guides",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-neighborhood-discovery",
+      "name": "Neighborhood Discovery",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-marketplace",
+      "name": "Marketplace",
+      "domain": "food",
+      "category": "Food & Shopping",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-local-shops",
+      "name": "Local Shops",
+      "domain": "food",
+      "category": "Food & Shopping",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-product-discovery",
+      "name": "Product Discovery",
+      "domain": "food",
+      "category": "Food & Shopping",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-price-comparison",
+      "name": "Price Comparison",
+      "domain": "food",
+      "category": "Food & Shopping",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-groceries",
+      "name": "Groceries",
+      "domain": "food",
+      "category": "Food & Shopping",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-food-delivery",
+      "name": "Food Delivery",
+      "domain": "food",
+      "category": "Food & Shopping",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-pharmacy-delivery",
+      "name": "Pharmacy Delivery",
+      "domain": "food",
+      "category": "Food & Shopping",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-home-services",
+      "name": "Home Services",
+      "domain": "living",
+      "category": "Living & Housing",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-repair-services",
+      "name": "Repair Services",
+      "domain": "living",
+      "category": "Living & Housing",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-cleaning-services",
+      "name": "Cleaning Services",
+      "domain": "living",
+      "category": "Living & Housing",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-moving-services",
+      "name": "Moving Services",
+      "domain": "living",
+      "category": "Living & Housing",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-childcare",
+      "name": "Childcare",
+      "domain": "living",
+      "category": "Living & Housing",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-pet-services",
+      "name": "Pet Services",
+      "domain": "living",
+      "category": "Living & Housing",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-elder-care",
+      "name": "Elder Care",
+      "domain": "living",
+      "category": "Living & Housing",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-vehicle-services",
+      "name": "Vehicle Services",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-appointments",
+      "name": "Appointments",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-daily-bookings",
+      "name": "Bookings",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-reservations",
+      "name": "Reservations",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-reminders",
+      "name": "Reminders",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-to-do",
+      "name": "To-Do",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-calendar",
+      "name": "Calendar",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-maps-and-places",
+      "name": "Maps & Places",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-nearby",
+      "name": "Nearby",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-local-deals",
+      "name": "Local Deals",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-daily-recommendations",
+      "name": "Daily Recommendations",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-personal-planner",
+      "name": "Personal Planner",
+      "domain": "daily",
+      "category": "Everyday Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-one-world-passport",
+      "name": "One World Passport",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-verified-identity",
+      "name": "Verified Identity",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-universal-profile",
+      "name": "Universal Profile",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-universal-preferences",
+      "name": "Universal Preferences",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-universal-saved-data",
+      "name": "Universal Saved Data",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-universal-service-history",
+      "name": "Universal Service History",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-universal-documents",
+      "name": "Universal Documents",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-universal-notifications-hub",
+      "name": "Universal Notifications Hub",
+      "domain": "technology",
+      "category": "Technology & Communications",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-fraud-and-scam-protection",
+      "name": "Fraud & Scam Protection",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-global-emergency-information",
+      "name": "Global Emergency Information",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-disaster-response",
+      "name": "Disaster Response",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-travel-safety",
+      "name": "Travel Safety",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-healthcare-navigation",
+      "name": "Healthcare Navigation",
+      "domain": "health",
+      "category": "Health & Care",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-government-navigation",
+      "name": "Government Navigation",
+      "domain": "global",
+      "category": "Global Services",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-immigration-navigation",
+      "name": "Immigration Navigation",
+      "domain": "travel",
+      "category": "Travel & Mobility",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-financial-literacy",
+      "name": "Financial Literacy",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-digital-literacy",
+      "name": "Digital Literacy",
+      "domain": "education",
+      "category": "Education & Knowledge",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-job-and-skills-matching",
+      "name": "Job & Skills Matching",
+      "domain": "work",
+      "category": "Work & Economy",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-education-access",
+      "name": "Education Access",
+      "domain": "education",
+      "category": "Education & Knowledge",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-local-business-discovery",
+      "name": "Local Business Discovery",
+      "domain": "community",
+      "category": "Community & Family",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-information-verification",
+      "name": "Information Verification",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-source-trust-indicators",
+      "name": "Source Trust Indicators",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-misinformation-context",
+      "name": "Misinformation Context",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-accessibility-services",
+      "name": "Accessibility Services",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    },
+    {
+      "id": "exp-language-barrier-assistance",
+      "name": "Language Barrier Assistance",
+      "domain": "safety",
+      "category": "Safety & Assistance",
+      "operational": false,
+      "capabilityState": "CATALOG"
+    }
+  ]
+}

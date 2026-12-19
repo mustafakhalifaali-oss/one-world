@@ -1,0 +1,214 @@
+openapi: 3.1.0
+info:
+  title: One World Matrix Global Ecosystem API
+  version: 1.0.0
+  description: Additive API surface for OWM taxonomy, published listing search, service provenance, requests, quotes, orders, messages, vertical data and country readiness.
+servers:
+  - url: /api/platform/global
+security:
+  - bearerAuth: []
+paths:
+  /taxonomy:
+    get:
+      security: []
+      summary: Read parent taxonomy and legacy domain mappings
+      responses:
+        '200': { description: Taxonomy directory }
+  /overview:
+    get:
+      security: []
+      summary: Read database-backed platform counters
+      responses:
+        '200': { description: OWM counts only; no claim of worldwide operational coverage }
+  /search:
+    get:
+      security: []
+      summary: Search published OWM listings
+      parameters:
+        - in: query
+          name: q
+          schema: { type: string, maxLength: 120 }
+        - in: query
+          name: taxonomyId
+          schema: { type: string }
+        - in: query
+          name: countryCode
+          schema: { type: string, pattern: '^[A-Z]{2}$' }
+        - in: query
+          name: limit
+          schema: { type: integer, minimum: 1, maximum: 60 }
+      responses:
+        '200': { description: Published OWM listings only }
+  /sources:
+    get:
+      security: []
+      summary: Read source registry and access state
+      responses:
+        '200': { description: Registered data sources }
+  /services/{serviceId}/provenance:
+    get:
+      security: []
+      summary: Read provenance records visible to the public or owning workspace
+      parameters:
+        - in: path
+          name: serviceId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200': { description: Provenance records with source, timestamps and license metadata }
+    post:
+      summary: Add an immutable source provenance record to an owned service
+      parameters:
+        - in: path
+          name: serviceId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '201': { description: Source provenance created }
+  /real-estate/search:
+    get:
+      security: []
+      summary: Search published real-estate records
+      responses:
+        '200': { description: Published property records only; no unsupported ownership claims }
+  /real-estate:
+    post:
+      summary: Save property attributes for a service in the provider's own workspace
+      responses:
+        '201': { description: Property record saved; ownership is not automatically verified }
+  /education/search:
+    get:
+      security: []
+      summary: Search published education programs
+      responses:
+        '200': { description: Published programs only; institutional confirmation is a separate state }
+  /education:
+    post:
+      summary: Save an education program for a service in the provider's own workspace
+      responses:
+        '201': { description: Education program saved as not institution-confirmed }
+  /verification-records:
+    post:
+      summary: Submit a provider verification record using a secure-vault reference
+      responses:
+        '201': { description: Verification request saved for review }
+  /country-readiness:
+    get:
+      security: []
+      summary: Read approved public country/domain readiness records
+      parameters:
+        - in: query
+          name: countryCode
+          required: true
+          schema: { type: string, pattern: '^[A-Z]{2}$' }
+      responses:
+        '200': { description: Approved records or explicit not-assessed status }
+  /requests:
+    get:
+      summary: List own service requests or opted-in provider opportunities
+      parameters:
+        - in: query
+          name: view
+          schema: { type: string, enum: [mine, opportunities] }
+        - in: query
+          name: tenantId
+          schema: { type: string, format: uuid }
+      responses:
+        '200': { description: Scoped request records }
+    post:
+      summary: Submit a service request
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [clientRequestId, taxonomyId, title, countryCode]
+              properties:
+                clientRequestId: { type: string, format: uuid }
+                taxonomyId: { type: string }
+                title: { type: string, minLength: 3, maxLength: 180 }
+                description: { type: string, maxLength: 5000 }
+                countryCode: { type: string, pattern: '^[A-Z]{2}$' }
+                city: { type: string, maxLength: 120 }
+                currency: { type: string, pattern: '^[A-Z]{3}$' }
+                budgetMinMinor: { type: [integer, 'null'], minimum: 0 }
+                budgetMaxMinor: { type: [integer, 'null'], minimum: 0 }
+                urgency: { type: string, enum: [low, normal, high, urgent] }
+                allowProviderMatching: { type: boolean, default: false }
+      responses:
+        '201': { description: Request created or duplicate safely returned }
+  /requests/{requestId}:
+    get:
+      summary: Read request and received quotes
+      parameters:
+        - in: path
+          name: requestId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200': { description: Request and quotes }
+  /requests/{requestId}/quotes:
+    post:
+      summary: Submit a provider quote
+      parameters:
+        - in: path
+          name: requestId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '201': { description: Quote submitted }
+  /quotes/{quoteId}/decision:
+    post:
+      summary: Accept or reject a provider quote
+      parameters:
+        - in: path
+          name: quoteId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200': { description: Decision and order when accepted }
+  /orders:
+    get:
+      summary: List customer orders or provider workspace orders
+      parameters:
+        - in: query
+          name: tenantId
+          schema: { type: string, format: uuid }
+      responses:
+        '200': { description: Scoped orders }
+  /orders/{orderId}/status:
+    post:
+      summary: Perform an allowed order lifecycle transition
+      parameters:
+        - in: path
+          name: orderId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200': { description: Updated order }
+  /requests/{requestId}/messages:
+    get:
+      summary: List request conversation
+      parameters:
+        - in: path
+          name: requestId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200': { description: Conversation messages }
+    post:
+      summary: Send a request conversation message
+      parameters:
+        - in: path
+          name: requestId
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '201': { description: Message stored }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: OWM session token

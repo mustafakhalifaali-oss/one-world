@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { priorityFor } = require('./provider-priority');
 const { activationForService } = require('../providers/provider-activation');
 const { familyForService, routeByFamily } = require('../providers/provider-family-router');
@@ -26,13 +26,12 @@ const PROBES = {
   frankfurter: () => ({ url: 'https://api.frankfurter.dev/v2/rates?base=EUR&symbols=USD' }),
   openlibrary: () => ({ url: 'https://openlibrary.org/search.json?q=one%20world&limit=1' }),
   crossref: () => ({ url: 'https://api.crossref.org/works?query.bibliographic=one%20world&rows=1' }),
-  worldbank: () => ({ url: 'https://api.worldbank.org/v2/country/EGY/indicator/NY.GDP.MKTP.CD?format=json&per_page=1' }),
+  worldbank: () => ({ url: 'https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=1' }),
   who_health_topics: () => ({ url: 'https://www.who.int/api/news/healthtopics' }),
   who_emergencies: () => ({ url: 'https://www.who.int/api/emergencies/healthtopics' }),
   unesco_uis: () => ({ url: 'https://data.unesco.org/api/explore/v2.1/catalog/datasets/uis001/records?limit=1' }),
   wikimedia: () => ({ url: 'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=info&titles=One_World' }),
   serpapi: () => ({ url: withKey('https://serpapi.com/search.json?engine=google&q=one%20world', 'serpapi') }),
-  geoapify: () => ({ url: withKey('https://api.geoapify.com/v2/places?categories=commercial&limit=1&filter=countrycode:eg', 'geoapify') }),
   scholarshipapi: () => ({ url: withKey('https://api.scholarshipapi.com/v1/search?limit=1', 'scholarshipapi') })
 };
 
@@ -160,7 +159,7 @@ async function activationWave1Route(req, res) {
       limit: Math.min(Math.max(Number(u.searchParams.get('resultLimit') || 3), 1), 10),
       timeoutMs: Math.min(Math.max(Number(u.searchParams.get('timeoutMs') || DEFAULT_TIMEOUT_MS), 2000), 10000)
     };
-    const candidates = ONE_WORLD_MASTER_MAP.services
+    const candidates = GLOBAL_SERVICES
       .map(priorityFor)
       .filter(x => x.tier === 'P0' || x.tier === 'P1')
       .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
@@ -168,7 +167,7 @@ async function activationWave1Route(req, res) {
     const providers = [...new Set(candidates.map(x => activationForService(x.id).provider).filter(Boolean))];
     const connectivity = u.searchParams.get('probe') === '1' ? await providerConnectivity(providers, context.timeoutMs) : {};
     const results = await Promise.all(candidates.map(x => {
-      const service = ONE_WORLD_MASTER_MAP.services.find(s => s.id === x.id);
+      const service = GLOBAL_SERVICES.find(s => s.id === x.id);
       return runOne(service, context, connectivity);
     }));
     const counts = {};
@@ -183,7 +182,7 @@ async function activationWave1Route(req, res) {
 
   if (u.pathname === '/api/providers/activation/wave1/blockers') {
     if (!authorized(req)) return json(res, 403, { error: 'Activation control access denied' });
-    const items = ONE_WORLD_MASTER_MAP.services.map(priorityFor)
+    const items = GLOBAL_SERVICES.map(priorityFor)
       .filter(x => x.tier === 'P0' || x.tier === 'P1')
       .map(x => ({ id: x.id, name: x.name, tier: x.tier, provider: x.provider, blockers: x.blockers || [], activationState: x.activationState }))
       .filter(x => x.blockers.length > 0 || ['UNCONFIGURED', 'UNWIRED'].includes(x.activationState))

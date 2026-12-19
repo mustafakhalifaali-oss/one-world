@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One World Matrix Service Readiness Registry v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "catalog",
+    "services"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "catalog": {
+      "type": "object",
+      "required": [
+        "source",
+        "version",
+        "count",
+        "sha256"
+      ],
+      "properties": {
+        "source": {
+          "const": "app/data/service-index-v5.json"
+        },
+        "version": {
+          "type": "string"
+        },
+        "count": {
+          "type": "integer",
+          "const": 620
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "globalAvailabilityDefault": {
+          "const": "UNVERIFIED"
+        },
+        "unknownValuesAreNotEvidence": {
+          "const": true
+        }
+      }
+    },
+    "services": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "serviceId",
+          "operationalStage",
+          "globalAvailabilityState",
+          "countryReadiness",
+          "provenance",
+          "verificationState"
+        ],
+        "properties": {
+          "serviceId": {
+            "type": "string"
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "domain": {
+            "type": "string"
+          },
+          "operationalStage": {
+            "enum": [
+              "CATALOG_ONLY",
+              "DISCOVERABLE",
+              "EXTERNAL_LINK",
+              "VERIFIED_PROVIDER",
+              "CONTACTABLE",
+              "REQUEST_ENABLED",
+              "BOOKABLE",
+              "TRANSACTABLE",
+              "COMPLETED"
+            ]
+          },
+          "globalAvailabilityState": {
+            "enum": [
+              "UNVERIFIED",
+              "PARTIALLY_VERIFIED",
+              "VERIFIED",
+              "NOT_AVAILABLE"
+            ]
+          },
+          "countryReadiness": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "provenance": {
+            "type": "object"
+          },
+          "verificationState": {
+            "enum": [
+              "UNVERIFIED",
+              "PENDING_REVIEW",
+              "VERIFIED",
+              "EXPIRED"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

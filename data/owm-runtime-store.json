@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "mustafa.test.2026@oneworldmatrix.local",
+      "password_hash": "6271868ee77a059c126ddb6e959ce17ba44c651649a59a04fe2f15f1cfc335a0",
+      "full_name": "Mustafa Test",
+      "role": "user",
+      "country_code": "EG",
+      "preferred_currency": "USD",
+      "preferred_language": "ar",
+      "privacy_analytics": true,
+      "privacy_personalization": true,
+      "created_at": "2026-11-26T13:40:42.665Z"
+    }
+  ],
+  "sessions": [
+    {
+      "user_id": 1,
+      "token_hash": "2130ae97015d7084944a1c554220b55b3d10e8fa173c29c0531a752289aa48d7",
+      "expires_at": "2026-12-03T13:40:42.687Z"
+    }
+  ],
+  "orders": [],
+  "subscriptions": [],
+  "paymentIntents": [
+    {
+      "id": 1,
+      "user_id": "usr_3837bd9b5ddf402e",
+      "order_id": null,
+      "amount_cents": 1900,
+      "currency": "USD",
+      "gateway_mode": "staging_hold",
+      "charge_enabled": false,
+      "status": "prepared_hold_no_charge",
+      "created_at": "2026-11-26T13:47:34.142Z"
+    },
+    {
+      "id": 2,
+      "user_id": "usr_33dbd06e9573404f",
+      "order_id": null,
+      "amount_cents": 0,
+      "currency": "USD",
+      "gateway_mode": "staging_hold",
+      "charge_enabled": false,
+      "status": "prepared_hold_no_charge",
+      "created_at": "2026-11-28T18:50:25.341Z"
+    }
+  ]
+}

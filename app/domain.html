@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>استكشاف المجالات — One World Matrix</title>
+  <link rel="stylesheet" href="css/owm-matrix-design.css?v=20261130.2" />
+  <style>
+    .owm-sub-wrap { max-width: 1320px; margin: 20px auto 40px; padding: 0 20px; }
+    .owm-breadcrumb { font-size: 13px; color: var(--text-muted); margin-bottom: 14px; display: flex; gap: 6px; align-items: center; }
+    .owm-breadcrumb a:hover { color: var(--cyan-glow); }
+    .owm-domains-hero {
+      position: relative;
+      border-radius: 22px;
+      padding: 26px;
+      border: 1px solid var(--border-glow);
+      background:
+        radial-gradient(rgba(0, 210, 255, 0.22) 1.5px, transparent 1.5px),
+        linear-gradient(135deg, #071933 0%, #050f21 100%);
+      background-size: 18px 18px, 100% 100%;
+      box-shadow: var(--shadow-card);
+    }
+    .owm-domains-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 20px;
+    }
+    .owm-dom-card {
+      position: relative;
+      height: 150px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-glow);
+      display: flex;
+      align-items: flex-end;
+      background: #08182e;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .owm-dom-card:hover { transform: translateY(-3px); border-color: var(--cyan-glow); }
+    .owm-dom-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .owm-dom-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(4, 11, 23, 0.1) 25%, rgba(4, 12, 26, 0.92) 100%);
+    }
+    .owm-dom-card-label {
+      position: relative;
+      z-index: 2;
+      padding: 12px;
+      font-weight: 800;
+      font-size: 14px;
+      color: #ffffff;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .owm-all-domains-panel {
+      margin-top: 22px;
+      display: none;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 10px;
+    }
+    .owm-all-domains-panel.open { display: grid; }
+    .owm-all-dom-item {
+      background: var(--bg-card-solid);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .owm-all-dom-item:hover { border-color: var(--cyan-glow); }
+    @media (max-width: 1000px) { .owm-domains-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .owm-domains-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
+  </style>
+</head>
+<body>
+  <header class="owm-header">
+    <div class="owm-header-inner">
+      <a href="index.html" class="owm-logo" aria-label="One World Matrix">
+        <svg width="38" height="38" viewBox="0 0 44 44" fill="none">
+          <circle cx="22" cy="22" r="19" stroke="#00d2ff" stroke-width="1.8"/>
+          <ellipse cx="22" cy="22" rx="10" ry="19" stroke="#38bdf8" stroke-width="1.2"/>
+          <ellipse cx="22" cy="22" rx="19" ry="9" stroke="#38bdf8" stroke-width="1.2"/>
+          <circle cx="22" cy="22" r="3" fill="#00d2ff"/>
+        </svg>
+        <div class="owm-logo-text">
+          <span>ONE WORLD</span>
+          <span>MATRIX</span>
+        </div>
+      </a>
+      <nav class="owm-nav-links" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="domain.html">المجالات</a>
+        <a href="services.html">الخدمات</a>
+        <a href="discover.html">السوق</a>
+        <a href="workspace.html">الأعمال</a>
+        <a href="orders.html">الطلبات</a>
+      </nav>
+      <div class="owm-header-actions">
+        <a href="search.html" class="owm-icon-btn" title="بحث">🔍</a>
+        <a href="account.html"><img src="assets/matrix-ui/user-avatar.jpg" alt="حسابي" class="owm-avatar" /></a>
+      </div>
+      <button class="owm-mobile-menu-btn" type="button" onclick="location.href='domain.html'" aria-label="القائمة">☰</button>
+    </div>
+  </header>
+
+  <main class="owm-sub-wrap">
+    <div class="owm-breadcrumb">
+      <a href="index.html">الرئيسية</a>
+      <span>&gt;</span>
+      <span id="crumbCurrent">المجالات</span>
+    </div>
+
+    <section class="owm-domains-hero">
+      <h1 id="domainPageTitle" style="font-size:clamp(22px,3vw,32px);font-weight:900;color:#fff">استكشف المجالات</h1>
+      <p id="domainPageSub" style="color:var(--text-sub);font-size:15px;margin-top:4px">40 مجالاً عالمياً في منصة واحدة</p>
+
+      <div class="owm-domains-grid">
+        <a href="domain.html?domain=الأعمال%20والشركات" class="owm-dom-card">
+          <img src="assets/matrix-ui/cat-business.jpg" alt="الأعمال والشركات" />
+          <div class="owm-dom-card-label"><span>الأعمال والشركات</span><span>›</span></div>
+        </a>
+        <a href="domain.html?domain=النقل%20والمواصلات" class="owm-dom-card">
+          <img src="assets/matrix-ui/cat-transport.jpg" alt="النقل والمواصلات" />
+          <div class="owm-dom-card-label"><span>النقل والمواصلات</span><span>›</span></div>
+        </a>
+        <a href="domain.html?domain=الفنادق%20والإقامة" class="owm-dom-card">
+          <img src="assets/matrix-ui/cat-hotels.jpg" alt="الفنادق والإقامة" />
+          <div class="owm-dom-card-label"><span>الفنادق والإقامة</span><span>›</span></div>
+        </a>
+        <a href="domain.html?domain=السفر%20والطيران" class="owm-dom-card">
+          <img src="assets/matrix-ui/cat-travel.jpg" alt="السفر والطيران" />
+          <div class="owm-dom-card-label"><span>السفر والطيران</span><span>›</span></div>
+        </a>
+        <a href="domain.html?domain=الوظائف%20والتوظيف" class="owm-dom-card">
+          <img src="assets/matrix-ui/cat-jobs.jpg" alt="الوظائف والتوظيف" />
+          <div class="owm-dom-card-label"><span>الوظائف والتوظيف</span><span>›</span></div>
+        </a>
+        <a href="domain.html?domain=العقارات%20والإيجارات" class="owm-dom-card">
+          <img src="assets/matrix-ui/cat-realestate.jpg" alt="العقارات والإيجارات" />
+          <div class="owm-dom-card-label"><span>العقارات والإيجارات</span><span>›</span></div>
+        </a>
+        <a href="domain.html?domain=المنتجات%20والأسواق" class="owm-dom-card">
+          <img src="assets/matrix-ui/cat-markets.jpg" alt="المنتجات والأسواق" />
+          <div class="owm-dom-card-label"><span>المنتجات والأسواق</span><span>›</span></div>
+        </a>
+        <a href="domain.html?domain=التجارة%20الإلكترونية" class="owm-dom-card">
+          <img src="assets/matrix-ui/cat-ecommerce.jpg" alt="التجارة الإلكترونية" />
+          <div class="owm-dom-card-label"><span>التجارة الإلكترونية</span><span>›</span></div>
+        </a>
+      </div>
+
+      <div style="margin-top:20px;display:flex;justify-content:center">
+        <button type="button" id="toggleAllDomainsBtn" class="owm-cta-primary">← عرض جميع المجالات (40)</button>
+      </div>
+
+      <div id="allDomainsPanel" class="owm-all-domains-panel"></div>
+    </section>
+  </main>
+
+  
+
+  <script>
+    const DOMAINS_40 = [
+      "السفر والطيران","الفنادق والإقامة","النقل والمواصلات","الأعمال والشركات","التجارة الإلكترونية",
+      "المنتجات والأسواق","العقارات والإيجارات","الوظائف والتوظيف","التعليم والجامعات","الصحة والرعاية الطبية",
+      "الصيدليات والمنتجات الطبية","التكنولوجيا والبرمجيات","الذكاء الاصطناعي","المال والمدفوعات","البنوك والخدمات المالية المسموح بها",
+      "التأمين","الخدمات القانونية","الخدمات المهنية والاستشارية","الخدمات المنزلية والصيانة","الكهرباء والسباكة والتكييف",
+      "المطاعم والطعام والتوصيل","الزراعة والثروة الحيوانية","الصناعة والتصنيع","الشحن والخدمات اللوجستية","التخزين والمستودعات",
+      "السيارات وقطع الغيار","الاتصالات والإنترنت","الطاقة والطاقة المتجددة","السياحة والفعاليات","الرياضة والبطولات",
+      "الإعلام والترفيه","الثقافة والفنون","العائلة والأطفال","التسوق والموضة والجمال","البيئة والاستدامة",
+      "الخدمات الحكومية والمعلومات العامة المتاحة قانونياً","المنظمات والمساعدات الإنسانية","الأمن والسلامة والخدمات الطارئة","الفرص والاستثمار والأعمال الناشئة","الخدمات الرقمية العالمية"
+    ];
+
+    const params = new URLSearchParams(location.search);
+    const selected = params.get("domain");
+    const panel = document.getElementById("allDomainsPanel");
+    const btn = document.getElementById("toggleAllDomainsBtn");
+
+    if (selected) {
+      document.getElementById("crumbCurrent").textContent = selected;
+      document.getElementById("domainPageTitle").textContent = selected;
+      document.getElementById("domainPageSub").textContent = "صفحة المجال المستقلة — استعراض الخدمات والعروض والمزودين ضمن " + selected;
+      panel.classList.add("open");
+    }
+
+    DOMAINS_40.forEach((d, idx) => {
+      const row = document.createElement("a");
+      row.href = "domain.html?domain=" + encodeURIComponent(d);
+      row.className = "owm-all-dom-item";
+      row.innerHTML = '<span>' + (idx + 1) + '. ' + d + '</span><span style="color:var(--cyan-glow)">فتح ›</span>';
+      panel.appendChild(row);
+    });
+
+    btn.addEventListener("click", () => {
+      panel.classList.toggle("open");
+    });
+  </script>
+  <nav class="owm-bottom-nav" aria-label="التنقل السفلي">
+    <a href="index.html"><span>🏠</span><span>الرئيسية</span></a>
+    <a href="domain.html"><span>🧭</span><span>استكشف</span></a>
+    <a href="orders.html"><span>📋</span><span>الطلبات</span></a>
+    <a href="messages.html"><span>✉️</span><span>الرسائل</span></a>
+    <a href="account.html"><span>👤</span><span>حسابي</span></a>
+  </nav>
+</body>
+</html>

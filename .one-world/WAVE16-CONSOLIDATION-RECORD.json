@@ -1,0 +1,11 @@
+{
+  "artifact":"ONE_WORLD_PROJECT_CONSOLIDATION_WAVE16",
+  "timestamp":"20260912-181717",
+  "source":"/data/data/com.termux/files/home/one-world-github",
+  "target":"/data/data/com.termux/files/home/one-world",
+  "backup":"/data/data/com.termux/files/home/.one-world-recovery/WAVE16-CONSOLIDATION-20260912-181717",
+  "policy":"one-world is the sole active development/runtime project",
+  "codeSource":"one-world-github",
+  "preservedLocalState":[".env*","data","storage","uploads","logs"],
+  "status":"CONSOLIDATED"
+}

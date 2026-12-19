@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>One World Matrix — مركز الحساب والخصوصية</title>
+  <link rel="stylesheet" href="css/account-center-v1.css?v=20261004">
+</head>
+<body>
+  <main class="ow-account-shell">
+    <header class="ow-account-header">
+      <a class="ow-back" href="index.html">← المنصة</a>
+      <div>
+        <div class="eyebrow">ONE WORLD MATRIX</div>
+        <h1>مركز الحساب والخصوصية</h1>
+        <p>هوية واحدة، إعدادات عالمية، أمان وحقوق بيانات ضمن بنية واحدة.</p>
+      </div>
+      <div id="connectionBadge" class="status-chip status-muted">جاري التحقق من الحساب…</div>
+    </header>
+
+    <section class="trust-strip">
+      <div><strong>Global-ready</strong><span>تصميم قابل لتطبيق قواعد الدولة والخدمة.</span></div>
+      <div><strong>Privacy by design</strong><span>حقوق البيانات والاحتفاظ والموافقة كسجل قابل للتدقيق.</span></div>
+      <div><strong>No raw card data</strong><span>يُخزن فقط مرجع مزود الدفع والبيانات غير الحساسة.</span></div>
+    </section>
+
+    <section class="panel-grid">
+      <section class="panel">
+        <div class="panel-head"><h2>1. الهوية والملف الشخصي</h2><span>Identity</span></div>
+        <div class="field-grid">
+          <label>الاسم الأول<input id="firstName" autocomplete="given-name"></label>
+          <label>اسم العائلة<input id="lastName" autocomplete="family-name"></label>
+          <label>البريد الإلكتروني<input id="email" type="email" autocomplete="email"></label>
+          <label>رقم الهاتف<input id="phone" autocomplete="tel"></label>
+          <label>تاريخ الميلاد<input id="dob" type="date"></label>
+          <label>الصورة الشخصية<input id="avatar" placeholder="رابط/مرجع تخزين آمن"></label>
+        </div>
+        <div class="action-row">
+          <button class="primary" id="saveProfile">حفظ الملف</button>
+          <button id="startKyc">بدء التحقق من الهوية</button>
+        </div>
+        <div class="mini-status" id="kycStatus">KYC: غير متصل بمزود تحقق بعد</div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><h2>2. الأدوار ومساحات الحساب</h2><span>Context</span></div>
+        <div class="role-switch" id="roleSwitch">
+          <button data-role="consumer" class="role active">مستهلك / مستخدم</button>
+          <button data-role="provider" class="role">مزود خدمة / أعمال</button>
+        </div>
+        <p class="muted">تغيير السياق لا يغيّر هوية المستخدم الأساسية. الصلاحيات تُحكم عبر الأدوار والموارد، وليس عبر بريد إلكتروني ثانٍ.</p>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><h2>3. الدولة واللغة والعملة والتوقيت</h2><span>Localization</span></div>
+        <div class="field-grid">
+          <label>الدولة الحالية<select id="currentCountry"><option value="US">الولايات المتحدة</option><option value="AE">الإمارات</option><option value="GB">المملكة المتحدة</option><option value="SA">السعودية</option><option value="FR">فرنسا</option><option value="DE">ألمانيا</option><option value="BR">البرازيل</option><option value="AU">أستراليا</option><option value="CA">كندا</option><option value="OTHER">دولة أخرى</option></select></label>
+          <label>لغة الواجهة<select id="language"><option value="ar">العربية</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="zh">中文</option></select></label>
+          <label>العملة المفضلة<input id="currency" value="USD" maxlength="3"></label>
+          <label>النطاق الزمني<input id="timeZone" placeholder="Auto / Africa/Khartoum"></label>
+          <label>السمة<select id="theme"><option value="system">النظام</option><option value="dark">داكن</option><option value="light">فاتح</option></select></label>
+        </div>
+        <div class="action-row"><button class="primary" id="savePreferences">حفظ التفضيلات</button></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><h2>4. المحفظة والمدفوعات</h2><span>Payments</span></div>
+        <div class="metric-row"><div><strong>Wallet</strong><span id="walletStatus">غير مفعّل</span></div><div><strong>Payment methods</strong><span id="paymentStatus">مرجع مزود الدفع فقط</span></div><div><strong>Payouts</strong><span id="payoutStatus">متاح بعد تفعيل مزود الدفع والتحقق</span></div></div>
+        <div class="security-note">لن يحتفظ One World Matrix برقم البطاقة الكامل أو CVV في قاعدة بياناته. سيُحفظ provider reference + last4/brand عند توفرها فقط.</div>
+        <div class="action-row"><button disabled>إضافة بطاقة — يتطلب Stripe/Provider</button><button disabled>سحب الأرباح — يتطلب Connected Account</button></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><h2>5. الأمان والجلسات</h2><span>Security</span></div>
+        <div class="metric-row"><div><strong>MFA</strong><span id="mfaStatus">غير مفعّل</span></div><div><strong>Passkey</strong><span>مدعوم بنيوياً</span></div><div><strong>Sessions</strong><span id="sessionStatus">يتطلب حسابًا موثقًا</span></div></div>
+        <div class="action-row"><button disabled>تفعيل MFA</button><button disabled>إدارة الجلسات</button><button disabled>تسجيل الخروج من كل الأجهزة</button></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><h2>6. الخصوصية وحقوق البيانات</h2><span>Privacy</span></div>
+        <div class="privacy-actions">
+          <button data-request="access">طلب نسخة من بياناتي</button>
+          <button data-request="correct">تصحيح بياناتي</button>
+          <button data-request="export">تصدير بياناتي</button>
+          <button data-request="restrict">تقييد المعالجة</button>
+          <button data-request="object">الاعتراض على المعالجة</button>
+          <button data-request="delete" class="danger">طلب حذف الحساب</button>
+        </div>
+        <div class="mini-status" id="privacyStatus">طلبات الخصوصية ستُسجل كـ Data Subject Request عند تفعيل الـBackend.</div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><h2>7. الموافقات والاتصالات</h2><span>Consent</span></div>
+        <label class="switch-row"><input type="checkbox" id="marketing"> <span>التسويق عبر البريد</span></label>
+        <label class="switch-row"><input type="checkbox" id="analytics"> <span>التحليلات غير الضرورية</span></label>
+        <label class="switch-row"><input type="checkbox" id="personalization"> <span>التخصيص والتوصيات</span></label>
+        <label class="switch-row"><input type="checkbox" id="push"> <span>الإشعارات Push</span></label>
+        <label class="switch-row"><input type="checkbox" id="emailNotifications" checked> <span>إشعارات البريد</span></label>
+        <label class="switch-row"><input type="checkbox" id="smsNotifications"> <span>إشعارات SMS</span></label>
+        <div class="quiet-grid"><label>وقت بدء الهدوء<input id="quietStart" value="22:00" type="time"></label><label>وقت الانتهاء<input id="quietEnd" value="06:00" type="time"></label></div>
+        <div class="action-row"><button class="primary" id="saveConsent">حفظ تفضيلات الاتصال</button></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><h2>8. الدعم والوثائق القانونية</h2><span>Trust Center</span></div>
+        <div class="link-list">
+          <a href="legal/privacy-policy-framework.html">سياسة الخصوصية</a>
+          <a href="legal/cookie-notice.html">إشعار ملفات الارتباط</a>
+          <a href="legal/terms-of-use-framework.html">شروط الاستخدام</a>
+          <a href="legal/kyc-policy-framework.html">سياسة التحقق من الهوية</a>
+          <a href="legal/marketplace-provider-terms.html">شروط مزودي الخدمات</a>
+          <a href="legal/data-retention-policy.html">سياسة الاحتفاظ بالبيانات</a>
+        </div>
+        <div class="action-row"><button disabled>فتح تذكرة دعم — يتطلب /api/account/support</button><button disabled>الدردشة المباشرة — يتطلب مزود خدمة</button></div>
+      </section>
+    </section>
+
+    <footer class="ow-account-footer">© One World Matrix — Global Account & Privacy Foundation V1 — Compliance-ready, not a legal certification.</footer>
+  </main>
+  <script src="js/account-center-v1.js?v=20261004"></script>
+</body>
+</html>

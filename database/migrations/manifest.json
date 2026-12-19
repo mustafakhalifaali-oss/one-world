@@ -5,7 +5,42 @@
     {
       "id": "001_initial",
       "file": "001_initial.sql",
-      "checksum": "runtime-generated"
+      "checksum": "c2fe69af1613878ef8768206202fa6a5a8f51261b58ca735730c6d8cbedc38fa"
+    },
+    {
+      "id": "003_one_world_repository_compat",
+      "file": "003_one_world_repository_compat.sql",
+      "checksum": "d71bf47d74e523906b4e5e2d7ea47bbd5ff3f4235a35c10ed037a2a3807a6f97"
+    },
+    {
+      "id": "20261103_001_service_readiness",
+      "file": "20261103_001_service_readiness.sql",
+      "checksum": "50ff329e2c7320d0434ad7c20ff2bb253cf0d31786b412ab0d69081c3876f72c"
+    },
+    {
+      "id": "20261115_001_repository_v2",
+      "file": "20261115_001_repository_v2.sql",
+      "checksum": "2186e9b9abf49313a23869d09b75ed5100c30f8a9d15d03b573e2a7b4b6bd27c"
+    },
+    {
+      "id": "20261118_001_payment_webhook_idempotency",
+      "file": "20261118_001_payment_webhook_idempotency.sql",
+      "checksum": "7134b9ac1ebeb168a2cb6fd7728eb834d24faa3dbc29a0daa955b7ab12ef5bd2"
+    },
+    {
+      "id": "20261119_001_repository_v2_hardening",
+      "file": "20261119_001_repository_v2_hardening.sql",
+      "checksum": "0fb7f9d68d32973c4d0370f644a38e0b08cd42dbfa8e58af941d9b0428456754"
+    },
+    {
+      "id": "20261206_001_us_eu_market_foundation",
+      "file": "20261206_001_us_eu_market_foundation.sql",
+      "checksum": "7b634657c4396d30ecdcc0359d2d69ae3cfcef1fa1c6eb8ccbd62457bbc0ef54"
+    },
+    {
+      "id": "20261207_001_business_provider_verification",
+      "file": "20261207_001_business_provider_verification.sql",
+      "checksum": "6ad2fcf5406a1e38805202fe5d6d2a6fbb95ab089b9d688fbc3dff369f753b4f"
     }
   ]
 }

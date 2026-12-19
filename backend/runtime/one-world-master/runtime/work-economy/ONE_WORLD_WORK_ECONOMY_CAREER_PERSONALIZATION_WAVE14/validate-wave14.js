@@ -1,3 +1,0 @@
-const e=require("./career-personalization-engine");function a(c,m){if(!c)throw Error(m)}
-const x=e.build({skills:[{skillId:"js",name:"JS",score:85,target:80},{skillId:"db",name:"DB",score:40,target:80}],jobs:[{id:"j",requiredSkills:["js","db"]}],learning:[{id:"l",title:"DB",skillIds:["db"]}],careerPaths:[{id:"p",title:"Backend",requiredSkills:["js","db"]}]});
-a(x.recommendations.jobs[0].missingSkills.includes("db"),"job gap");a(x.recommendations.learning[0].coversSkillGaps.includes("db"),"learning");a(!x.safeguards.automaticSubmission,"auto");console.log("WAVE14_STRUCTURAL_VALIDATION=PASS");

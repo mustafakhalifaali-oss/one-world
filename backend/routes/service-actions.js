@@ -93,7 +93,7 @@ async function serviceActionsRoute(req, res) {
     if (service === 'global-currency-exchange') {
       const data = await latestRates({
         base: url.searchParams.get('base') || 'USD',
-        quotes: url.searchParams.get('quotes') || 'EUR,GBP,EGP,SAR,AED'
+        quotes: url.searchParams.get('quotes') || 'EUR,GBP,JPY,CNY,CAD,AUD,CHF'
       });
       return json(res, 200, { service, capability: 'LIVE_DATA', ...data });
     }

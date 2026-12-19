@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-11-03T11:34:55.510Z",
+  "projectRoot": "/data/data/com.termux/files/home/one-world",
+  "result": "COMPLETED_WITH_EXTERNAL_EVIDENCE_GATES",
+  "catalog": {
+    "serviceCount": 620,
+    "uniqueIds": 620,
+    "catalogVersion": "4.0.0"
+  },
+  "readiness": {
+    "registry": "database/data/service-readiness-v1.json",
+    "recordsAdded": 620,
+    "catalogOnlyCount": 620,
+    "globalAvailabilityVerifiedCount": 0,
+    "countryEvidenceCount": 0,
+    "unverifiedRemainUnverified": true
+  },
+  "database": {
+    "databaseUrlPresentInProcess": false,
+    "databaseUrlPresentInEnvFile": false,
+    "pgPackageAvailable": false,
+    "migration": {
+      "status": "PENDING_CONFIGURATION",
+      "reason": "DATABASE_URL_NOT_AVAILABLE_OR_MIGRATION_NOT_AUTHORIZED"
+    }
+  },
+  "deployment": {
+    "renderPublicUrlVariableDeclared": true,
+    "publicProductionUrlConfiguredInProcess": false,
+    "publicProductionUrlVerified": false
+  },
+  "protectedFiles": {
+    "before": {
+      "app/data/services.js": {
+        "expected": "fae267d91d7e9a3eaca305f7fe160d54e1ed2bc331082691e8f188153cf20800",
+        "actual": "fae267d91d7e9a3eaca305f7fe160d54e1ed2bc331082691e8f188153cf20800",
+        "matches": true
+      },
+      "app/js/service-options-v2.js": {
+        "expected": "6a80f70794c00059bb071571233c19653e73b5442f5a39a77676cf2065214010",
+        "actual": "6a80f70794c00059bb071571233c19653e73b5442f5a39a77676cf2065214010",
+        "matches": true
+      },
+      "app/js/service-options-v3-l6.js": {
+        "expected": "41877289dcb5b5f99f7b150e8f43e4c07c4662ec206c6a2735bef9d749c6ea23",
+        "actual": "41877289dcb5b5f99f7b150e8f43e4c07c4662ec206c6a2735bef9d749c6ea23",
+        "matches": true
+      },
+      "app/data/service-index-v5.json": {
+        "expected": "238322a5bd1906a0b0d34f6c97cb764633ca9753f1045cb43c60903fc36198e7",
+        "actual": "238322a5bd1906a0b0d34f6c97cb764633ca9753f1045cb43c60903fc36198e7",
+        "matches": true
+      }
+    },
+    "after": {
+      "app/data/services.js": true,
+      "app/js/service-options-v2.js": true,
+      "app/js/service-options-v3-l6.js": true,
+      "app/data/service-index-v5.json": true
+    }
+  },
+  "changedFiles": [
+    {
+      "file": "database/data/service-readiness-v1.json",
+      "action": "MERGED_PRESERVING_EXISTING_EVIDENCE",
+      "recordsAdded": 620,
+      "recordsTotal": 620
+    },
+    {
+      "file": "database/migrations/20261103_001_service_readiness.sql",
+      "action": "CREATED"
+    },
+    {
+      "file": "database/schemas/service-readiness-v1.schema.json",
+      "action": "CREATED"
+    },
+    {
+      "file": "scripts/phase1-apply-migrations.js",
+      "action": "CREATED"
+    },
+    {
+      "file": "package.json",
+      "action": "ADDED_DB_MIGRATION_SCRIPT"
+    },
+    {
+      "file": "render.yaml",
+      "action": "ADDED_UNSYNCED_PUBLIC_URL_ENV_DECLARATION"
+    }
+  ],
+  "backups": "reports/phase1-one-step-backup-2026-11-03T11-34-55-446Z",
+  "remainingEvidenceGates": [
+    "Country-level provider/availability evidence must be supplied and verified; no country has been invented.",
+    "External source provenance and last-verification dates must be populated from authoritative sources.",
+    "Set OWM_PUBLIC_URL to the actual public HTTPS origin in the Render environment and verify DNS/TLS externally.",
+    "If PostgreSQL was not configured in this Termux process, run the generated migration in the intended database environment."
+  ],
+  "safety": {
+    "coreCatalogModified": false,
+    "protectedOptionsModified": false,
+    "existingDatabaseTablesAlteredOrDropped": false,
+    "environmentSecretsPrinted": false,
+    "existingReadinessEvidenceOverwritten": false
+  }
+}

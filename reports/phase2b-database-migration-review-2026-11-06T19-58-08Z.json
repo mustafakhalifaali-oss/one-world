@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-11-06T19:58:09.474Z",
+  "scope": "read-only migration and deployment review; no secrets or file contents emitted",
+  "files": {
+    "database/migrations/manifest.json": {
+      "exists": true,
+      "bytes": 184,
+      "sha256": "7032c9e4c19228f453651a3a08584506745e5d63bec58d164ab2e0be86474359"
+    },
+    "database/migrations/001_initial.sql": {
+      "exists": true,
+      "bytes": 5173,
+      "sha256": "c2fe69af1613878ef8768206202fa6a5a8f51261b58ca735730c6d8cbedc38fa"
+    },
+    "database/migrations/003_one_world_repository_compat.sql": {
+      "exists": true,
+      "bytes": 602,
+      "sha256": "d71bf47d74e523906b4e5e2d7ea47bbd5ff3f4235a35c10ed037a2a3807a6f97"
+    },
+    "database/migrations/20261103_001_service_readiness.sql": {
+      "exists": true,
+      "bytes": 1227,
+      "sha256": "50ff329e2c7320d0434ad7c20ff2bb253cf0d31786b412ab0d69081c3876f72c"
+    },
+    "backend/core/database.js": {
+      "exists": true,
+      "bytes": 1934,
+      "sha256": "1e80e9878183d5cb6dcc036bf0e17fc7b996062ca8d9c8f7ccc83f3bb2706dd2"
+    },
+    "backend/core/postgres.js": {
+      "exists": true,
+      "bytes": 3636,
+      "sha256": "a26c78c9153e171c6836c7b0ab9d0c39ef07faa3a39c77bd988150db614c61a5"
+    },
+    "backend/core/postgres-cutover-gate.js": {
+      "exists": true,
+      "bytes": 1983,
+      "sha256": "a9a4fca0d8069d2d71b7122b6de0bfe350b8c38b7fdec432448c494c07fe0ee1"
+    },
+    "backend/core/repository.js": {
+      "exists": true,
+      "bytes": 3120,
+      "sha256": "276dd3dd0ddfc07ade0c9afe2c0887ef50a3d9e7ae5759bf8a66de67defceb1d"
+    },
+    "backend/server.js": {
+      "exists": true,
+      "bytes": 11607,
+      "sha256": "98960dea3b884cadf4fcef3e63550b3aad5cfc631548f87b7abe24d9bbc921fc"
+    },
+    "render.yaml": {
+      "exists": true,
+      "bytes": 424,
+      "sha256": "931336b9e2d4cbaa207a509bf709f41567a6f65e50a8d19dfa50fd66b23b5fff"
+    }
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "engine": "postgresql",
+    "migrations": [
+      {
+        "id": "001_initial",
+        "file": "001_initial.sql",
+        "checksum": "runtime-generated"
+      }
+    ]
+  },
+  "migrationOrder": [
+    "database/migrations/001_initial.sql",
+    "database/migrations/003_one_world_repository_compat.sql",
+    "database/migrations/20261103_001_service_readiness.sql"
+  ],
+  "sqlSafety": {
+    "database/migrations/001_initial.sql": {
+      "createsTables": 17,
+      "altersTables": 0,
+      "createsIndexes": 0,
+      "createsExtensions": 0,
+      "hasBegin": false,
+      "hasCommit": false,
+      "hasDropTable": false,
+      "hasTruncate": false,
+      "hasDeleteWithoutWhere": false,
+      "usesIfNotExists": true,
+      "usesOnConflict": false
+    },
+    "database/migrations/003_one_world_repository_compat.sql": {
+      "createsTables": 1,
+      "altersTables": 0,
+      "createsIndexes": 1,
+      "createsExtensions": 0,
+      "hasBegin": false,
+      "hasCommit": false,
+      "hasDropTable": false,
+      "hasTruncate": false,
+      "hasDeleteWithoutWhere": false,
+      "usesIfNotExists": true,
+      "usesOnConflict": false
+    },
+    "database/migrations/20261103_001_service_readiness.sql": {
+      "createsTables": 1,
+      "altersTables": 0,
+      "createsIndexes": 2,
+      "createsExtensions": 0,
+      "hasBegin": false,
+      "hasCommit": false,
+      "hasDropTable": false,
+      "hasTruncate": false,
+      "hasDeleteWithoutWhere": false,
+      "usesIfNotExists": true,
+      "usesOnConflict": false
+    }
+  },
+  "postgresRuntime": {
+    "postgresModuleReferencesPg": true,
+    "sslConfigurationPresent": true,
+    "poolOrClientPresent": true,
+    "migrationRunnerReferences": true,
+    "connectionStringRead": true
+  },
+  "deployment": {
+    "renderConfigPresent": true,
+    "declaresPostgresDriver": true,
+    "declaresDatabaseUrl": true,
+    "publicUrlDeclared": true,
+    "healthCheckDeclared": true
+  },
+  "findings": [
+    {
+      "code": "NO_DATABASE_CONNECTION_TEST_PERFORMED",
+      "detail": "This script does not connect to PostgreSQL or execute SQL."
+    },
+    {
+      "code": "NO_MIGRATION_EXECUTION_PERFORMED",
+      "detail": "SQL was inspected by pattern only; semantic review and backup/rollback test are still required."
+    }
+  ],
+  "postgresGateLogic": {
+    "requiresPostgresDriver": true,
+    "requiresAllNineAsync": true,
+    "consumerListCount": 9
+  }
+}

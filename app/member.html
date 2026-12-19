@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صفحة العضو — One World Matrix</title>
+  <link rel="stylesheet" href="/css/owm-global-redesign.css?v=20261130">
+<link rel="stylesheet" href="/css/owm-matrix-redesign.css?v=20261130">
+<link rel="stylesheet" href="/css/owm-matrix-complete.css?v=1">
+</head>
+<body>
+  <main style="max-width:860px;margin:24px auto;padding:16px;display:grid;gap:14px">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+      <h1 id="memberTitle">صفحة العضو المنفردة</h1>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a href="index.html">الرئيسية</a>
+        <a href="profile.html">الملف الشخصي</a>
+        <a href="account.html">الحساب</a>
+      </div>
+    </div>
+    <div id="memberCard" style="padding:16px;border:1px solid rgba(148,163,184,.25);border-radius:12px;display:grid;gap:10px">
+      <p id="memberInfo">صفحة مستقلة لعرض بيانات العضو ونشاطه دون تكديسها في الصفحة الرئيسية.</p>
+      <div id="memberActions" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+    </div>
+  </main>
+  <script>
+    (function () {
+      const params = new URLSearchParams(location.search);
+      const memberId = params.get('id') || 'member-01';
+      document.getElementById('memberTitle').textContent = 'العضو: ' + memberId;
+      document.getElementById('memberInfo').textContent = 'معرّف العضو: ' + memberId + ' — صفحة منفردة مخصصة للعضو.';
+      const actions = document.getElementById('memberActions');
+      actions.appendChild(window.OWM_STANDALONE_ROUTES.createOpenButton('📄 الانتقال إلى الحساب', 'account.html'));
+      actions.appendChild(window.OWM_STANDALONE_ROUTES.createOpenButton('📄 الانتقال إلى الملف الشخصي', 'profile.html'));
+    })();
+  </script>
+<script defer src="/js/owm-matrix-complete.js?v=1"></script>
+</body>
+</html>

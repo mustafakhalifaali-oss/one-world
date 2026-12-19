@@ -1,6 +1,6 @@
 'use strict';
 
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { candidateProviders, activationForService } = require('../providers/provider-activation');
 const { buildReport, providerEnv } = require('./provider-credential-readiness');
 const { getProviderStatus } = require('../providers/provider-status');
@@ -29,7 +29,7 @@ function activationStateForProvider(provider, serviceId) {
 }
 
 function buildProviderImpactReport() {
-  const services = Array.isArray(ONE_WORLD_MASTER_MAP?.services) ? ONE_WORLD_MASTER_MAP.services : [];
+  const services = Array.isArray(GLOBAL_SERVICES) ? GLOBAL_SERVICES : [];
   const credentialReport = buildReport();
   const byProvider = new Map();
   for (const row of credentialReport) byProvider.set(row.provider, row);

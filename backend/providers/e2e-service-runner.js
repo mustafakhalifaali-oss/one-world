@@ -1,6 +1,6 @@
 'use strict';
 
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('./global-catalog');
 const { activationForService } = require('./provider-activation');
 const { routeByFamily } = require('./provider-family-router');
 const { normalizeProviderResponse } = require('./provider-result-quality');
@@ -10,8 +10,8 @@ function jsonSafe(value) {
 }
 
 function sampleParams(service, context = {}) {
-  const country = String(context.country || 'eg').trim().toLowerCase();
-  const location = String(context.location || 'Cairo').trim();
+  const country = String(context.country || 'us').trim().toLowerCase();
+  const location = String(context.location || 'New York').trim();
   const lang = String(context.lang || 'en').trim();
   const defaults = {
     'global-weather': { location, country, lang, limit: 7 },
@@ -37,7 +37,7 @@ function sampleParams(service, context = {}) {
 }
 
 async function executeService(service, context = {}) {
-  const item = ONE_WORLD_MASTER_MAP.services.find(s => s.id === service);
+  const item = GLOBAL_SERVICES.find(s => s.id === service);
   if (!item) return { service, status: 'NOT_FOUND', activation: null };
 
   const activation = activationForService(service);

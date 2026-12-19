@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-11-03T11:41:49.340Z",
+  "scope": "read-only phase 2 readiness gate; no production code, catalog, options, database or environment values changed",
+  "project": {
+    "root": "/data/data/com.termux/files/home/one-world",
+    "packagePresent": true,
+    "packageName": "one-world-matrix",
+    "nodeVersion": "v24.18.0"
+  },
+  "environmentPresence": {
+    "DATABASE_URL": false,
+    "DATABASE_DRIVER": false,
+    "OWM_PUBLIC_URL": false,
+    "SESSION_SECRET": false,
+    "JWT_SECRET": false,
+    "COOKIE_SECRET": false,
+    "STRIPE_SECRET_KEY": false,
+    "STRIPE_WEBHOOK_SECRET": false,
+    "OPENAI_API_KEY": false
+  },
+  "migrations": [
+    {
+      "path": "database/migrations",
+      "entries": [
+        "001_initial.sql",
+        "003_one_world_repository_compat.sql",
+        "20261103_001_service_readiness.sql",
+        "manifest.json"
+      ]
+    }
+  ],
+  "postgresGate": {
+    "modulePresent": true,
+    "status": {
+      "driver": "json",
+      "storeReady": true,
+      "cutoverReady": false,
+      "directStoreConsumers": [],
+      "asyncRepositoryConsumers": [
+        "routes/business.js",
+        "routes/commerce.js",
+        "routes/core.js",
+        "routes/marketplace.js",
+        "routes/monetization.js",
+        "routes/product.js",
+        "routes/provider.js",
+        "routes/travel.js",
+        "providers/commerce-orchestrator.js"
+      ],
+      "expectedConsumers": 9,
+      "reason": null
+    },
+    "error": null
+  },
+  "readinessRegistry": [
+    {
+      "path": "database/data/service-readiness-v1.json",
+      "validJson": true,
+      "topLevelKeys": [
+        "schemaVersion",
+        "generatedAt",
+        "catalog",
+        "policy",
+        "services"
+      ],
+      "recordCount": 620
+    }
+  ],
+  "protectedCatalogHashes": {
+    "app/data/services.js": {
+      "exists": true,
+      "expected": "fae267d91d7e9a3eaca305f7fe160d54e1ed2bc331082691e8f188153cf20800",
+      "actual": "fae267d91d7e9a3eaca305f7fe160d54e1ed2bc331082691e8f188153cf20800",
+      "match": true
+    },
+    "app/js/service-options-v2.js": {
+      "exists": true,
+      "expected": "6a80f70794c00059bb071571233c19653e73b5442f5a39a77676cf2065214010",
+      "actual": "6a80f70794c00059bb071571233c19653e73b5442f5a39a77676cf2065214010",
+      "match": true
+    },
+    "app/js/service-options-v3-l6.js": {
+      "exists": true,
+      "expected": "41877289dcb5b5f99f7b150e8f43e4c07c4662ec206c6a2735bef9d749c6ea23",
+      "actual": "41877289dcb5b5f99f7b150e8f43e4c07c4662ec206c6a2735bef9d749c6ea23",
+      "match": true
+    },
+    "app/data/service-index-v5.json": {
+      "exists": true,
+      "expected": "238322a5bd1906a0b0d34f6c97cb764633ca9753f1045cb43c60903fc36198e7",
+      "actual": "238322a5bd1906a0b0d34f6c97cb764633ca9753f1045cb43c60903fc36198e7",
+      "match": true
+    }
+  },
+  "checks": {
+    "protectedCatalogIntact": true,
+    "postgresCutoverReady": false,
+    "databaseUrlPresent": false,
+    "publicUrlPresent": false,
+    "migrationFilesFound": true
+  },
+  "decision": "NOT_READY_FOR_GLOBAL_LAUNCH"
+}

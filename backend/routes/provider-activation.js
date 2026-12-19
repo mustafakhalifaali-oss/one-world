@@ -1,6 +1,6 @@
 'use strict';
 
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { activationForService } = require('../providers/provider-activation');
 
 function json(res, status, data) {
@@ -18,8 +18,8 @@ function activationRoute(req, res) {
 
   const requested = String(u.searchParams.get('service') || '').trim();
   const items = requested
-    ? ONE_WORLD_MASTER_MAP.services.filter(s => s.id === requested)
-    : ONE_WORLD_MASTER_MAP.services;
+    ? GLOBAL_SERVICES.filter(s => s.id === requested)
+    : GLOBAL_SERVICES;
 
   if (requested && !items.length) return json(res, 404, { error: 'Service not found', service: requested });
 

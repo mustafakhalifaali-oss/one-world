@@ -1,0 +1,532 @@
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.join(process.env.HOME, 'one-world');
+const API = 'http://127.0.0.1:3000/api/services';
+const OUT_DIR = path.join(ROOT, 'app', 'assets', 'service-images');
+const DATA_DIR = path.join(ROOT, 'app', 'data');
+const MANIFEST = path.join(DATA_DIR, 'service-image-manifest.js');
+const ATTRIBUTION = path.join(DATA_DIR, 'service-image-attribution.json');
+const PARTIAL = path.join(DATA_DIR, 'service-image-attribution.partial.json');
+const CACHE = path.join(DATA_DIR, 'service-image-build-cache.json');
+const CREDIT_PAGE = path.join(ROOT, 'app', 'image-credits.html');
+const USER_AGENT = 'OneWorldMatrix/0.1 service-image-builder (+local development)';
+const MIN_DELAY_MS = 2500;
+const MAX_RETRIES = 5;
+
+let lastRequestAt = 0;
+const USED_IMAGE_KEYS = new Set();
+
+function safe(s) { return String(s || '').replace(/[^a-zA-Z0-9_-]+/g, '-').replace(/^-+|-+$/g,'').slice(0,120).toLowerCase() || 'service'; }
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+function field(ext, key) { return ext?.[key]?.value || ext?.[key] || ''; }
+function htmlEscape(s) { return String(s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function licenseText(ext) {
+  const e = ext || {};
+  return ['LicenseShortName','License','UsageTerms','LicenseUrl'].map(k => e[k]?.value || e[k] || '').join(' ');
+}
+function allowedLicense(ext) {
+  const l = licenseText(ext).toLowerCase();
+  if (!l) return false;
+  if (/cc by-nc|cc by-nc-sa|cc by-nc-nd|non-commercial/.test(l)) return false;
+  return /cc by|cc0|public domain|publicdomain|pd mark|gfdl/.test(l);
+}
+function mimeExt(mime) {
+  const m = String(mime || '').toLowerCase();
+  if (m === 'image/jpeg') return 'jpg';
+  if (m === 'image/png') return 'png';
+  if (m === 'image/webp') return 'webp';
+  if (m === 'image/gif') return 'gif';
+  return null;
+}
+
+const GENERIC = new Set(['one','world','service','services','global','local','my','and','the','of','for','with','to','a','an','personal','center','centre','support','help','information','platform']);
+const CONCEPTS = [
+  [/flight|airline|aviation/, ['airplane','aircraft','airport','flight','airline']],
+  [/hotel|lodging|accommodation/, ['hotel','lodging','resort','room']],
+  [/transport|transportation|mobility|trip|parking/, ['transport','bus','train','taxi','car','parking']],
+  [/real.?estate|rent|buy/, ['real estate','house','apartment','property','rent']],
+  [/home|housing|utilities|cleaning|repair|maintenance|moving/, ['home','house','repair','maintenance','cleaning']],
+  [/business|startup|entrepreneur|marketplace/, ['business','company','startup','entrepreneur']],
+  [/job|career|employment|work|professional/, ['job','work','career','office','professional']],
+  [/finance|bank|payment|currency|gold|metals|budget/, ['finance','bank','payment','money','currency']],
+  [/education|course|learning|scholarship|language|research|book/, ['education','student','classroom','learning','book','research']],
+  [/health|doctor|nurse|medical|medicine|pharmacy|dental|vision|mental/, ['doctor','hospital','health','medical','pharmacy']],
+  [/safety|emergency|legal|government|security|privacy|fraud|scam/, ['safety','emergency','security','privacy','law']],
+  [/restaurant|food|grocery|shopping|fashion|electronics|baby|beauty/, ['restaurant','food','shopping','store','market']],
+  [/delivery|courier|parcel/, ['delivery','courier','parcel','logistics']],
+  [/technology|software|internet|telecom|cloud|cybersecurity|connectivity|ai/, ['technology','computer','software','internet','artificial intelligence']],
+  [/family|children|elderly|pets|community|relationship|social/, ['family','community','children','people']],
+  [/sports|fitness/, ['sports','fitness','exercise']],
+  [/entertainment|movie|music|arts|gaming|event|leisure/, ['entertainment','music','movie','arts','event']],
+  [/environment|recycling|sustainability|nature|energy|agriculture|wildlife|animals/, ['environment','nature','recycling','wildlife','renewable energy']],
+  [/map|location|nearby|neighborhood/, ['map','city','location','navigation']],
+  [/weather|climate/, ['weather','climate','forecast']],
+  [/translation|language barrier/, ['translation','language','interpreter']],
+  [/travel|destination|visa|immigration/, ['travel','tourism','passport','immigration']]
+];
+
+function conceptsFor(service) {
+  const text = `${service.name} ${service.category || ''} ${service.domain || ''}`.toLowerCase();
+  for (const [rx, words] of CONCEPTS) if (rx.test(text)) return words;
+  const tokens = String(service.name || '').toLowerCase().split(/[^a-z0-9]+/).filter(t => t.length > 2 && !GENERIC.has(t));
+  return tokens.length ? tokens.slice(0,4) : ['business'];
+}
+
+function scoreCandidate(service, page) {
+  const ii = page.imageinfo?.[0];
+  const ext = ii?.extmetadata || {};
+  const title = String(page.title || '').toLowerCase();
+  const desc = String(field(ext,'ImageDescription')).replace(/<[^>]+>/g,'').toLowerCase();
+  const hay = `${title} ${desc}`;
+  const exactTokens = String(service.name || '').toLowerCase().split(/[^a-z0-9]+/).filter(t => t.length > 2 && !GENERIC.has(t));
+  const concepts = conceptsFor(service);
+  let score = 0;
+  for (const t of exactTokens) {
+    if (title.includes(t)) score += 10;
+    else if (hay.includes(t)) score += 4;
+  }
+  for (const c of concepts) if (hay.includes(c)) score += 6;
+  if (ii?.width >= 700) score += 2;
+  if (ii?.height >= 400) score += 1;
+  if (/logo|icon|screenshot|watermark|diagram|chart|graph|flag|coat of arms|map of|poster|book cover/.test(title)) score -= 30;
+  if (/office|agency|company headquarters/.test(title) && /hotel|restaurant|doctor|flight|book|delivery/.test(service.name.toLowerCase())) score -= 15;
+  return score;
+}
+
+async function limitedFetch(url, options={}) {
+  const now = Date.now();
+  const wait = MIN_DELAY_MS - (now - lastRequestAt);
+  if (wait > 0) await sleep(wait);
+  let attempt = 0;
+  while (true) {
+    lastRequestAt = Date.now();
+    const res = await fetch(url, { ...options, headers: { ...options.headers, 'User-Agent': USER_AGENT, 'Accept': options.headers?.Accept || 'application/json' } });
+    if (res.status !== 429) return res;
+    attempt++;
+    if (attempt > MAX_RETRIES) throw new Error('HTTP 429 after retries');
+    const retryAfter = Number(res.headers.get('retry-after'));
+    const backoff = Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1000 : Math.min(20000, 1500 * (2 ** (attempt - 1)));
+    await sleep(backoff + 250);
+  }
+}
+
+async function fetchJson(url) {
+  const res = await limitedFetch(url, {headers:{'Accept':'application/json'}});
+  if (!res.ok) throw new Error(`HTTP ${res.async function searchCommons(service) {
+  const id = String(service.id || '').toLowerCase();
+  const name = String(service.name || '').trim();
+
+  const groups = [
+    ['scholarship','scholarship student university'],
+    ['flight','airplane aircraft airport flight airline'],
+    ['hotel','hotel lodging accommodation resort'],
+    ['hospitality','hospitality hotel restaurant guesthouse'],
+    ['transport','public transport bus train taxi car transportation'],
+    ['parking','parking car park parking lot'],
+    ['destination','tourist destination landmark tourism vacation'],
+    ['visa','passport visa immigration border'],
+    ['immigration','passport visa immigration border'],
+    ['real-estate','real estate house apartment property'],
+    ['rent-buy','real estate house apartment property rent'],
+    ['home-services','home repair plumbing electrician maintenance'],
+    ['utilities','electricity water utility energy'],
+    ['cleaning','house cleaning cleaning service'],
+    ['repair','repair maintenance tools technician'],
+    ['maintenance','repair maintenance tools technician'],
+    ['relocation','moving house relocation moving truck'],
+    ['moving','moving house relocation moving truck'],
+    ['startup','startup entrepreneur innovation founder'],
+    ['business','business company office entrepreneur'],
+    ['jobs','job employment career office worker'],
+    ['career','job employment career office worker'],
+    ['finance','finance money personal finance financial planning'],
+    ['budget','finance money budgeting personal finance'],
+    ['payment','payment online payment credit card checkout'],
+    ['payments','payment online payment credit card checkout'],
+    ['banking','bank banking financial services'],
+    ['gold','gold precious metals gold bars jewelry'],
+    ['marketplace','marketplace online shopping retail store'],
+    ['products','products online shopping retail store'],
+    ['education','education student classroom learning university'],
+    ['learning','education student classroom learning'],
+    ['courses','course training class skills'],
+    ['research','scientific research researcher laboratory research paper'],
+    ['books','books library reading bookstore'],
+    ['language','translation language interpreter multilingual'],
+    ['translation','translation language interpreter multilingual'],
+    ['doctor','doctor physician medical consultation'],
+    ['nurse','nurse home care caregiver'],
+    ['pharmacy','pharmacy medicine pharmacist'],
+    ['medicines','pharmacy medicine pharmacist'],
+    ['dental','dentist dental clinic teeth'],
+    ['vision','optometrist eye exam glasses'],
+    ['mental','mental health wellbeing counseling'],
+    ['health','healthcare health hospital medical clinic'],
+    ['emergency','emergency safety rescue first responders'],
+    ['safety','emergency safety rescue first responders'],
+    ['legal','legal services law lawyer'],
+    ['government','government office public administration'],
+    ['security','cybersecurity computer security data security'],
+    ['privacy','privacy data security'],
+    ['fraud','fraud prevention scam financial fraud'],
+    ['restaurant','restaurant food dining meal'],
+    ['food','restaurant food dining meal'],
+    ['groceries','grocery supermarket food shopping'],
+    ['fashion','fashion clothing apparel store'],
+    ['electronics','electronics computer store technology'],
+    ['baby','baby children childcare family'],
+    ['children','children childcare family'],
+    ['beauty','beauty salon cosmetics personal care'],
+    ['delivery','delivery courier package logistics'],
+    ['technology','technology computer software internet'],
+    ['software','software computer application technology'],
+    ['internet','internet network connectivity technology'],
+    ['telecommunications','telecom mobile network communications'],
+    ['ai-','artificial intelligence machine learning AI'],
+    ['community','community people social'],
+    ['family','family people children'],
+    ['elderly','elder care senior people'],
+    ['pets','pet animal care'],
+    ['sports','sports fitness exercise'],
+    ['fitness','fitness exercise gym'],
+    ['entertainment','entertainment movie music arts event'],
+    ['movies','movie cinema media'],
+    ['music','music concert musical performance'],
+    ['arts','arts culture museum'],
+    ['gaming','gaming video games'],
+    ['events','events conference festival'],
+    ['environment','environment nature sustainability'],
+    ['recycling','recycling waste sustainability'],
+    ['nature','nature environment wildlife'],
+    ['clean-energy','renewable energy solar power'],
+    ['agriculture','agriculture farming food systems'],
+    ['wildlife','wildlife animals conservation'],
+    ['map','map city location navigation'],
+    ['location','map city location navigation'],
+    ['nearby','nearby local places'],
+    ['weather','weather forecast climate'],
+    ['news','news newspaper journalism'],
+    ['time-zones','world time zones clock'],
+    ['orders','online orders shopping'],
+    ['booking','online booking reservation appointment'],
+    ['appointments','appointment doctor booking'],
+    ['reservations','reservation booking hotel restaurant'],
+    ['invoice','invoice receipt billing'],
+    ['receipt','receipt purchase transaction'],
+    ['refund','refund customer payment'],
+    ['billing','billing subscription payment'],
+    ['analytics','business analytics dashboard data'],
+    ['reviews','customer reviews rating feedback'],
+    ['marketing','digital marketing advertising'],
+    ['support','customer support help desk'],
+    ['complaints','complaints customer service dispute'],
+    ['trust','trust verification fact checking'],
+    ['verification','identity verification verified information'],
+    ['accessibility','accessibility wheelchair inclusive design'],
+    ['identity','identity document passport digital identity'],
+    ['documents','document identity paperwork'],
+    ['profile','mobile app user profile'],
+    ['preferences','mobile app settings preferences'],
+    ['dashboard','mobile app dashboard personal organization'],
+    ['notifications','mobile notifications messaging'],
+    ['calendar','calendar schedule planning'],
+    ['reminders','reminders planning organization'],
+    ['favorites','favorites saved items mobile app']
+  ];
+
+  let concept = '';
+  for (const pair of groups) {
+    if (id.includes(pair[0])) {
+      concept = pair[1];
+      break;
+    }
+  }
+
+  if (!concept) {
+    concept =
+      name + ' ' +
+      String(service.category || '') + ' ' +
+      String(service.domain || '');
+  }
+
+  const query =
+    '"' + name.replace(/"/g, '') + '" ' + concept;
+
+  const url = new URL(
+    'https://api.openverse.org/v1/images/'
+  );
+
+  url.searchParams.set('q', query);
+  url.searchParams.set('page_size', '30');
+  url.searchParams.set('page', '1');
+  url.searchParams.set('mature', 'false');
+  url.searchParams.set('license_type', 'commercial');
+
+  const data = await fetchJson(url);
+
+  const results = Array.isArray(data?.results)
+    ? data.results
+    : [];
+
+  const exact = String(name || '')
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter(x => x.length > 2);
+
+  const concepts = concept
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter(x => x.length > 2);
+
+  const candidates = [];
+
+  for (const item of results) {
+    const key = String(
+      item.id ||
+      item.url ||
+      item.thumbnail ||
+      item.foreign_landing_url ||
+      ''
+    );
+
+    if (!key || USED_IMAGE_KEYS.has(key)) continue;
+    if (!item.thumbnail || !item.url) continue;
+    if (item.isSensitive) continue;
+
+    const width = Number(item.width || 0);
+    const height = Number(item.height || 0);
+
+    if (width < 700 || height < 400) continue;
+
+    const title = String(item.title || '')
+      .toLowerCase();
+
+    const tags = Array.isArray(item.tags)
+      ? item.tags.map(t =>
+          typeof t === 'string'
+            ? t.toLowerCase()
+            : String(t?.name || '').toLowerCase()
+        ).join(' ')
+      : String(item.tags || '').toLowerCase();
+
+    const hay = title + ' ' + tags;
+
+    let score = 0;
+    let strong = 0;
+
+    for (const t of exact) {
+      if (title.includes(t)) {
+        score += 28;
+        strong++;
+      } else if (tags.includes(t)) {
+        score += 18;
+        strong++;
+      }
+    }
+
+    for (const t of concepts) {
+      if (title.includes(t)) {
+        score += 12;
+        strong++;
+      } else if (tags.includes(t)) {
+        score += 8;
+        strong++;
+      }
+    }
+
+    if (width >= 1200) score += 5;
+    if (height >= 700) score += 3;
+
+    if (
+      /logo|icon|screenshot|watermark|diagram|chart|graph|poster|infographic|coat of arms|flag of/i.test(hay)
+    ) {
+      score -= 80;
+    }
+
+    if (
+      /finance|payment|bank|gold/.test(id) &&
+      /doctor|hospital|taxi|aircraft|child|girl|boy/.test(hay)
+    ) {
+      score -= 100;
+    }
+
+    if (
+      /health|doctor|nurse|medical|pharmacy/.test(id) &&
+      /aircraft|taxi|bank|gold/.test(hay)
+    ) {
+      score -= 100;
+    }
+
+    if (
+      /flight|hotel|travel/.test(id) &&
+      /bank|doctor|hospital|pharmacy/.test(hay)
+    ) {
+      score -= 100;
+    }
+
+    candidates.push({
+      item,
+      score,
+      strong,
+      key
+    });
+  }
+
+  candidates.sort(
+    (a,b) => b.score - a.score || b.strong - a.strong
+  );
+
+  const best = candidates.find(
+    c =>
+      c.score >= 30 &&
+      c.strong >= 2 &&
+      !USED_IMAGE_KEYS.has(c.key)
+  );
+
+  if (!best) {
+    throw new Error(
+      'no high-confidence unique image (best=' +
+      (candidates[0]?.score ?? 'none') +
+      ')'
+    );
+  }
+
+  USED_IMAGE_KEYS.add(best.key);
+
+  const item = best.item;
+
+  return {
+    page: {
+      title: item.title || name,
+      imageinfo: [{
+        thumburl: item.thumbnail,
+        url: item.url,
+        descriptionurl:
+          item.foreign_landing_url || item.url,
+        mime: 'image/jpeg',
+        width: item.width,
+        height: item.height,
+        extmetadata: {
+          Artist: {
+            value: item.creator || ''
+          },
+          LicenseShortName: {
+            value: item.license || ''
+          },
+          LicenseUrl: {
+            value: item.license_url || ''
+          }
+        }
+      }]
+    },
+    score: best.score,
+    query
+  };
+}
+score: best.score,
+    query
+  };
+}
+async function downloadImage(url, out) {
+  const res = await limitedFetch(url, {headers:{'Accept':'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'}});
+  if (!res.ok) throw new Error(`image HTTP ${res.status}`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  const ct = String(res.headers.get('content-type') || '').toLowerCase().split(';')[0];
+  if (!/^image\/(jpeg|png|webp|gif)$/.test(ct)) throw new Error(`unsupported image content-type ${ct}`);
+  if (buf.length < 5000) throw new Error('image too small');
+  fs.writeFileSync(out, buf);
+}
+
+function readJsonSafe(file, fallback) {
+  try { return JSON.parse(fs.readFileSync(file,'utf8')); } catch { return fallback; }
+}
+
+(async () => {
+  if (!fs.existsSync(ROOT)) throw new Error(`Project not found: ${ROOT}`);
+  const svcRes = await limitedFetch(API, {headers:{'Accept':'application/json'}});
+  if (!svcRes.ok) throw new Error(`Local services API HTTP ${svcRes.status}`);
+  const payload = await svcRes.json();
+  const services = payload.services || payload.data || [];
+  if (!Array.isArray(services) || services.length !== 285) throw new Error(`Expected 285 services; got ${services.length}`);
+
+  fs.mkdirSync(OUT_DIR,{recursive:true});
+  fs.mkdirSync(DATA_DIR,{recursive:true});
+  const cache = readJsonSafe(CACHE,{version:1,items:{}});
+  const attribution = readJsonSafe(PARTIAL,{});
+  const manifest = {};
+  let okCount = 0;
+
+  for (let i=0;i<services.length;i++) {
+    const service = services[i];
+    const prefix = `[${i+1}/${services.length}] ${service.id}`;
+    const cached = cache.items?.[service.id];
+    try {
+      if (cached?.path && cached?.source && fs.existsSync(path.join(ROOT,cached.path.replace(/^\//,'')))) {
+        manifest[service.id] = cached;
+        okCount++;
+        console.log(`${prefix} CACHED`);
+        continue;
+      }
+      // Never reuse previous partial images: the first run may contain low-relevance candidates. Only v3 cache entries are reusable.
+      const hit = await searchCommons(service);
+      const ii = hit.page.imageinfo[0];
+      const ext = mimeExt(ii.mime);
+      const filename = `${safe(service.id)}.${ext}`;
+      const dest = path.join(OUT_DIR,filename);
+      await downloadImage(ii.thumburl,dest);
+      const em = ii.extmetadata || {};
+      const item = { path:`/assets/service-images/${filename}`, title:hit.page.title, source:ii.descriptionurl || ii.url };
+      manifest[service.id] = item;
+      attribution[service.id] = {
+        serviceId:service.id,
+        serviceName:service.name,
+        domain:service.domain,
+        source:'Wikimedia Commons',
+        fileTitle:hit.page.title,
+        creator:String(field(em,'Artist') || field(em,'Credit') || 'Unknown creator').replace(/<[^>]+>/g,'').trim(),
+        license:String(field(em,'LicenseShortName') || field(em,'License') || 'See source page').replace(/<[^>]+>/g,'').trim(),
+        licenseUrl:field(em,'LicenseUrl') || '',
+        sourceUrl:ii.descriptionurl || ii.url,
+        thumbnailUrl:ii.thumburl,
+        query:hit.query,
+        relevanceScore:hit.score
+      };
+      cache.items[service.id] = item;
+      fs.writeFileSync(CACHE,JSON.stringify(cache,null,2));
+      fs.writeFileSync(PARTIAL,JSON.stringify(attribution,null,2));
+      okCount++;
+      console.log(`${prefix} OK score=${hit.score} ${hit.page.title}`);
+    } catch (e) {
+      console.log(`${prefix} FAIL ${e.message}`);
+    }
+  }
+
+  if (okCount !== 285) throw new Error(`IMAGE_LIBRARY_INCOMPLETE: ${okCount}/285 downloaded. Existing images were not deleted.`);
+
+  fs.writeFileSync(MANIFEST,`window.ONE_WORLD_SERVICE_IMAGES = ${JSON.stringify(manifest)};\n`,'utf8');
+  fs.writeFileSync(ATTRIBUTION,JSON.stringify(attribution,null,2),'utf8');
+  fs.rmSync(PARTIAL,{force:true});
+  const rows = services.map(s=>{const a=attribution[s.id];return `<tr><td>${htmlEscape(s.name)}</td><td><img src="${htmlEscape(manifest[s.id].path)}" loading="lazy"></td><td>${htmlEscape(a.fileTitle)}</td><td>${htmlEscape(a.creator)}</td><td>${htmlEscape(a.license)}</td><td><a href="${htmlEscape(a.sourceUrl)}" target="_blank" rel="noopener">source</a></td></tr>`;}).join('\n');
+  fs.writeFileSync(CREDIT_PAGE,`<!doctype html><meta charset="utf-8"><title>One World Matrix — Image Credits</title><style>body{font-family:system-ui;margin:24px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;vertical-align:top}img{width:180px;height:100px;object-fit:cover;background:#eee}</style><h1>One World Matrix — Service Image Credits</h1><p>Images cached locally from Wikimedia Commons. Verify individual license terms before production redistribution.</p><table><thead><tr><th>Service</th><th>Image</th><th>File</th><th>Creator</th><th>License</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table>`,'utf8');
+
+  // Only after 285/285 succeeds, remove stale files from the new library that are not in the verified manifest.
+  const keepNew = new Set(Object.values(manifest).map(x=>path.basename(x.path)));
+  for (const f of fs.readdirSync(OUT_DIR)) {
+    if (f !== '_image-unavailable.svg' && !keepNew.has(f)) fs.rmSync(path.join(OUT_DIR,f),{force:true});
+  }
+
+  // Only after 285/285 succeeds, remove legacy service artwork that V11 no longer references.
+  const uiPath = path.join(ROOT,'app','js','platform-v11.js');
+  const ui = fs.readFileSync(uiPath,'utf8');
+  if (ui.includes('/assets/l5/')) throw new Error('LEGACY_IMAGE_REFERENCE_REMAINS: cleanup aborted');
+  const oldDir = path.join(ROOT,'app','assets','l5');
+  let removedLegacy = 0;
+  if (fs.existsSync(oldDir)) {
+    for (const f of fs.readdirSync(oldDir)) {
+      if (/\.(svg|png|jpg|jpeg|webp|gif)$/i.test(f)) { fs.rmSync(path.join(oldDir,f),{force:true}); removedLegacy++; }
+    }
+  }
+  console.log(`LEGACY_SERVICE_IMAGES_REMOVED ${removedLegacy}`);
+  console.log(`REAL_SERVICE_IMAGES_OK ${okCount}/285`);
+})();

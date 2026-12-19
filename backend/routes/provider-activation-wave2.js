@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { priorityFor } = require('./provider-priority');
 const { activationForService } = require('../providers/provider-activation');
 const { familyForService, routeByFamily } = require('../providers/provider-family-router');
@@ -41,7 +41,7 @@ function providerHealthMap() {
 }
 
 function rankCandidates() {
-  return ONE_WORLD_MASTER_MAP.services
+  return GLOBAL_SERVICES
     .map(s => ({ service: s, priority: priorityFor(s), activation: activationForService(s.id), family: familyForService(s.id) }))
     .filter(x => ['P0','P1','P2'].includes(x.priority.tier))
     .sort((a,b) => {

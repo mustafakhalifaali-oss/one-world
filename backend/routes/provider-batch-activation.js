@@ -1,6 +1,6 @@
 'use strict';
 
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { priorityFor } = require('./provider-priority');
 const { routeByFamily, familyForService } = require('../providers/provider-family-router');
 const { normalizeProviderResponse } = require('../providers/provider-result-quality');
@@ -108,14 +108,14 @@ async function batchActivationRoute(req, res) {
   const limit = Number.isFinite(limitRaw) && limitRaw > 0 ? Math.min(Math.floor(limitRaw), 10) : 3;
   if (!/^P[0-3]$/.test(tier)) return json(res, 400, { error: 'Invalid tier' });
 
-  const candidates = ONE_WORLD_MASTER_MAP.services
+  const candidates = GLOBAL_SERVICES
     .map(priorityFor)
     .filter(item => item.tier === tier)
     .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
 
   const context = { location, country, lang, limit, query: '', offset: 0, timeoutMs: 5000 };
   const settled = await Promise.all(candidates.map(async item => {
-    const service = ONE_WORLD_MASTER_MAP.services.find(s => s.id === item.id);
+    const service = GLOBAL_SERVICES.find(s => s.id === item.id);
     return runOne(service, context);
   }));
   const results = settled;

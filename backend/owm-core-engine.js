@@ -43,7 +43,7 @@ function normalizeUserRow(row) {
     email: row.email || '',
     full_name: row.full_name || '',
     role: row.role || 'user',
-    country_code: row.country || row.country_code || 'EG',
+    country_code: row.country || row.country_code || '',
     preferred_currency: row.preferred_currency || 'USD',
     preferred_language: row.language || row.preferred_language || 'ar',
     created_at: row.created_at

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صفحة المؤسسة — One World Matrix</title>
+  <link rel="stylesheet" href="/css/owm-global-redesign.css?v=20261130">
+<link rel="stylesheet" href="/css/owm-matrix-redesign.css?v=20261130">
+<link rel="stylesheet" href="/css/owm-matrix-complete.css?v=1">
+</head>
+<body>
+  <main style="max-width:860px;margin:24px auto;padding:16px;display:grid;gap:14px">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+      <h1 id="orgTitle">صفحة المؤسسة المنفردة</h1>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a href="index.html">الرئيسية</a>
+        <a href="provider.html">بوابة المزودين</a>
+        <a href="services.html">الخدمات</a>
+      </div>
+    </div>
+    <div id="orgCard" style="padding:16px;border:1px solid rgba(148,163,184,.25);border-radius:12px;display:grid;gap:10px">
+      <p id="orgInfo">صفحة مستقلة للمؤسسة أو المزود المؤهل/المرخص وفق طبيعة الخدمة.</p>
+      <div id="orgActions" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+    </div>
+  </main>
+  <script>
+    (function () {
+      const params = new URLSearchParams(location.search);
+      const orgId = params.get('id') || 'org-01';
+      document.getElementById('orgTitle').textContent = 'المؤسسة: ' + orgId;
+      document.getElementById('orgInfo').textContent = 'معرّف المؤسسة: ' + orgId + ' — صفحة منفردة خاصة بالمؤسسة وخدماتها المعتمدة.';
+      const actions = document.getElementById('orgActions');
+      actions.appendChild(window.OWM_STANDALONE_ROUTES.createOpenButton('📄 فتح صفحة المجال', 'domain.html'));
+      actions.appendChild(window.OWM_STANDALONE_ROUTES.createOpenButton('📄 فتح صفحة الخدمة', 'service-detail.html'));
+    })();
+  </script>
+<script defer src="/js/owm-matrix-complete.js?v=1"></script>
+</body>
+</html>

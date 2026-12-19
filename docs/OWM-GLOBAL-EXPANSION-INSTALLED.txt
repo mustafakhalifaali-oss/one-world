@@ -1,0 +1,7 @@
+OWM Global Expansion installed at: 2026-12-06T13:39:32+02:00
+Backup: /data/data/com.termux/files/home/one-world/backups/owm-global-expansion-20261206-133923
+Preview: http://127.0.0.1:3000/platform/
+New API: /api/platform/catalog, /api/platform/media/search, /api/platform/fx, /api/platform/currencies, /api/platform/travel/flights/search, /api/platform/integrations
+Database schema changed: NO
+Legacy tables/routes changed: NO
+SnapDeploy deployed: NO

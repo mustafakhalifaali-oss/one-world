@@ -8,6 +8,7 @@ require('../app/data/services.js');
 const { compatibilityRoute } = require('./routes/compatibility-v3');
 const { compatibilityRoute: compatibilityRouteV4 } = require('./routes/compatibility-v4');
 const { healthRoute } = require('./routes/health');
+const { matrixPlatformRoute } = require('./routes/matrix-platform'); // OWM_MATRIX_PLATFORM_ROUTE_WIRED
 const { databaseRoute } = require('./routes/database');
 const { servicesRoute } = require('./routes/services');
 const { coreRoute } = require('./routes/core');
@@ -42,6 +43,8 @@ const { readinessRoute } = require('./routes/readiness');
 const { providerConnectivityRoute } = require('./routes/provider-connectivity');
 const { contractsRoute } = require('./routes/contracts');
 const { runtimeRoute } = require('./routes/service-runtime');
+const { globalIntegrationsRoute } = require('./routes/global-integrations');
+const { operationsCenterRoute } = require('./routes/operations-center');
 const { v1Route } = require('./routes/v1');
 const { v2CoreRoute } = require('./routes/v2-core');
 const {
@@ -176,6 +179,9 @@ const server = http.createServer((req, res) => {
     `http://${req.headers.host || '127.0.0.1'}`
   );
 
+  const handledMatrixPlatform = await matrixPlatformRoute(req, res);
+  if (handledMatrixPlatform !== false) return handledMatrixPlatform;
+
   const handledCompatibility = await compatibilityRoute(req, res);
   if (handledCompatibility !== false) {
     return handledCompatibility;
@@ -186,6 +192,14 @@ const server = http.createServer((req, res) => {
   const handledRuntime = runtimeRoute(req, res);
   if (handledRuntime !== false) {
     return handledRuntime;
+  }
+
+  const handledGlobalIntegrations = await globalIntegrationsRoute(req, res);
+  if (handledGlobalIntegrations !== false) return handledGlobalIntegrations;
+
+  const handledOperationsCenter = await operationsCenterRoute(req, res);
+  if (handledOperationsCenter !== false) {
+    return handledOperationsCenter;
   }
 
   const handledContracts = contractsRoute(req, res);

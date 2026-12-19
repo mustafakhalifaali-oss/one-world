@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { priorityFor } = require('./provider-priority');
 const { activationForService } = require('../providers/provider-activation');
 const { routeByFamily, familyForService } = require('../providers/provider-family-router');
@@ -53,7 +53,7 @@ async function withTimeout(promise, ms) {
 }
 
 function topCandidates(limit) {
-  return ONE_WORLD_MASTER_MAP.services
+  return GLOBAL_SERVICES
     .map(priorityFor)
     .filter(x => x.tier === 'P0' || x.tier === 'P1')
     .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
@@ -167,7 +167,7 @@ async function providerPriorityActivationRoute(req, res) {
 
     const candidates = topCandidates(limit);
     const results = await Promise.all(candidates.map(item => {
-      const service = ONE_WORLD_MASTER_MAP.services.find(s => s.id === item.id);
+      const service = GLOBAL_SERVICES.find(s => s.id === item.id);
       return verifyOne(service, context);
     }));
 

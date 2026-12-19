@@ -1,0 +1,13 @@
+{
+  "version": "image-root-fix-v1",
+  "timestamp": "2026-09-30T04:26:15.352Z",
+  "services": 285,
+  "activeVisuals": 285,
+  "activeRasterVisuals": 0,
+  "patchedServiceImageImplementations": 1,
+  "manifest": "app/data/service-image-manifest.js",
+  "assetDir": "app/assets/service-images",
+  "legacyQuarantine": "one-world-image-root-backup-20260930-072613/legacy-service-images",
+  "backup": "one-world-image-root-backup-20260930-072613",
+  "tests": "PASS"
+}

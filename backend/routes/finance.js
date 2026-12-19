@@ -37,7 +37,7 @@ async function financeRoute(req, res) {
   if (req.method === 'GET' && path === '/api/finance/rates') {
     try {
       const base = (url.searchParams.get('base') || 'USD').toUpperCase();
-      const quotes = (url.searchParams.get('quotes') || 'EUR,GBP,JPY,CNY,EGP,SAR,AED').toUpperCase();
+      const quotes = (url.searchParams.get('quotes') || 'EUR,GBP,JPY,CNY,CAD,AUD,CHF').toUpperCase();
       const data = await latestRates({ base, quotes });
       return json(res, 200, data);
     } catch (error) {

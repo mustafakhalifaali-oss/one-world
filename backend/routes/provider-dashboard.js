@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { activationForService } = require('../providers/provider-activation');
 const { allProviderStatus } = require('../providers/provider-status');
 const { priorityFor } = require('../routes/provider-priority');
@@ -33,7 +33,7 @@ function readinessFor(activation) {
 }
 
 async function buildDashboard({ probe = false } = {}) {
-  const services = ONE_WORLD_MASTER_MAP.services;
+  const services = GLOBAL_SERVICES;
   const providerStatuses = allProviderStatus();
   const providerMap = new Map(providerStatuses.map(p => [p.provider, p]));
   const verification = loadVerification();

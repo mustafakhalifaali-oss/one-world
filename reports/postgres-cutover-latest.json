@@ -1,0 +1,295 @@
+{
+  "startedAt": "2026-11-21T15:25:39.744Z",
+  "stage": "completed",
+  "preflight": {
+    "project": "/data/data/com.termux/files/home/one-world",
+    "node": "v24.18.0",
+    "migrationCount": 6,
+    "migrationFiles": [
+      "001_initial.sql",
+      "003_one_world_repository_compat.sql",
+      "20261103_001_service_readiness.sql",
+      "20261115_001_repository_v2.sql",
+      "20261118_001_payment_webhook_idempotency.sql",
+      "20261119_001_repository_v2_hardening.sql"
+    ],
+    "scannedBackendFiles": 117,
+    "directStoreConsumers": 0,
+    "legacyReadWriteCandidates": 0,
+    "jsonCollections": 21,
+    "totalJsonRecords": 10,
+    "emptyCollections": 17,
+    "skippedNonArrayJson": [
+      {
+        "file": "platform.json",
+        "reason": "top-level JSON is not a collection array"
+      },
+      {
+        "file": "provider-e2e-verification.json",
+        "reason": "top-level JSON is not a collection array"
+      },
+      {
+        "file": "service-readiness-v1.json",
+        "reason": "top-level JSON is not a collection array"
+      }
+    ],
+    "serviceReadinessRegistry": {
+      "found": true,
+      "services": 620,
+      "sha256": "b7f2f6537a3fc38eed3ff18a633e7bdfc342a9c2fcc2ab6f8956b8270aa00330"
+    },
+    "pgDriverAvailable": true,
+    "databaseUrlConfigured": true,
+    "migrationUrlConfigured": true,
+    "currentDriver": "json",
+    "readyForStaging": true
+  },
+  "databaseIdentity": {
+    "database": "neondb",
+    "user": "neondb_owner"
+  },
+  "backupDirectory": "/data/data/com.termux/files/home/one-world/backups/owm-postgres-cutover-20261121-152545377Z",
+  "frozenJsonCollections": 21,
+  "frozenJsonRecords": 10,
+  "skippedNonArrayJson": [
+    {
+      "file": "platform.json",
+      "reason": "top-level JSON is not a collection array"
+    },
+    {
+      "file": "provider-e2e-verification.json",
+      "reason": "top-level JSON is not a collection array"
+    },
+    {
+      "file": "service-readiness-v1.json",
+      "reason": "top-level JSON is not a collection array"
+    }
+  ],
+  "serviceReadinessRegistry": {
+    "found": true,
+    "services": 620,
+    "sha256": "b7f2f6537a3fc38eed3ff18a633e7bdfc342a9c2fcc2ab6f8956b8270aa00330"
+  },
+  "migrations": {
+    "applied": [],
+    "pending": 0,
+    "lock": "acquired",
+    "manifestVerified": true
+  },
+  "serviceReadinessSeed": {
+    "status": "SEEDED",
+    "seeded": 620,
+    "sourceServices": 620
+  },
+  "import": {
+    "mode": "imported",
+    "collections": 21,
+    "records": 10
+  },
+  "parity": [
+    {
+      "collection": "business_listings",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "business_plans",
+      "records": 4,
+      "parity": true
+    },
+    {
+      "collection": "business_subscriptions",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "businesses",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "commission_rules",
+      "records": 3,
+      "parity": true
+    },
+    {
+      "collection": "credits",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "invoices",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "leads",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "notifications",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "orders",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "payment_methods",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "payouts",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "providers",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "requests",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "revenue_records",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "saved",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "sessions",
+      "records": 2,
+      "parity": true
+    },
+    {
+      "collection": "support_tickets",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "transactions",
+      "records": 0,
+      "parity": true
+    },
+    {
+      "collection": "users",
+      "records": 1,
+      "parity": true
+    },
+    {
+      "collection": "wallets",
+      "records": 0,
+      "parity": true
+    }
+  ],
+  "cutoverGate": {
+    "driver": "postgres",
+    "storeReady": true,
+    "atomicReady": true,
+    "cutoverReady": true,
+    "scannedFiles": 117,
+    "directStore": [],
+    "legacyReadWrite": [],
+    "atomicMutate": [
+      "core/repository.js",
+      "routes/core.js",
+      "routes/finance.js",
+      "routes/monetization.js",
+      "routes/payments.js",
+      "routes/product.js",
+      "routes/provider.js"
+    ],
+    "reason": ""
+  },
+  "runtime": {
+    "databaseHttp": 200,
+    "database": {
+      "driver": "postgres",
+      "mode": "postgresql",
+      "productionGrade": false,
+      "configured": true,
+      "driverAvailable": true,
+      "connectionTested": true,
+      "runtimeReady": true,
+      "reason": null
+    },
+    "healthHttp": 200,
+    "health": {
+      "status": "ok",
+      "name": "One World Matrix",
+      "serverTime": "2026-11-21T15:28:40.970Z",
+      "services": 620
+    }
+  },
+  "apiSmoke": [
+    {
+      "path": "/api/v1/health",
+      "expected": 200,
+      "actual": 200,
+      "ok": true,
+      "responseBytes": 96
+    },
+    {
+      "path": "/api/database/status",
+      "expected": 200,
+      "actual": 200,
+      "ok": true,
+      "responseBytes": 177
+    },
+    {
+      "path": "/api/services",
+      "expected": 200,
+      "actual": 200,
+      "ok": true,
+      "responseBytes": 198789
+    },
+    {
+      "path": "/api/business/plans",
+      "expected": 200,
+      "actual": 200,
+      "ok": true,
+      "responseBytes": 837
+    },
+    {
+      "path": "/api/payments/status",
+      "expected": 200,
+      "actual": 200,
+      "ok": true,
+      "responseBytes": 312
+    },
+    {
+      "path": "/api/marketplace/search?limit=5",
+      "expected": 200,
+      "actual": 200,
+      "ok": true,
+      "responseBytes": 35
+    },
+    {
+      "path": "/api/me",
+      "expected": 401,
+      "actual": 401,
+      "ok": true,
+      "responseBytes": 24
+    },
+    {
+      "path": "/api/business/profile",
+      "expected": 401,
+      "actual": 401,
+      "ok": true,
+      "responseBytes": 24
+    }
+  ],
+  "completedAt": "2026-11-21T15:28:42.402Z",
+  "status": "POSTGRES_CUTOVER_SUCCESS"
+}

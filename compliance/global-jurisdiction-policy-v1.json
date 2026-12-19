@@ -1,0 +1,34 @@
+{
+  "name": "One World Matrix Global Jurisdiction Policy Contract V1",
+  "coverage_target": "196+ countries",
+  "status": "COMPLIANCE_READY_TEMPLATE",
+  "principle": "Country eligibility is configuration and legal-review data, not a single hard-coded rule.",
+  "country_policy_fields": {
+    "country_code": "ISO_3166_ALPHA2_OR_INTERNAL",
+    "service_availability": "allow|limited|blocked",
+    "payment_methods": [],
+    "supported_currencies": [],
+    "languages": [],
+    "age_policy": {"min_age": null, "guardian_required": null},
+    "kyc_triggers": ["provider_payout", "regulated_activity", "risk_threshold", "jurisdiction_requirement"],
+    "tax_mode": "country_specific",
+    "privacy_regime": ["GLOBAL_BASELINE"],
+    "data_residency": {"required": false, "regions": []},
+    "cross_border_transfer": {"allowed": true, "mechanism": "LEGAL_REVIEW_REQUIRED"},
+    "health_service_rules": "LEGAL_REVIEW_REQUIRED",
+    "financial_service_rules": "LEGAL_REVIEW_REQUIRED",
+    "marketplace_provider_rules": "LEGAL_REVIEW_REQUIRED",
+    "consumer_protection": "LEGAL_REVIEW_REQUIRED",
+    "support_requirements": "CONFIGURABLE",
+    "last_legal_review_at": null,
+    "review_owner": null
+  },
+  "representative_regimes": {
+    "EU_EEA": {"rights":["access","rectification","erasure","restriction","objection","portability"],"privacy_by_design":true,"transfer_controls":["adequacy","SCC","other_valid_mechanism"]},
+    "UK": {"rights":["access","rectification","erasure","restriction","objection","portability"],"privacy_framework":"UK_GDPR_DPA2018"},
+    "CALIFORNIA_US": {"rights":["know","access","correct","delete","opt_out_sale_sharing","limit_sensitive_use"],"sensitive_data_controls":true},
+    "BRAZIL": {"rights":["information","confirmation","access","correction","anonymization_blocking_deletion","portability","consent_withdrawal","automated_decision_review"]},
+    "AUSTRALIA": {"principles":"APPs","rights":["access","correction"],"cross_border_controls":true},
+    "GLOBAL_BASELINE": {"default_controls":["notice","purpose_limitation","data_minimization","security","retention","access","correction","deletion_request","export_request","consent_ledger","audit_log"]}
+  }
+}

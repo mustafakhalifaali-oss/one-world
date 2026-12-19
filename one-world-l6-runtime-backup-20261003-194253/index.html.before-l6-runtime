@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07131f">
+  <meta name="description" content="One World Matrix — a global digital platform for services, businesses, knowledge, finance and intelligent assistance.">
+  <title>One World Matrix</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/css/platform-v11.css?v=11">
+</head>
+<body>
+  <header class="ow11-header">
+    <div class="ow11-header-inner">
+      <button class="ow11-menu" id="menuBtn" aria-label="Menu">☰</button>
+      <a class="ow11-brand" href="#top" id="brandHome" aria-label="One World Matrix">
+        <span class="ow11-brand-mark">🌏</span>
+        <span class="ow11-brand-copy"><strong>One World</strong><small>MATRIX</small></span>
+      </a>
+      <nav class="ow11-nav" aria-label="Primary navigation">
+        <button data-target="servicesSection">Services</button>
+        <button data-target="businessSection">Business</button>
+        <button data-target="companySection">Company</button>
+      </nav>
+      <div class="ow11-actions">
+        <button class="ow11-action" id="accountBtn" title="Account">👤<span>Account</span></button>
+        <button class="ow11-action" id="businessBtn" title="Business">💼<span>Business</span></button>
+        <button class="ow11-action" id="languageBtn" title="Language">🌐<span>Language</span></button>
+        <button class="ow11-action" id="currencyBtn" title="Currency">💱<span class="currency-code">USD</span></button>
+      </div>
+    </div>
+    <div class="ow11-mobile-drawer" id="mobileDrawer" hidden>
+      <div class="ow11-drawer-grid">
+        <button data-target="servicesSection">Services</button>
+        <button data-target="businessSection">Business</button>
+        <button data-target="companySection">Company</button>
+        <button id="drawerAccount">Account</button>
+        <button id="drawerLanguage">Language</button>
+        <button id="drawerCurrency">Currency</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="ow11-hero ow11-shell">
+      <div class="ow11-hero-copy">
+        <span class="ow11-eyebrow" data-i18n="eyebrow">GLOBAL DIGITAL PLATFORM</span>
+        <h1 data-i18n="heroTitle">One World Matrix</h1>
+        <p data-i18n="heroSub">A connected technology platform for everyday life, work, businesses and intelligent assistance.</p>
+        <div class="ow11-hero-actions">
+          <button class="ow11-primary" id="heroExplore" data-i18n="exploreServices">Explore services</button>
+          <button class="ow11-secondary" id="heroSearch" data-i18n="searchAnything">Search anything</button>
+        </div>
+        <div class="ow11-value-strip">
+          <span data-i18n="secure">Secure</span>
+          <span data-i18n="connected">Connected</span>
+          <span data-i18n="global">Global</span>
+          <span data-i18n="ai">AI-assisted</span>
+        </div>
+      </div>
+      <aside class="ow11-hero-panel">
+        <div class="ow11-panel-head"><span data-i18n="platformStatus">Platform status</span><b id="statusBadge">Connecting</b></div>
+        <p data-i18n="platformStatusText">Live platform services connect through One World capabilities and provider families.</p>
+        <div class="ow11-panel-links">
+          <button data-target="servicesSection" data-i18n="browseServices">Browse services</button>
+          <button data-target="businessSection" data-i18n="businessTools">Business tools</button>
+          <button id="panelAccount" data-i18n="yourAccount">Your account</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="ow11-search ow11-shell" id="searchSection">
+      <div class="ow11-search-wrap">
+        <div class="ow11-search-label" data-i18n="universalSearch">UNIVERSAL SEARCH</div>
+        <div class="ow11-search-row">
+          <input id="globalSearch" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Search services, jobs, doctors, products, universities…" autocomplete="off">
+          <button id="searchBtn" class="ow11-search-button" data-i18n="search">Search</button>
+        </div>
+        <div class="ow11-search-results" id="searchResults" hidden></div>
+      </div>
+    </section>
+
+    <section class="ow11-section ow11-shell" id="servicesSection">
+      <div class="ow11-section-head">
+        <div>
+          <div class="ow11-eyebrow" data-i18n="serviceNetwork">SERVICE NETWORK</div>
+          <h2 data-i18n="servicesTitle">Explore One World by domain</h2>
+          <p data-i18n="servicesSub">Move sideways through the platform. Each area contains its own service network.</p>
+        </div>
+        <button class="ow11-ghost" id="allServicesBtn" data-i18n="allServices">All services</button>
+      </div>
+      <div class="ow11-domain-rail" id="domainRail" aria-label="Service domains"></div>
+      <div class="ow11-service-rails" id="serviceRails"></div>
+    </section>
+
+    <section class="ow11-section ow11-shell" id="liveSection">
+      <div class="ow11-section-head">
+        <div>
+          <div class="ow11-eyebrow" data-i18n="liveNow">LIVE NOW</div>
+          <h2 data-i18n="liveTitle">Live services and current capabilities</h2>
+          <p data-i18n="liveSub">Only connected capabilities are labelled live. Discovery services remain clearly identified.</p>
+        </div>
+        <button class="ow11-ghost" id="refreshLive" data-i18n="refresh">Refresh</button>
+      </div>
+      <div class="ow11-live-rail" id="discoveryRail"></div>
+      <div class="ow11-live-rail" id="liveRail"></div>
+    </section>
+
+    <section class="ow11-section ow11-shell" id="businessSection">
+      <div class="ow11-section-head">
+        <div>
+          <div class="ow11-eyebrow" data-i18n="businessEyebrow">BUSINESS</div>
+          <h2 data-i18n="businessTitle">A business layer built into One World</h2>
+          <p data-i18n="businessSub">Accounts, plans, listings, leads and future payments belong inside the same platform.</p>
+        </div>
+        <button class="ow11-ghost" id="businessOpen" data-i18n="openBusiness">Open business</button>
+      </div>
+      <div class="ow11-business-rail" id="businessRail"></div>
+    </section>
+
+    <section class="ow11-section ow11-shell" id="companySection">
+      <div class="ow11-company-grid">
+        <div>
+          <div class="ow11-eyebrow" data-i18n="companyEyebrow">ONE WORLD MATRIX</div>
+          <h2 data-i18n="companyTitle">A technology company building a connected digital environment.</h2>
+          <p data-i18n="companyText">One World connects services, information, businesses, people and intelligent assistance under one account and one global interface.</p>
+        </div>
+        <div class="ow11-company-cards">
+          <article><b data-i18n="discoverCard">Discover</b><span data-i18n="discoverText">Find services, organizations and opportunities.</span></article>
+          <article><b data-i18n="useCard">Use</b><span data-i18n="useText">Move from discovery into real service workflows.</span></article>
+          <article><b data-i18n="connectCard">Connect</b><span data-i18n="connectText">Bring customers, merchants and institutions together.</span></article>
+          <article><b data-i18n="growCard">Grow</b><span data-i18n="growText">Accounts, subscriptions, business tools and future payments.</span></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ow11-footer">
+    <div class="ow11-shell ow11-footer-grid">
+      <div><strong>One World Matrix</strong><span data-i18n="footerText">Global digital platform for services, business and intelligent assistance.</span></div>
+      <div><b data-i18n="platform">Platform</b><button data-target="servicesSection" data-i18n="services">Services</button><button data-target="businessSection" data-i18n="business">Business</button></div>
+      <div><b data-i18n="company">Company</b><button id="footerAccount" data-i18n="account">Account</button><button id="footerLanguage" data-i18n="language">Language</button><button id="footerContact">Contact us</button></div>
+      <div><b>Safety & Support</b><button id="footerSecurity">Security Center</button><button id="footerComplaints">Complaints & Reports</button><button id="footerPrivacy">Privacy & Protection</button><button id="footerAccessibility">Accessibility</button><button id="footerTerms">Terms & Conditions</button></div>
+      <div><b data-i18n="status">Status</b><span id="footerStatus">—</span></div>
+    </div>
+  </footer>
+
+  <div id="ow11ModalRoot"></div>
+
+  <script src="data/services.js"></script>
+  <script src="data/service-translations.js"></script>
+  <script src="js/locale-catalogs.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/service-options-v2.js?v=2"></script>
+  <script src="js/one-world-service-experience-wave18-2.js?v=19.2"></script>
+  
+<script src="js/platform-v11.js?v=21"></script>
+  <script src="js/service-experience-quality-wave19-2.js?v=19.2.1"></script>
+  <script src="js/service-experience-renderer-wave19.js?v=19.2"></script>
+<script src="js/one-world-visual-root-final.js?v=1"></script>
+  
+<script src="/data/service-image-manifest.js?v=ow-v3"></script>\n<script src="/js/one-world-image-root-v3.js?v=ow-v3"></script>
+  <script src="data/one-world-service-visual-manifest-v4.js?v=4.1790766655577"></script>
+  <script src="js/one-world-image-root-v4.js?v=4.1790766655577"></script>
+    <script src="/js/one-world-service-visual-guard-v5.js?v=5.0.0-20261003-132041" defer></script>
+  </body>
+</html>

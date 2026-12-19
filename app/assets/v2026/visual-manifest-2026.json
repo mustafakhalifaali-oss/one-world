@@ -1,0 +1,301 @@
+{
+  "generatedAt": "2026-11-30T09:57:07.282Z",
+  "totalDomains": 40,
+  "domains": [
+    {
+      "index": 1,
+      "name": "السفر والطيران",
+      "image": "assets/v2026/domains/domain-01.jpg"
+    },
+    {
+      "index": 2,
+      "name": "الفنادق والإقامة",
+      "image": "assets/v2026/domains/domain-02.jpg"
+    },
+    {
+      "index": 3,
+      "name": "النقل والمواصلات",
+      "image": "assets/v2026/domains/domain-03.jpg"
+    },
+    {
+      "index": 4,
+      "name": "الأعمال والشركات",
+      "image": "assets/v2026/domains/domain-04.jpg"
+    },
+    {
+      "index": 5,
+      "name": "التجارة الإلكترونية",
+      "image": "assets/v2026/domains/domain-05.jpg"
+    },
+    {
+      "index": 6,
+      "name": "المنتجات والأسواق",
+      "image": "assets/v2026/domains/domain-06.jpg"
+    },
+    {
+      "index": 7,
+      "name": "العقارات والإيجارات",
+      "image": "assets/v2026/domains/domain-07.jpg"
+    },
+    {
+      "index": 8,
+      "name": "الوظائف والتوظيف",
+      "image": "assets/v2026/domains/domain-08.jpg"
+    },
+    {
+      "index": 9,
+      "name": "التعليم والجامعات",
+      "image": "assets/v2026/domains/domain-09.jpg"
+    },
+    {
+      "index": 10,
+      "name": "الصحة والرعاية الطبية",
+      "image": "assets/v2026/domains/domain-10.jpg"
+    },
+    {
+      "index": 11,
+      "name": "الصيدليات والمنتجات الطبية",
+      "image": "assets/v2026/domains/domain-11.jpg"
+    },
+    {
+      "index": 12,
+      "name": "التكنولوجيا والبرمجيات",
+      "image": "assets/v2026/domains/domain-12.jpg"
+    },
+    {
+      "index": 13,
+      "name": "الذكاء الاصطناعي",
+      "image": "assets/v2026/domains/domain-13.jpg"
+    },
+    {
+      "index": 14,
+      "name": "المال والمدفوعات",
+      "image": "assets/v2026/domains/domain-14.jpg"
+    },
+    {
+      "index": 15,
+      "name": "البنوك والخدمات المالية المسموح بها",
+      "image": "assets/v2026/domains/domain-15.jpg"
+    },
+    {
+      "index": 16,
+      "name": "التأمين",
+      "image": "assets/v2026/domains/domain-16.jpg"
+    },
+    {
+      "index": 17,
+      "name": "الخدمات القانونية",
+      "image": "assets/v2026/domains/domain-17.jpg"
+    },
+    {
+      "index": 18,
+      "name": "الخدمات المهنية والاستشارية",
+      "image": "assets/v2026/domains/domain-18.jpg"
+    },
+    {
+      "index": 19,
+      "name": "الخدمات المنزلية والصيانة",
+      "image": "assets/v2026/domains/domain-19.jpg"
+    },
+    {
+      "index": 20,
+      "name": "الكهرباء والسباكة والتكييف",
+      "image": "assets/v2026/domains/domain-20.jpg"
+    },
+    {
+      "index": 21,
+      "name": "المطاعم والطعام والتوصيل",
+      "image": "assets/v2026/domains/domain-21.jpg"
+    },
+    {
+      "index": 22,
+      "name": "الزراعة والثروة الحيوانية",
+      "image": "assets/v2026/domains/domain-22.jpg"
+    },
+    {
+      "index": 23,
+      "name": "الصناعة والتصنيع",
+      "image": "assets/v2026/domains/domain-23.jpg"
+    },
+    {
+      "index": 24,
+      "name": "الشحن والخدمات اللوجستية",
+      "image": "assets/v2026/domains/domain-24.jpg"
+    },
+    {
+      "index": 25,
+      "name": "التخزين والمستودعات",
+      "image": "assets/v2026/domains/domain-25.jpg"
+    },
+    {
+      "index": 26,
+      "name": "السيارات وقطع الغيار",
+      "image": "assets/v2026/domains/domain-26.jpg"
+    },
+    {
+      "index": 27,
+      "name": "الاتصالات والإنترنت",
+      "image": "assets/v2026/domains/domain-27.jpg"
+    },
+    {
+      "index": 28,
+      "name": "الطاقة والطاقة المتجددة",
+      "image": "assets/v2026/domains/domain-28.jpg"
+    },
+    {
+      "index": 29,
+      "name": "السياحة والفعاليات",
+      "image": "assets/v2026/domains/domain-29.jpg"
+    },
+    {
+      "index": 30,
+      "name": "الرياضة والبطولات",
+      "image": "assets/v2026/domains/domain-30.jpg"
+    },
+    {
+      "index": 31,
+      "name": "الإعلام والترفيه",
+      "image": "assets/v2026/domains/domain-31.jpg"
+    },
+    {
+      "index": 32,
+      "name": "الثقافة والفنون",
+      "image": "assets/v2026/domains/domain-32.jpg"
+    },
+    {
+      "index": 33,
+      "name": "العائلة والأطفال",
+      "image": "assets/v2026/domains/domain-33.jpg"
+    },
+    {
+      "index": 34,
+      "name": "التسوق والموضة والجمال",
+      "image": "assets/v2026/domains/domain-34.jpg"
+    },
+    {
+      "index": 35,
+      "name": "البيئة والاستدامة",
+      "image": "assets/v2026/domains/domain-35.jpg"
+    },
+    {
+      "index": 36,
+      "name": "الخدمات الحكومية والمعلومات العامة المتاحة قانونياً",
+      "image": "assets/v2026/domains/domain-36.jpg"
+    },
+    {
+      "index": 37,
+      "name": "المنظمات والمساعدات الإنسانية",
+      "image": "assets/v2026/domains/domain-37.jpg"
+    },
+    {
+      "index": 38,
+      "name": "الأمن والسلامة والخدمات الطارئة",
+      "image": "assets/v2026/domains/domain-38.jpg"
+    },
+    {
+      "index": 39,
+      "name": "الفرص والاستثمار والأعمال الناشئة",
+      "image": "assets/v2026/domains/domain-39.jpg"
+    },
+    {
+      "index": 40,
+      "name": "الخدمات الرقمية العالمية",
+      "image": "assets/v2026/domains/domain-40.jpg"
+    }
+  ],
+  "offers": [
+    {
+      "index": 1,
+      "title": "عرض الخدمات العالمية المعتمد",
+      "image": "assets/v2026/offers/offer-1.jpg"
+    },
+    {
+      "index": 2,
+      "title": "عرض الأعمال والشركات",
+      "image": "assets/v2026/offers/offer-2.jpg"
+    },
+    {
+      "index": 3,
+      "title": "عرض السفر والضيافة",
+      "image": "assets/v2026/offers/offer-3.jpg"
+    },
+    {
+      "index": 4,
+      "title": "عرض التقنية والذكاء الاصطناعي",
+      "image": "assets/v2026/offers/offer-4.jpg"
+    }
+  ],
+  "mundials": [
+    {
+      "index": 1,
+      "title": "المونديال والبطولات العالمية",
+      "image": "assets/v2026/mundials/mundial-1.jpg"
+    },
+    {
+      "index": 2,
+      "title": "مونديال الابتكار والأعمال",
+      "image": "assets/v2026/mundials/mundial-2.jpg"
+    },
+    {
+      "index": 3,
+      "title": "مونديال الثقافة والسياحة",
+      "image": "assets/v2026/mundials/mundial-3.jpg"
+    }
+  ],
+  "brand": {
+    "emblem": "assets/v2026/brand/owm-emblem-2026.jpg"
+  },
+  "downloadedAt": "2026-11-30T10:00:05.842Z",
+  "downloadedAssetsCount": 48,
+  "ui": [
+    {
+      "key": "ui-hero",
+      "image": "assets/v2026/ui/ui-hero.jpg"
+    },
+    {
+      "key": "ui-ai",
+      "image": "assets/v2026/ui/ui-ai.jpg"
+    },
+    {
+      "key": "ui-finance",
+      "image": "assets/v2026/ui/ui-finance.jpg"
+    },
+    {
+      "key": "ui-vault",
+      "image": "assets/v2026/ui/ui-vault.jpg"
+    },
+    {
+      "key": "ui-business",
+      "image": "assets/v2026/ui/ui-business.jpg"
+    },
+    {
+      "key": "ui-global",
+      "image": "assets/v2026/ui/ui-global.jpg"
+    }
+  ],
+  "pages": {
+    "home": "assets/v2026/pages/home.jpg",
+    "domains": "assets/v2026/pages/domains.jpg",
+    "services": "assets/v2026/pages/services.jpg",
+    "service-detail": "assets/v2026/pages/service-detail.jpg",
+    "discover": "assets/v2026/pages/discover.jpg",
+    "search": "assets/v2026/pages/search.jpg",
+    "ai": "assets/v2026/pages/ai.jpg",
+    "account": "assets/v2026/pages/account.jpg",
+    "profile": "assets/v2026/pages/profile.jpg",
+    "member": "assets/v2026/pages/member.jpg",
+    "organization": "assets/v2026/pages/organization.jpg",
+    "wallet": "assets/v2026/pages/wallet.jpg",
+    "money": "assets/v2026/pages/money.jpg",
+    "currency": "assets/v2026/pages/currency.jpg",
+    "digital-vault": "assets/v2026/pages/digital-vault.jpg",
+    "orders": "assets/v2026/pages/orders.jpg",
+    "cart": "assets/v2026/pages/cart.jpg",
+    "compare": "assets/v2026/pages/compare.jpg",
+    "provider": "assets/v2026/pages/provider.jpg",
+    "workspace": "assets/v2026/pages/workspace.jpg",
+    "support": "assets/v2026/pages/support.jpg",
+    "map": "assets/v2026/pages/map.jpg"
+  },
+  "updatedAppAssetsAt": "2026-11-30T10:04:56.455Z"
+}

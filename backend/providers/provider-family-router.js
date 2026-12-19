@@ -86,7 +86,7 @@ async function routeByFamily({
   if (service === 'global-currency-exchange') {
     const data = await latestRates({
       base: 'USD',
-      quotes: 'EUR,GBP,EGP,SAR,AED,JPY,CNY'
+      quotes: 'EUR,GBP,JPY,CNY,CAD,AUD,CHF'
     });
     return { family: 'finance-data', capability: 'LIVE_DATA', provider: 'frankfurter', ...data };
   }

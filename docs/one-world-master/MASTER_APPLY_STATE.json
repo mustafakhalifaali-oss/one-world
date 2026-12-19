@@ -1,0 +1,9 @@
+{
+  "artifact":"ONE_WORLD_MASTER_APPLY_WAVE14",
+  "state":"APPLIED_ARTIFACTS_STAGED",
+  "root":"/data/data/com.termux/files/home/one-world-github",
+  "recovery":"/data/data/com.termux/files/home/one-world-github/.recovery/MASTER-WAVE14-20260912-173143",
+  "canonicalServices":285,
+  "numericCeiling":null,
+  "note":"Generated artifacts are staged with recovery. Provider execution and server route registration remain capability-gated integration work; no artifact is marked live solely by being present."
+}

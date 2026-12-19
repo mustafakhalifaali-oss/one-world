@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حجز تذاكر الطيران — تفاصيل الخدمة — One World Matrix</title>
+  <link rel="stylesheet" href="css/owm-matrix-design.css?v=20261130.2" />
+  <style>
+    .owm-detail-wrap { max-width: 1120px; margin: 20px auto 40px; padding: 0 20px; }
+    .owm-breadcrumb { font-size: 13px; color: var(--text-muted); margin-bottom: 14px; display: flex; gap: 6px; align-items: center; }
+    .owm-detail-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glow);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+    }
+    .owm-detail-top {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .owm-detail-img-box {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      height: 260px;
+    }
+    .owm-detail-img-box img { width: 100%; height: 100%; object-fit: cover; }
+    .owm-status-row { display: flex; align-items: center; gap: 10px; margin: 10px 0 14px; flex-wrap: wrap; }
+    .owm-pill-available {
+      background: var(--green-badge);
+      color: var(--green-text);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .owm-features-list { list-style: none; display: grid; gap: 8px; margin: 14px 0 18px; font-size: 14px; color: var(--text-sub); }
+    .owm-price-label { font-size: 12px; color: var(--text-muted); }
+    .owm-price-val { font-size: 32px; font-weight: 900; color: #ffffff; line-height: 1.1; margin-bottom: 14px; }
+    .owm-book-row { display: flex; align-items: center; gap: 12px; }
+    .owm-book-btn {
+      flex: 1;
+      max-width: 240px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: none;
+      background: var(--blue-btn);
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .owm-fav-btn {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(15, 31, 56, 0.8);
+      color: var(--text-main);
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .owm-tabs-bar {
+      display: flex;
+      gap: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-top: 24px;
+      padding-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .owm-tab-btn {
+      padding: 8px 18px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .owm-tab-btn.active {
+      background: rgba(0, 136, 255, 0.2);
+      color: #ffffff;
+      border-color: var(--border-glow);
+    }
+    .owm-tab-panel { padding-top: 16px; font-size: 14px; color: var(--text-sub); }
+    @media (max-width: 820px) { .owm-detail-top { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="owm-header">
+    <div class="owm-header-inner">
+      <a href="index.html" class="owm-logo" aria-label="One World Matrix">
+        <svg width="38" height="38" viewBox="0 0 44 44" fill="none">
+          <circle cx="22" cy="22" r="19" stroke="#00d2ff" stroke-width="1.8"/>
+          <ellipse cx="22" cy="22" rx="10" ry="19" stroke="#38bdf8" stroke-width="1.2"/>
+          <ellipse cx="22" cy="22" rx="19" ry="9" stroke="#38bdf8" stroke-width="1.2"/>
+          <circle cx="22" cy="22" r="3" fill="#00d2ff"/>
+        </svg>
+        <div class="owm-logo-text">
+          <span>ONE WORLD</span>
+          <span>MATRIX</span>
+        </div>
+      </a>
+      <nav class="owm-nav-links" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="domain.html">المجالات</a>
+        <a href="services.html">الخدمات</a>
+        <a href="discover.html">السوق</a>
+        <a href="workspace.html">الأعمال</a>
+        <a href="orders.html">الطلبات</a>
+      </nav>
+      <div class="owm-header-actions">
+        <a href="search.html" class="owm-icon-btn" title="بحث">🔍</a>
+        <a href="account.html"><img src="assets/matrix-ui/user-avatar.jpg" alt="حسابي" class="owm-avatar" /></a>
+      </div>
+      <button class="owm-mobile-menu-btn" type="button" onclick="location.href='domain.html'" aria-label="القائمة">☰</button>
+    </div>
+  </header>
+
+  <main class="owm-detail-wrap">
+    <div class="owm-breadcrumb">
+      <a href="index.html">الرئيسية</a> &gt;
+      <a href="services.html">الخدمات</a> &gt;
+      <a href="domain.html?domain=السفر%20والطيران">السفر والطيران</a>
+    </div>
+
+    <div class="owm-detail-card">
+      <div class="owm-detail-top">
+        <div class="owm-detail-img-box">
+          <img src="assets/matrix-ui/cat-travel.jpg" alt="حجز تذاكر الطيران" />
+        </div>
+
+        <div>
+          <h1 style="font-size:26px;font-weight:900;color:#fff">حجز تذاكر الطيران</h1>
+          <div class="owm-status-row">
+            <span style="color:#fbbf24;font-weight:800">★ 4.8 (12.5K)</span>
+            <span class="owm-pill-available">متاحة</span>
+          </div>
+          <p style="font-size:14px;color:var(--text-sub)">
+            احجز رحلاتك إلى أي وجهة في العالم بأفضل الأسعار ومع خدمات مميزة.
+          </p>
+
+          <ul class="owm-features-list">
+            <li>✔ أسعار تنافسية</li>
+            <li>↩ إلغاء مرن</li>
+            <li>🎧 دعم 24/7</li>
+          </ul>
+
+          <div class="owm-price-label">ابتداءً من</div>
+          <div class="owm-price-val">$299</div>
+
+          <div class="owm-book-row">
+            <button type="button" class="owm-book-btn" onclick="alert('تمت إضافة طلب الخدمة إلى سلة الطلبات للمراجعة.')">🛒 احجز الآن</button>
+            <button type="button" class="owm-fav-btn" aria-label="إضافة إلى المفضلة">♡</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="owm-tabs-bar" role="tablist">
+        <button type="button" class="owm-tab-btn active" data-tab="details">التفاصيل</button>
+        <button type="button" class="owm-tab-btn" data-tab="reviews">التقييمات</button>
+        <button type="button" class="owm-tab-btn" data-tab="provider">مقدم الخدمة</button>
+        <button type="button" class="owm-tab-btn" data-tab="faq">الأسئلة الشائعة</button>
+      </div>
+
+      <div id="tabContent" class="owm-tab-panel">
+        تُعرض هنا الشروط والعمولات الواضحة لكل عرض (Offer/Listing) مرتبط بهذه الخدمة قبل إتمام الحجز.
+      </div>
+    </div>
+  </main>
+
+  
+
+  <script>
+    const tabTexts = {
+      details: "تُعرض هنا الشروط والعمولات الواضحة لكل عرض (Offer/Listing) مرتبط بهذه الخدمة قبل إتمام الحجز.",
+      reviews: "تقييمات العملاء الموثقة على العروض المنفذة عبر المنصة.",
+      provider: "يمكنك الانتقال إلى صفحة تفاصيل مقدم الخدمة للاطلاع على بيانات الاعتماد والعروض المتاحة.",
+      faq: "تختلف سياسات الإلغاء والتعديل حسب شروط مقدم الخدمة وشركة الطيران أو العرض المحدد."
+    };
+    document.querySelectorAll(".owm-tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".owm-tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tabContent").textContent = tabTexts[btn.dataset.tab] || "";
+      });
+    });
+  </script>
+  <nav class="owm-bottom-nav" aria-label="التنقل السفلي">
+    <a href="index.html"><span>🏠</span><span>الرئيسية</span></a>
+    <a href="domain.html"><span>🧭</span><span>استكشف</span></a>
+    <a href="orders.html"><span>📋</span><span>الطلبات</span></a>
+    <a href="messages.html"><span>✉️</span><span>الرسائل</span></a>
+    <a href="account.html"><span>👤</span><span>حسابي</span></a>
+  </nav>
+</body>
+</html>

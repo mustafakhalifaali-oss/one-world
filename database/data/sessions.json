@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ses_1790444031971_sd0qua",
+    "token": "fc11fe4fb2a3438d1674f84f9180ba39151966ef86f1d4e8a623b66765b73f26",
+    "userId": "usr_1786829997003_ouqnxj",
+    "createdAt": "2026-09-26T17:33:51.971Z",
+    "expiresAt": "2026-10-03T17:33:51.971Z"
+  },
+  {
+    "id": "ses_1790444032225_sthi8m",
+    "token": "e9235d0ec30ae3ae491ded84c6d1651a8b7bd2af7bda4e82c3f0ae5d1e01f0db",
+    "userId": "usr_1786829997003_ouqnxj",
+    "createdAt": "2026-09-26T17:33:52.225Z",
+    "expiresAt": "2026-10-03T17:33:52.225Z"
+  }
+]

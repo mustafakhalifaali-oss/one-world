@@ -1,6 +1,6 @@
 'use strict';
 
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { activationForService } = require('../providers/provider-activation');
 const { priorityFor } = require('./provider-priority');
 const { allProviderStatus } = require('../providers/provider-status');
@@ -16,7 +16,7 @@ function json(res, status, data) {
 function buildReadiness() {
   const providers = allProviderStatus();
   const providerMap = new Map(providers.map(p => [p.provider, p]));
-  const services = ONE_WORLD_MASTER_MAP.services.map(service => {
+  const services = GLOBAL_SERVICES.map(service => {
     const priority = priorityFor(service);
     const activation = activationForService(service.id);
     const candidates = (activation.candidates || []).map(c => ({

@@ -1,6 +1,7 @@
 'use strict';
 
 const { OwmRepository, OwmError, handleApiError } = require('../owm-core-engine');
+const { latestRates } = require('../providers/frankfurter');
 
 const repo = new OwmRepository();
 let initPromise = null;
@@ -72,15 +73,6 @@ const ALL_13_DOMAINS = [
   { slug: 'events-media', ar: 'الفعاليات والإعلام', en: 'Events & Media' }
 ];
 
-const REFERENCE_FX_USD = {
-  USD: 1,
-  EUR: 0.92,
-  GBP: 0.79,
-  EGP: 49.5,
-  SAR: 3.75,
-  AED: 3.67
-};
-
 async function v2CoreRoute(req, res) {
   const url = new URL(req.url, `http://${req.headers.host || '127.0.0.1'}`);
   const pathname = url.pathname;
@@ -112,20 +104,27 @@ async function v2CoreRoute(req, res) {
     }
 
     if (req.method === 'GET' && pathname === '/api/v2/fx-rates') {
-      const base = String(url.searchParams.get('base') || 'USD').toUpperCase();
-      const baseRate = REFERENCE_FX_USD[base] || 1;
-      const rates = {};
-      for (const [k, v] of Object.entries(REFERENCE_FX_USD)) {
-        rates[k] = Number((v / baseRate).toFixed(4));
+      try {
+        const base = String(url.searchParams.get('base') || 'USD').toUpperCase();
+        const quotes = String(url.searchParams.get('quotes') || 'EUR,GBP,JPY,CNY,CAD,AUD,CHF')
+          .toUpperCase().split(',').map(value => value.trim()).filter(value => /^[A-Z]{3}$/.test(value)).slice(0, 10);
+        if (!/^[A-Z]{3}$/.test(base) || !quotes.length) {
+          return sendJson(res, 400, { ok: false, error: 'INVALID_CURRENCY_SELECTION' });
+        }
+        const data = await latestRates({ base, quotes: quotes.join(',') });
+        return sendJson(res, 200, {
+          ok: true,
+          base,
+          source: data.provider,
+          indicative: true,
+          liveProviderConfigured: true,
+          disclaimer: 'Reference FX only; not a bank, cash, card, transfer or payment quote.',
+          updatedAt: new Date().toISOString(),
+          rates: Object.fromEntries((data.results || []).map(row => [row.quote, Number(row.rate)]))
+        });
+      } catch (error) {
+        return sendJson(res, 502, { ok: false, error: 'FX_REFERENCE_UNAVAILABLE', message: error.message || 'Reference rates unavailable' });
       }
-      return sendJson(res, 200, {
-        ok: true,
-        base,
-        source: 'owm_reference_table_2026',
-        liveProviderConfigured: false,
-        updatedAt: new Date().toISOString(),
-        rates
-      });
     }
 
     if (req.method === 'GET' && pathname === '/api/v2/subscriptions/plans') {

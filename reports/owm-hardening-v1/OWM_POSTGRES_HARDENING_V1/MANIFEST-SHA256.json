@@ -1,0 +1,8 @@
+{
+  "patch/backend/core/repository.js": "58b63e407d86b89ecbde6d3d29c7bb57be849d080ab8a664f8c385efe07a9ace",
+  "patch/backend/core/postgres.js": "5f6ee1240ab5c2f4802185b4c817eb00deddaad84e4f0bd93d7acb4c0120451d",
+  "patch/backend/core/postgres-cutover-gate.js": "786c0e97f975dd83b1f0acac4706b6b06edacd7e88156d28562fb2bed1bebb9d",
+  "patch/database/migrations/20261115_001_repository_v2.sql": "2186e9b9abf49313a23869d09b75ed5100c30f8a9d15d03b573e2a7b4b6bd27c",
+  "README-AR.md": "b70a0659142a9d2b85db277aa656950910fb61caa87d8384e5cd416971d45e7a",
+  "install.sh": "8bf3f98704862fd5f8f93eeb5a6c29df95d2fc0d94172683074d8b5cc83c3992"
+}

@@ -1,0 +1,14 @@
+PATCH=OWM_POSTGRES_HARDENING_V1
+UTC=20261115T165635Z
+BACKUP=/data/data/com.termux/files/home/one-world/reports/postgres-hardening-v1-20261115T165635Z/backup
+NODE_SYNTAX=PASS
+PROTECTED_CATALOG_HASHES=PASS
+DATABASE_DRIVER=UNCHANGED
+MIGRATIONS_EXECUTED=NO
+JSON_TO_POSTGRES_TRANSFER=NOT_PERFORMED
+CUTOVER_APPROVAL=NOT_SET
+FILES_CHANGED:
+backend/core/repository.js
+backend/core/postgres.js
+backend/core/postgres-cutover-gate.js
+database/migrations/20261115_001_repository_v2.sql

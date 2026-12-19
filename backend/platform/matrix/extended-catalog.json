@@ -1,0 +1,4122 @@
+{
+  "version": 1,
+  "product": "One World Matrix",
+  "purpose": "Curated service taxonomy and discovery catalogue; entries describe service types, not active providers or verified live offers.",
+  "domains": [
+    {
+      "id": "domain.travel_mobility",
+      "slug": "travel-mobility",
+      "name": {
+        "en": "Travel & Mobility",
+        "ar": "السفر والتنقل"
+      },
+      "sortOrder": 10,
+      "description": {
+        "ar": "خدمات السفر والتنقل الدولي وحلول الرحلات للأفراد والأعمال.",
+        "en": "Travel planning, mobility and trip services for individuals and businesses."
+      },
+      "imageQuery": "international travel airport airplanes tourism",
+      "serviceOptions": [
+        {
+          "id": "travel-mobility-1",
+          "ar": "حجز تذاكر الطيران",
+          "en": "Flight booking"
+        },
+        {
+          "id": "travel-mobility-2",
+          "ar": "مقارنة الرحلات",
+          "en": "Flight comparison"
+        },
+        {
+          "id": "travel-mobility-3",
+          "ar": "تخطيط برامج السفر",
+          "en": "Travel itinerary planning"
+        },
+        {
+          "id": "travel-mobility-4",
+          "ar": "معلومات التأشيرات",
+          "en": "Visa information"
+        },
+        {
+          "id": "travel-mobility-5",
+          "ar": "خدمات المطارات",
+          "en": "Airport services"
+        },
+        {
+          "id": "travel-mobility-6",
+          "ar": "نقل من وإلى المطار",
+          "en": "Airport transfers"
+        },
+        {
+          "id": "travel-mobility-7",
+          "ar": "السفر العائلي",
+          "en": "Family travel"
+        },
+        {
+          "id": "travel-mobility-8",
+          "ar": "سفر الأعمال والمؤتمرات",
+          "en": "Business and conference travel"
+        },
+        {
+          "id": "travel-mobility-9",
+          "ar": "إدارة رحلات الشركات",
+          "en": "Corporate travel management"
+        },
+        {
+          "id": "travel-mobility-10",
+          "ar": "تأمين السفر",
+          "en": "Travel insurance"
+        },
+        {
+          "id": "travel-mobility-11",
+          "ar": "مساعدة الأمتعة",
+          "en": "Baggage assistance"
+        },
+        {
+          "id": "travel-mobility-12",
+          "ar": "خدمات السفر لذوي الإعاقة",
+          "en": "Accessible travel services"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "وكالات السفر",
+          "مزودو النقل",
+          "شركات الطيران",
+          "منظمو الرحلات"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص السفر والتنقل",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Travel & Mobility opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.accommodation",
+      "slug": "accommodation",
+      "name": {
+        "en": "Accommodation & Hospitality",
+        "ar": "الإقامة والضيافة"
+      },
+      "sortOrder": 20,
+      "description": {
+        "ar": "خيارات الإقامة والضيافة قصيرة وطويلة الأجل للأفراد والشركات.",
+        "en": "Short- and long-stay accommodation and hospitality services."
+      },
+      "imageQuery": "modern hotel room hospitality resort apartment",
+      "serviceOptions": [
+        {
+          "id": "accommodation-1",
+          "ar": "حجز الفنادق",
+          "en": "Hotel reservations"
+        },
+        {
+          "id": "accommodation-2",
+          "ar": "الشقق الفندقية",
+          "en": "Serviced apartments"
+        },
+        {
+          "id": "accommodation-3",
+          "ar": "الإيجارات قصيرة الأجل",
+          "en": "Short-term rentals"
+        },
+        {
+          "id": "accommodation-4",
+          "ar": "بيوت العطلات",
+          "en": "Holiday homes"
+        },
+        {
+          "id": "accommodation-5",
+          "ar": "الإقامة طويلة الأجل",
+          "en": "Long-stay accommodation"
+        },
+        {
+          "id": "accommodation-6",
+          "ar": "إدارة الحجوزات",
+          "en": "Reservation management"
+        },
+        {
+          "id": "accommodation-7",
+          "ar": "خدمات الاستقبال",
+          "en": "Guest reception"
+        },
+        {
+          "id": "accommodation-8",
+          "ar": "تنظيف الغرف",
+          "en": "Room housekeeping"
+        },
+        {
+          "id": "accommodation-9",
+          "ar": "إدارة المنشآت الفندقية",
+          "en": "Hospitality property management"
+        },
+        {
+          "id": "accommodation-10",
+          "ar": "إقامة الشركات",
+          "en": "Corporate stays"
+        },
+        {
+          "id": "accommodation-11",
+          "ar": "إقامة المؤتمرات",
+          "en": "Conference accommodation"
+        },
+        {
+          "id": "accommodation-12",
+          "ar": "خدمات الضيافة",
+          "en": "Hospitality services"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "الفنادق",
+          "الشقق الفندقية",
+          "بيوت الضيافة",
+          "مديرو العقارات"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الإقامة والضيافة",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Accommodation & Hospitality opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.transport_logistics",
+      "slug": "transport-logistics",
+      "name": {
+        "en": "Transport & Logistics",
+        "ar": "النقل والخدمات اللوجستية"
+      },
+      "sortOrder": 30,
+      "description": {
+        "ar": "حلول النقل البري والتنقل الحضري وإدارة الأساطيل والخدمات اللوجستية.",
+        "en": "Ground transport, urban mobility, fleet and logistics solutions."
+      },
+      "imageQuery": "urban transport electric buses logistics fleet",
+      "serviceOptions": [
+        {
+          "id": "transport-logistics-1",
+          "ar": "النقل الخاص",
+          "en": "Private transport"
+        },
+        {
+          "id": "transport-logistics-2",
+          "ar": "سيارات الأجرة",
+          "en": "Taxi services"
+        },
+        {
+          "id": "transport-logistics-3",
+          "ar": "النقل المشترك",
+          "en": "Ride sharing"
+        },
+        {
+          "id": "transport-logistics-4",
+          "ar": "نقل الشركات",
+          "en": "Corporate transport"
+        },
+        {
+          "id": "transport-logistics-5",
+          "ar": "نقل ذوي الإعاقة",
+          "en": "Accessible transport"
+        },
+        {
+          "id": "transport-logistics-6",
+          "ar": "إدارة الأساطيل",
+          "en": "Fleet management"
+        },
+        {
+          "id": "transport-logistics-7",
+          "ar": "تأجير المركبات",
+          "en": "Vehicle rental"
+        },
+        {
+          "id": "transport-logistics-8",
+          "ar": "النقل بين المدن",
+          "en": "Intercity transport"
+        },
+        {
+          "id": "transport-logistics-9",
+          "ar": "النقل المدرسي",
+          "en": "School transport"
+        },
+        {
+          "id": "transport-logistics-10",
+          "ar": "النقل الطبي",
+          "en": "Medical transport"
+        },
+        {
+          "id": "transport-logistics-11",
+          "ar": "تخطيط المسارات",
+          "en": "Route planning"
+        },
+        {
+          "id": "transport-logistics-12",
+          "ar": "خدمات السائقين",
+          "en": "Driver services"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات النقل",
+          "مشغلو الأساطيل",
+          "السائقون",
+          "خدمات التأجير"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص النقل والخدمات اللوجستية",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Transport & Logistics opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.healthcare",
+      "slug": "healthcare",
+      "name": {
+        "en": "Healthcare & Wellness",
+        "ar": "الصحة والعافية"
+      },
+      "sortOrder": 40,
+      "description": {
+        "ar": "اكتشاف خدمات الرعاية الصحية والعيادات والمتخصصين والرعاية المنزلية.",
+        "en": "Discover healthcare providers, clinics, specialists and home care."
+      },
+      "imageQuery": "modern healthcare hospital doctor medical clinic",
+      "serviceOptions": [
+        {
+          "id": "healthcare-1",
+          "ar": "حجز الأطباء",
+          "en": "Doctor appointments"
+        },
+        {
+          "id": "healthcare-2",
+          "ar": "العيادات التخصصية",
+          "en": "Specialist clinics"
+        },
+        {
+          "id": "healthcare-3",
+          "ar": "المستشفيات",
+          "en": "Hospitals"
+        },
+        {
+          "id": "healthcare-4",
+          "ar": "الرعاية المنزلية",
+          "en": "Home healthcare"
+        },
+        {
+          "id": "healthcare-5",
+          "ar": "التمريض المنزلي",
+          "en": "Home nursing"
+        },
+        {
+          "id": "healthcare-6",
+          "ar": "العلاج الطبيعي",
+          "en": "Physiotherapy"
+        },
+        {
+          "id": "healthcare-7",
+          "ar": "الصحة النفسية",
+          "en": "Mental health services"
+        },
+        {
+          "id": "healthcare-8",
+          "ar": "طب الأسنان",
+          "en": "Dental care"
+        },
+        {
+          "id": "healthcare-9",
+          "ar": "الفحوصات الطبية",
+          "en": "Medical tests"
+        },
+        {
+          "id": "healthcare-10",
+          "ar": "التطبيب عن بعد",
+          "en": "Telemedicine"
+        },
+        {
+          "id": "healthcare-11",
+          "ar": "الرعاية الوقائية",
+          "en": "Preventive care"
+        },
+        {
+          "id": "healthcare-12",
+          "ar": "إدارة المواعيد",
+          "en": "Appointment management"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "المستشفيات",
+          "العيادات",
+          "الأطباء",
+          "مراكز الرعاية"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الصحة والعافية",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Healthcare & Wellness opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.pharmacy",
+      "slug": "pharmacy",
+      "name": {
+        "en": "Pharmacy & Medical Supplies",
+        "ar": "الصيدلة والمستلزمات الطبية"
+      },
+      "sortOrder": 50,
+      "description": {
+        "ar": "الصيدليات والمستلزمات الطبية والمنتجات الصحية ضمن القوانين المحلية.",
+        "en": "Pharmacies, medical supplies and health products subject to local law."
+      },
+      "imageQuery": "pharmacy shelves medical supplies healthcare",
+      "serviceOptions": [
+        {
+          "id": "pharmacy-1",
+          "ar": "البحث عن الصيدليات",
+          "en": "Pharmacy discovery"
+        },
+        {
+          "id": "pharmacy-2",
+          "ar": "توافر الأدوية",
+          "en": "Medicine availability"
+        },
+        {
+          "id": "pharmacy-3",
+          "ar": "مستلزمات الإسعافات الأولية",
+          "en": "First-aid supplies"
+        },
+        {
+          "id": "pharmacy-4",
+          "ar": "الأجهزة الطبية المنزلية",
+          "en": "Home medical devices"
+        },
+        {
+          "id": "pharmacy-5",
+          "ar": "مستلزمات الرعاية",
+          "en": "Care supplies"
+        },
+        {
+          "id": "pharmacy-6",
+          "ar": "المستلزمات المخبرية",
+          "en": "Laboratory supplies"
+        },
+        {
+          "id": "pharmacy-7",
+          "ar": "مستلزمات العناية",
+          "en": "Personal care products"
+        },
+        {
+          "id": "pharmacy-8",
+          "ar": "توصيل المنتجات المسموح بها",
+          "en": "Permitted product delivery"
+        },
+        {
+          "id": "pharmacy-9",
+          "ar": "مقارنة المستلزمات",
+          "en": "Supply comparison"
+        },
+        {
+          "id": "pharmacy-10",
+          "ar": "إدارة طلبات الصيدليات",
+          "en": "Pharmacy order management"
+        },
+        {
+          "id": "pharmacy-11",
+          "ar": "مستلزمات ذوي الإعاقة",
+          "en": "Accessibility equipment"
+        },
+        {
+          "id": "pharmacy-12",
+          "ar": "معلومات الاستخدام المعتمدة",
+          "en": "Approved usage information"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "الصيدليات المرخصة",
+          "موردو المستلزمات",
+          "متاجر الأجهزة الطبية",
+          "الموزعون"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الصيدلة والمستلزمات الطبية",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Pharmacy & Medical Supplies opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.education",
+      "slug": "education",
+      "name": {
+        "en": "Education & Skills",
+        "ar": "التعليم والمهارات"
+      },
+      "sortOrder": 60,
+      "description": {
+        "ar": "التعليم الأكاديمي والمهني والتعلم المستمر واكتساب المهارات.",
+        "en": "Academic, vocational and lifelong learning services."
+      },
+      "imageQuery": "university campus students classroom learning",
+      "serviceOptions": [
+        {
+          "id": "education-1",
+          "ar": "البحث عن الجامعات",
+          "en": "University discovery"
+        },
+        {
+          "id": "education-2",
+          "ar": "المدارس والمعاهد",
+          "en": "Schools and institutes"
+        },
+        {
+          "id": "education-3",
+          "ar": "الدورات الإلكترونية",
+          "en": "Online courses"
+        },
+        {
+          "id": "education-4",
+          "ar": "مدرسون خصوصيون",
+          "en": "Private tutors"
+        },
+        {
+          "id": "education-5",
+          "ar": "تعلم اللغات",
+          "en": "Language learning"
+        },
+        {
+          "id": "education-6",
+          "ar": "التدريب المهني",
+          "en": "Vocational training"
+        },
+        {
+          "id": "education-7",
+          "ar": "المنح الدراسية",
+          "en": "Scholarships"
+        },
+        {
+          "id": "education-8",
+          "ar": "الإرشاد الأكاديمي",
+          "en": "Academic advising"
+        },
+        {
+          "id": "education-9",
+          "ar": "التحضير للاختبارات",
+          "en": "Exam preparation"
+        },
+        {
+          "id": "education-10",
+          "ar": "التعليم التنفيذي",
+          "en": "Executive education"
+        },
+        {
+          "id": "education-11",
+          "ar": "التدريب التقني",
+          "en": "Technical bootcamps"
+        },
+        {
+          "id": "education-12",
+          "ar": "الشهادات المهنية",
+          "en": "Professional certifications"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "الجامعات",
+          "المدارس",
+          "منصات التعليم",
+          "المدربون"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص التعليم والمهارات",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Education & Skills opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.jobs_careers",
+      "slug": "jobs-careers",
+      "name": {
+        "en": "Jobs & Careers",
+        "ar": "الوظائف والمسارات المهنية"
+      },
+      "sortOrder": 70,
+      "description": {
+        "ar": "الوظائف والتوظيف والعمل الحر والمسارات المهنية وبناء المهارات.",
+        "en": "Employment, recruitment, freelancing, careers and skills development."
+      },
+      "imageQuery": "modern professional team working office recruitment",
+      "serviceOptions": [
+        {
+          "id": "jobs-careers-1",
+          "ar": "البحث عن الوظائف",
+          "en": "Job search"
+        },
+        {
+          "id": "jobs-careers-2",
+          "ar": "نشر الوظائف",
+          "en": "Job posting"
+        },
+        {
+          "id": "jobs-careers-3",
+          "ar": "التوظيف والاختيار",
+          "en": "Recruitment and selection"
+        },
+        {
+          "id": "jobs-careers-4",
+          "ar": "العمل الحر",
+          "en": "Freelancing"
+        },
+        {
+          "id": "jobs-careers-5",
+          "ar": "المشاريع المستقلة",
+          "en": "Independent projects"
+        },
+        {
+          "id": "jobs-careers-6",
+          "ar": "التدريب العملي",
+          "en": "Internships"
+        },
+        {
+          "id": "jobs-careers-7",
+          "ar": "التوجيه المهني",
+          "en": "Career coaching"
+        },
+        {
+          "id": "jobs-careers-8",
+          "ar": "بناء السيرة الذاتية",
+          "en": "CV building"
+        },
+        {
+          "id": "jobs-careers-9",
+          "ar": "تقييم المهارات",
+          "en": "Skills assessment"
+        },
+        {
+          "id": "jobs-careers-10",
+          "ar": "استقطاب المواهب",
+          "en": "Talent sourcing"
+        },
+        {
+          "id": "jobs-careers-11",
+          "ar": "التوظيف الدولي",
+          "en": "International recruitment"
+        },
+        {
+          "id": "jobs-careers-12",
+          "ar": "إدارة طلبات التوظيف",
+          "en": "Applicant tracking"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "أصحاب العمل",
+          "وكالات التوظيف",
+          "المستقلون",
+          "المتقدمون"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الوظائف والمسارات المهنية",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Jobs & Careers opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.business_professional",
+      "slug": "business-professional",
+      "name": {
+        "en": "Business & Professional Services",
+        "ar": "الأعمال والخدمات المهنية"
+      },
+      "sortOrder": 80,
+      "description": {
+        "ar": "الخدمات المهنية والاستشارية والإدارية التي تساعد المؤسسات على النمو.",
+        "en": "Professional, advisory and operational services that help organizations grow."
+      },
+      "imageQuery": "business consulting meeting modern office",
+      "serviceOptions": [
+        {
+          "id": "business-professional-1",
+          "ar": "استشارات الأعمال",
+          "en": "Business consulting"
+        },
+        {
+          "id": "business-professional-2",
+          "ar": "تأسيس الشركات",
+          "en": "Company formation"
+        },
+        {
+          "id": "business-professional-3",
+          "ar": "خدمات المحاسبة",
+          "en": "Accounting services"
+        },
+        {
+          "id": "business-professional-4",
+          "ar": "مسك الدفاتر",
+          "en": "Bookkeeping"
+        },
+        {
+          "id": "business-professional-5",
+          "ar": "الاستشارات الضريبية",
+          "en": "Tax advisory"
+        },
+        {
+          "id": "business-professional-6",
+          "ar": "التسويق الرقمي",
+          "en": "Digital marketing"
+        },
+        {
+          "id": "business-professional-7",
+          "ar": "دراسات السوق",
+          "en": "Market research"
+        },
+        {
+          "id": "business-professional-8",
+          "ar": "إدارة المشاريع",
+          "en": "Project management"
+        },
+        {
+          "id": "business-professional-9",
+          "ar": "الموارد البشرية",
+          "en": "Human resources"
+        },
+        {
+          "id": "business-professional-10",
+          "ar": "الاستعانة بمصادر خارجية",
+          "en": "Business process outsourcing"
+        },
+        {
+          "id": "business-professional-11",
+          "ar": "المشتريات والتوريد",
+          "en": "Procurement and sourcing"
+        },
+        {
+          "id": "business-professional-12",
+          "ar": "خدمات السكرتارية",
+          "en": "Virtual assistance"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات الاستشارات",
+          "المحاسبون",
+          "وكالات التسويق",
+          "مزودو الأعمال"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الأعمال والخدمات المهنية",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Business & Professional Services opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.commerce_shopping",
+      "slug": "commerce-shopping",
+      "name": {
+        "en": "Commerce & Shopping",
+        "ar": "التجارة والتسوق"
+      },
+      "sortOrder": 90,
+      "description": {
+        "ar": "الأسواق الرقمية والتجارة الإلكترونية والبيع بالجملة والتجزئة.",
+        "en": "Digital marketplaces, e-commerce, wholesale and retail."
+      },
+      "imageQuery": "premium ecommerce shopping marketplace products",
+      "serviceOptions": [
+        {
+          "id": "commerce-shopping-1",
+          "ar": "المتاجر الإلكترونية",
+          "en": "Online stores"
+        },
+        {
+          "id": "commerce-shopping-2",
+          "ar": "التسوق متعدد البائعين",
+          "en": "Multi-vendor shopping"
+        },
+        {
+          "id": "commerce-shopping-3",
+          "ar": "تجارة الجملة",
+          "en": "Wholesale trade"
+        },
+        {
+          "id": "commerce-shopping-4",
+          "ar": "تجارة التجزئة",
+          "en": "Retail trade"
+        },
+        {
+          "id": "commerce-shopping-5",
+          "ar": "البحث عن الموردين",
+          "en": "Supplier sourcing"
+        },
+        {
+          "id": "commerce-shopping-6",
+          "ar": "البحث عن المصنعين",
+          "en": "Manufacturer discovery"
+        },
+        {
+          "id": "commerce-shopping-7",
+          "ar": "المنتجات المستعملة",
+          "en": "Pre-owned products"
+        },
+        {
+          "id": "commerce-shopping-8",
+          "ar": "المنتجات المحلية",
+          "en": "Local products"
+        },
+        {
+          "id": "commerce-shopping-9",
+          "ar": "كتالوجات الشركات",
+          "en": "Business catalogs"
+        },
+        {
+          "id": "commerce-shopping-10",
+          "ar": "إدارة الطلبات",
+          "en": "Order management"
+        },
+        {
+          "id": "commerce-shopping-11",
+          "ar": "مقارنة المنتجات",
+          "en": "Product comparison"
+        },
+        {
+          "id": "commerce-shopping-12",
+          "ar": "برامج الولاء",
+          "en": "Loyalty programs"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "التجار",
+          "المصانع",
+          "الموردون",
+          "العلامات التجارية"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص التجارة والتسوق",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Commerce & Shopping opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.food_dining",
+      "slug": "food-dining",
+      "name": {
+        "en": "Food & Dining",
+        "ar": "الطعام والمطاعم"
+      },
+      "sortOrder": 100,
+      "description": {
+        "ar": "الطعام والمطاعم والتموين والمنتجات الغذائية والتجارب المحلية.",
+        "en": "Food, restaurants, catering, groceries and local dining experiences."
+      },
+      "imageQuery": "restaurant chef fresh food dining",
+      "serviceOptions": [
+        {
+          "id": "food-dining-1",
+          "ar": "المطاعم والمقاهي",
+          "en": "Restaurants and cafés"
+        },
+        {
+          "id": "food-dining-2",
+          "ar": "طلب الوجبات",
+          "en": "Meal ordering"
+        },
+        {
+          "id": "food-dining-3",
+          "ar": "تموين المناسبات",
+          "en": "Event catering"
+        },
+        {
+          "id": "food-dining-4",
+          "ar": "الطهاة الخاصون",
+          "en": "Private chefs"
+        },
+        {
+          "id": "food-dining-5",
+          "ar": "البقالة والمواد الغذائية",
+          "en": "Groceries"
+        },
+        {
+          "id": "food-dining-6",
+          "ar": "المخابز والحلويات",
+          "en": "Bakeries and desserts"
+        },
+        {
+          "id": "food-dining-7",
+          "ar": "الوجبات الصحية",
+          "en": "Healthy meals"
+        },
+        {
+          "id": "food-dining-8",
+          "ar": "المأكولات المحلية",
+          "en": "Local cuisine"
+        },
+        {
+          "id": "food-dining-9",
+          "ar": "اشتراكات الوجبات",
+          "en": "Meal subscriptions"
+        },
+        {
+          "id": "food-dining-10",
+          "ar": "إدارة حجوزات المطاعم",
+          "en": "Restaurant reservations"
+        },
+        {
+          "id": "food-dining-11",
+          "ar": "توريد المطاعم",
+          "en": "Restaurant supply"
+        },
+        {
+          "id": "food-dining-12",
+          "ar": "خدمات الطعام للشركات",
+          "en": "Corporate food services"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "المطاعم",
+          "المقاهي",
+          "المطابخ السحابية",
+          "شركات التموين"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الطعام والمطاعم",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Food & Dining opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.home_living",
+      "slug": "home-living",
+      "name": {
+        "en": "Home & Living",
+        "ar": "المنزل والمعيشة"
+      },
+      "sortOrder": 110,
+      "description": {
+        "ar": "كل ما يتعلق بالمنزل والمعيشة والصيانة والتجهيز والخدمات المنزلية.",
+        "en": "Home, living, maintenance, furnishing and household services."
+      },
+      "imageQuery": "beautiful modern home interior living room",
+      "serviceOptions": [
+        {
+          "id": "home-living-1",
+          "ar": "تنظيف المنازل",
+          "en": "Home cleaning"
+        },
+        {
+          "id": "home-living-2",
+          "ar": "الصيانة المنزلية",
+          "en": "Home maintenance"
+        },
+        {
+          "id": "home-living-3",
+          "ar": "الكهرباء والسباكة",
+          "en": "Electrical and plumbing"
+        },
+        {
+          "id": "home-living-4",
+          "ar": "التكييف والتبريد",
+          "en": "HVAC services"
+        },
+        {
+          "id": "home-living-5",
+          "ar": "الدهانات والديكور",
+          "en": "Painting and décor"
+        },
+        {
+          "id": "home-living-6",
+          "ar": "الأثاث والتجهيز",
+          "en": "Furniture and furnishing"
+        },
+        {
+          "id": "home-living-7",
+          "ar": "نقل المنازل",
+          "en": "Home moving"
+        },
+        {
+          "id": "home-living-8",
+          "ar": "مكافحة الآفات",
+          "en": "Pest control"
+        },
+        {
+          "id": "home-living-9",
+          "ar": "تنسيق الحدائق",
+          "en": "Landscaping"
+        },
+        {
+          "id": "home-living-10",
+          "ar": "الأمن المنزلي",
+          "en": "Home security"
+        },
+        {
+          "id": "home-living-11",
+          "ar": "إدارة الممتلكات",
+          "en": "Property care"
+        },
+        {
+          "id": "home-living-12",
+          "ar": "الطاقة المنزلية",
+          "en": "Home energy solutions"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات الصيانة",
+          "الفنيون",
+          "مصممو الديكور",
+          "شركات التنظيف"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص المنزل والمعيشة",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Home & Living opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.real_estate",
+      "slug": "real-estate",
+      "name": {
+        "en": "Real Estate & Property",
+        "ar": "العقارات والأملاك"
+      },
+      "sortOrder": 120,
+      "description": {
+        "ar": "سوق عقاري متكامل للشراء والبيع والإيجار والاستثمار وإدارة الأملاك.",
+        "en": "A connected property marketplace for buying, selling, renting, investing and management."
+      },
+      "imageQuery": "modern residential real estate apartments city skyline",
+      "serviceOptions": [
+        {
+          "id": "real-estate-1",
+          "ar": "بيع العقارات",
+          "en": "Property sales"
+        },
+        {
+          "id": "real-estate-2",
+          "ar": "شراء العقارات",
+          "en": "Property purchases"
+        },
+        {
+          "id": "real-estate-3",
+          "ar": "إيجار الشقق",
+          "en": "Apartment rentals"
+        },
+        {
+          "id": "real-estate-4",
+          "ar": "إيجار المنازل",
+          "en": "House rentals"
+        },
+        {
+          "id": "real-estate-5",
+          "ar": "العقارات التجارية",
+          "en": "Commercial real estate"
+        },
+        {
+          "id": "real-estate-6",
+          "ar": "الأراضي والمزارع",
+          "en": "Land and farms"
+        },
+        {
+          "id": "real-estate-7",
+          "ar": "العقارات الاستثمارية",
+          "en": "Investment properties"
+        },
+        {
+          "id": "real-estate-8",
+          "ar": "إدارة الممتلكات",
+          "en": "Property management"
+        },
+        {
+          "id": "real-estate-9",
+          "ar": "التقييم العقاري",
+          "en": "Property valuation"
+        },
+        {
+          "id": "real-estate-10",
+          "ar": "الوساطة العقارية",
+          "en": "Real estate brokerage"
+        },
+        {
+          "id": "real-estate-11",
+          "ar": "الفحص الهندسي",
+          "en": "Property inspections"
+        },
+        {
+          "id": "real-estate-12",
+          "ar": "إدارة المستأجرين",
+          "en": "Tenant management"
+        },
+        {
+          "id": "real-estate-13",
+          "ar": "التطوير العقاري",
+          "en": "Property development"
+        },
+        {
+          "id": "real-estate-14",
+          "ar": "التمويل العقاري",
+          "en": "Mortgage advisory"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "الوسطاء",
+          "المطورون",
+          "مديرو الأملاك",
+          "المهندسون"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص العقارات والأملاك",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Real Estate & Property opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.technology_ai",
+      "slug": "technology-ai",
+      "name": {
+        "en": "Technology & AI",
+        "ar": "التكنولوجيا والذكاء الاصطناعي"
+      },
+      "sortOrder": 130,
+      "description": {
+        "ar": "التكنولوجيا والبرمجيات والذكاء الاصطناعي والبنية الرقمية والأمن.",
+        "en": "Technology, software, artificial intelligence, digital infrastructure and security."
+      },
+      "imageQuery": "artificial intelligence data center circuit technology",
+      "serviceOptions": [
+        {
+          "id": "technology-ai-1",
+          "ar": "تطوير البرمجيات",
+          "en": "Software development"
+        },
+        {
+          "id": "technology-ai-2",
+          "ar": "تطوير المواقع",
+          "en": "Website development"
+        },
+        {
+          "id": "technology-ai-3",
+          "ar": "تطبيقات الهاتف",
+          "en": "Mobile applications"
+        },
+        {
+          "id": "technology-ai-4",
+          "ar": "الذكاء الاصطناعي",
+          "en": "Artificial intelligence"
+        },
+        {
+          "id": "technology-ai-5",
+          "ar": "أتمتة الأعمال",
+          "en": "Business automation"
+        },
+        {
+          "id": "technology-ai-6",
+          "ar": "الحوسبة السحابية",
+          "en": "Cloud computing"
+        },
+        {
+          "id": "technology-ai-7",
+          "ar": "الأمن السيبراني",
+          "en": "Cybersecurity"
+        },
+        {
+          "id": "technology-ai-8",
+          "ar": "تحليل البيانات",
+          "en": "Data analytics"
+        },
+        {
+          "id": "technology-ai-9",
+          "ar": "واجهات API",
+          "en": "API services"
+        },
+        {
+          "id": "technology-ai-10",
+          "ar": "استشارات تقنية",
+          "en": "Technology consulting"
+        },
+        {
+          "id": "technology-ai-11",
+          "ar": "اختبار الجودة",
+          "en": "Quality assurance"
+        },
+        {
+          "id": "technology-ai-12",
+          "ar": "تكامل الأنظمة",
+          "en": "System integration"
+        },
+        {
+          "id": "technology-ai-13",
+          "ar": "البنية التحتية",
+          "en": "IT infrastructure"
+        },
+        {
+          "id": "technology-ai-14",
+          "ar": "الدعم التقني",
+          "en": "Technical support"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات التقنية",
+          "المطورون",
+          "مزودو السحابة",
+          "خبراء الأمن"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص التكنولوجيا والذكاء الاصطناعي",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Technology & AI opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.finance_payments",
+      "slug": "finance-payments",
+      "name": {
+        "en": "Finance & Payments",
+        "ar": "التمويل والمدفوعات"
+      },
+      "sortOrder": 140,
+      "description": {
+        "ar": "أدوات مالية مرجعية وفوترة ومدفوعات عبر مزودين مرخصين وحلول للتجار.",
+        "en": "Financial reference tools, invoicing and payments through licensed providers."
+      },
+      "imageQuery": "fintech digital payments finance dashboard",
+      "serviceOptions": [
+        {
+          "id": "finance-payments-1",
+          "ar": "تحويل العملات المرجعي",
+          "en": "Reference currency conversion"
+        },
+        {
+          "id": "finance-payments-2",
+          "ar": "حاسبات مالية",
+          "en": "Financial calculators"
+        },
+        {
+          "id": "finance-payments-3",
+          "ar": "إدارة الفواتير",
+          "en": "Invoice management"
+        },
+        {
+          "id": "finance-payments-4",
+          "ar": "إدارة الاشتراكات",
+          "en": "Subscription management"
+        },
+        {
+          "id": "finance-payments-5",
+          "ar": "بوابات الدفع المرخصة",
+          "en": "Licensed payment gateways"
+        },
+        {
+          "id": "finance-payments-6",
+          "ar": "مدفوعات التجار",
+          "en": "Merchant payments"
+        },
+        {
+          "id": "finance-payments-7",
+          "ar": "سجلات المعاملات",
+          "en": "Transaction records"
+        },
+        {
+          "id": "finance-payments-8",
+          "ar": "تسوية المدفوعات",
+          "en": "Payment reconciliation"
+        },
+        {
+          "id": "finance-payments-9",
+          "ar": "تقارير الإيرادات",
+          "en": "Revenue reporting"
+        },
+        {
+          "id": "finance-payments-10",
+          "ar": "إدارة المصروفات",
+          "en": "Expense management"
+        },
+        {
+          "id": "finance-payments-11",
+          "ar": "حلول نقاط البيع",
+          "en": "Point-of-sale solutions"
+        },
+        {
+          "id": "finance-payments-12",
+          "ar": "أدوات الميزانية",
+          "en": "Budgeting tools"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "مزودو الدفع",
+          "البنوك",
+          "شركات التقنية المالية",
+          "مقدمو المحاسبة"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص التمويل والمدفوعات",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Finance & Payments opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.insurance",
+      "slug": "insurance",
+      "name": {
+        "en": "Insurance & Risk",
+        "ar": "التأمين وإدارة المخاطر"
+      },
+      "sortOrder": 150,
+      "description": {
+        "ar": "اكتشاف منتجات التأمين وإدارة المخاطر وخدمات المطالبات.",
+        "en": "Insurance discovery, risk management and claims services."
+      },
+      "imageQuery": "insurance protection family property business",
+      "serviceOptions": [
+        {
+          "id": "insurance-1",
+          "ar": "تأمين المركبات",
+          "en": "Vehicle insurance"
+        },
+        {
+          "id": "insurance-2",
+          "ar": "التأمين الصحي",
+          "en": "Health insurance"
+        },
+        {
+          "id": "insurance-3",
+          "ar": "تأمين السفر",
+          "en": "Travel insurance"
+        },
+        {
+          "id": "insurance-4",
+          "ar": "تأمين الممتلكات",
+          "en": "Property insurance"
+        },
+        {
+          "id": "insurance-5",
+          "ar": "تأمين الأعمال",
+          "en": "Business insurance"
+        },
+        {
+          "id": "insurance-6",
+          "ar": "تأمين الشحن",
+          "en": "Cargo insurance"
+        },
+        {
+          "id": "insurance-7",
+          "ar": "تأمين الحياة",
+          "en": "Life insurance"
+        },
+        {
+          "id": "insurance-8",
+          "ar": "تقييم المخاطر",
+          "en": "Risk assessment"
+        },
+        {
+          "id": "insurance-9",
+          "ar": "استشارات التأمين",
+          "en": "Insurance advisory"
+        },
+        {
+          "id": "insurance-10",
+          "ar": "مقارنة التغطيات",
+          "en": "Coverage comparison"
+        },
+        {
+          "id": "insurance-11",
+          "ar": "إدارة المطالبات",
+          "en": "Claims management"
+        },
+        {
+          "id": "insurance-12",
+          "ar": "تجديد الوثائق",
+          "en": "Policy renewals"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات التأمين المرخصة",
+          "وسطاء التأمين",
+          "مقيّمو المخاطر",
+          "خبراء المطالبات"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص التأمين وإدارة المخاطر",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Insurance & Risk opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.legal_compliance",
+      "slug": "legal-compliance",
+      "name": {
+        "en": "Legal & Compliance",
+        "ar": "القانون والامتثال"
+      },
+      "sortOrder": 160,
+      "description": {
+        "ar": "الوصول إلى الخدمات القانونية والمهنية ومعلومات الامتثال بحسب الولاية القضائية.",
+        "en": "Access legal and compliance services and jurisdiction-specific information."
+      },
+      "imageQuery": "law legal office justice courthouse",
+      "serviceOptions": [
+        {
+          "id": "legal-compliance-1",
+          "ar": "استشارات قانونية",
+          "en": "Legal consultation"
+        },
+        {
+          "id": "legal-compliance-2",
+          "ar": "صياغة العقود",
+          "en": "Contract drafting"
+        },
+        {
+          "id": "legal-compliance-3",
+          "ar": "مراجعة العقود",
+          "en": "Contract review"
+        },
+        {
+          "id": "legal-compliance-4",
+          "ar": "قانون الشركات",
+          "en": "Corporate law"
+        },
+        {
+          "id": "legal-compliance-5",
+          "ar": "الملكية الفكرية",
+          "en": "Intellectual property"
+        },
+        {
+          "id": "legal-compliance-6",
+          "ar": "تسجيل العلامات التجارية",
+          "en": "Trademark registration"
+        },
+        {
+          "id": "legal-compliance-7",
+          "ar": "قانون العمل",
+          "en": "Employment law"
+        },
+        {
+          "id": "legal-compliance-8",
+          "ar": "الامتثال التنظيمي",
+          "en": "Regulatory compliance"
+        },
+        {
+          "id": "legal-compliance-9",
+          "ar": "الترجمة القانونية",
+          "en": "Legal translation"
+        },
+        {
+          "id": "legal-compliance-10",
+          "ar": "التوثيق",
+          "en": "Notary services"
+        },
+        {
+          "id": "legal-compliance-11",
+          "ar": "حل النزاعات",
+          "en": "Dispute resolution"
+        },
+        {
+          "id": "legal-compliance-12",
+          "ar": "الخصوصية وحماية البيانات",
+          "en": "Privacy and data protection"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "مكاتب المحاماة",
+          "المستشارون",
+          "المترجمون القانونيون",
+          "موثقو العقود"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص القانون والامتثال",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Legal & Compliance opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.agriculture",
+      "slug": "agriculture",
+      "name": {
+        "en": "Agriculture & Food Production",
+        "ar": "الزراعة والإنتاج الغذائي"
+      },
+      "sortOrder": 170,
+      "description": {
+        "ar": "سلسلة القيمة الزراعية من المدخلات والمعدات إلى الإنتاج والتوزيع.",
+        "en": "Agriculture value chains from inputs and equipment to production and distribution."
+      },
+      "imageQuery": "modern agriculture farm irrigation greenhouse",
+      "serviceOptions": [
+        {
+          "id": "agriculture-1",
+          "ar": "المعدات الزراعية",
+          "en": "Farm machinery"
+        },
+        {
+          "id": "agriculture-2",
+          "ar": "البذور والشتلات",
+          "en": "Seeds and seedlings"
+        },
+        {
+          "id": "agriculture-3",
+          "ar": "الأسمدة والمدخلات",
+          "en": "Fertilizers and inputs"
+        },
+        {
+          "id": "agriculture-4",
+          "ar": "أنظمة الري",
+          "en": "Irrigation systems"
+        },
+        {
+          "id": "agriculture-5",
+          "ar": "البيوت المحمية",
+          "en": "Greenhouses"
+        },
+        {
+          "id": "agriculture-6",
+          "ar": "استشارات المحاصيل",
+          "en": "Crop advisory"
+        },
+        {
+          "id": "agriculture-7",
+          "ar": "الخدمات البيطرية",
+          "en": "Veterinary services"
+        },
+        {
+          "id": "agriculture-8",
+          "ar": "تسويق المحاصيل",
+          "en": "Crop marketing"
+        },
+        {
+          "id": "agriculture-9",
+          "ar": "تجارة الحبوب",
+          "en": "Grain trading"
+        },
+        {
+          "id": "agriculture-10",
+          "ar": "تحليل التربة",
+          "en": "Soil analysis"
+        },
+        {
+          "id": "agriculture-11",
+          "ar": "الزراعة الذكية",
+          "en": "Smart agriculture"
+        },
+        {
+          "id": "agriculture-12",
+          "ar": "التخزين الزراعي",
+          "en": "Agricultural storage"
+        },
+        {
+          "id": "agriculture-13",
+          "ar": "مزارع ومشاتل",
+          "en": "Farms and nurseries"
+        },
+        {
+          "id": "agriculture-14",
+          "ar": "سلاسل الإمداد الغذائي",
+          "en": "Food supply chains"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "المزارعون",
+          "المشاتل",
+          "موردو المعدات",
+          "المصدرون الزراعيون"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الزراعة والإنتاج الغذائي",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Agriculture & Food Production opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.industry_manufacturing",
+      "slug": "industry-manufacturing",
+      "name": {
+        "en": "Industry & Manufacturing",
+        "ar": "الصناعة والتصنيع"
+      },
+      "sortOrder": 180,
+      "description": {
+        "ar": "التصنيع وسلاسل الإمداد والمعدات والمواد الخام وخدمات المصانع.",
+        "en": "Manufacturing, supply chains, machinery, raw materials and factory services."
+      },
+      "imageQuery": "industrial manufacturing factory machinery",
+      "serviceOptions": [
+        {
+          "id": "industry-manufacturing-1",
+          "ar": "التصنيع حسب الطلب",
+          "en": "Contract manufacturing"
+        },
+        {
+          "id": "industry-manufacturing-2",
+          "ar": "المصانع وخطوط الإنتاج",
+          "en": "Factories and production lines"
+        },
+        {
+          "id": "industry-manufacturing-3",
+          "ar": "المواد الخام",
+          "en": "Raw materials"
+        },
+        {
+          "id": "industry-manufacturing-4",
+          "ar": "الآلات الصناعية",
+          "en": "Industrial machinery"
+        },
+        {
+          "id": "industry-manufacturing-5",
+          "ar": "الصيانة الصناعية",
+          "en": "Industrial maintenance"
+        },
+        {
+          "id": "industry-manufacturing-6",
+          "ar": "قطع الغيار",
+          "en": "Spare parts"
+        },
+        {
+          "id": "industry-manufacturing-7",
+          "ar": "ضبط الجودة",
+          "en": "Quality control"
+        },
+        {
+          "id": "industry-manufacturing-8",
+          "ar": "التعبئة والتغليف",
+          "en": "Packaging"
+        },
+        {
+          "id": "industry-manufacturing-9",
+          "ar": "التصنيع التعاقدي",
+          "en": "OEM manufacturing"
+        },
+        {
+          "id": "industry-manufacturing-10",
+          "ar": "الهندسة الصناعية",
+          "en": "Industrial engineering"
+        },
+        {
+          "id": "industry-manufacturing-11",
+          "ar": "مناولة المواد",
+          "en": "Material handling"
+        },
+        {
+          "id": "industry-manufacturing-12",
+          "ar": "التوريد الصناعي",
+          "en": "Industrial procurement"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "المصانع",
+          "الموزعون الصناعيون",
+          "موردو الآلات",
+          "شركات الجودة"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الصناعة والتصنيع",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Industry & Manufacturing opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.energy_utilities",
+      "slug": "energy-utilities",
+      "name": {
+        "en": "Energy & Utilities",
+        "ar": "الطاقة والمرافق"
+      },
+      "sortOrder": 190,
+      "description": {
+        "ar": "حلول الطاقة والكهرباء والمياه والمرافق والطاقة المتجددة.",
+        "en": "Energy, electricity, water, utilities and renewable-energy solutions."
+      },
+      "imageQuery": "solar panels renewable energy power plant",
+      "serviceOptions": [
+        {
+          "id": "energy-utilities-1",
+          "ar": "الطاقة الشمسية",
+          "en": "Solar energy"
+        },
+        {
+          "id": "energy-utilities-2",
+          "ar": "تركيب الألواح",
+          "en": "Solar panel installation"
+        },
+        {
+          "id": "energy-utilities-3",
+          "ar": "تخزين الطاقة",
+          "en": "Energy storage"
+        },
+        {
+          "id": "energy-utilities-4",
+          "ar": "حلول البطاريات",
+          "en": "Battery solutions"
+        },
+        {
+          "id": "energy-utilities-5",
+          "ar": "كفاءة الطاقة",
+          "en": "Energy efficiency"
+        },
+        {
+          "id": "energy-utilities-6",
+          "ar": "تدقيق استهلاك الطاقة",
+          "en": "Energy audits"
+        },
+        {
+          "id": "energy-utilities-7",
+          "ar": "أنظمة الكهرباء",
+          "en": "Electrical systems"
+        },
+        {
+          "id": "energy-utilities-8",
+          "ar": "مولدات الطاقة",
+          "en": "Power generators"
+        },
+        {
+          "id": "energy-utilities-9",
+          "ar": "حلول المياه",
+          "en": "Water solutions"
+        },
+        {
+          "id": "energy-utilities-10",
+          "ar": "معالجة المياه",
+          "en": "Water treatment"
+        },
+        {
+          "id": "energy-utilities-11",
+          "ar": "صيانة المرافق",
+          "en": "Utility maintenance"
+        },
+        {
+          "id": "energy-utilities-12",
+          "ar": "شحن المركبات الكهربائية",
+          "en": "EV charging"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات الطاقة",
+          "المركبون",
+          "موردو المعدات",
+          "مهندسو المرافق"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الطاقة والمرافق",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Energy & Utilities opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.construction_engineering",
+      "slug": "construction-engineering",
+      "name": {
+        "en": "Construction & Engineering",
+        "ar": "الإنشاءات والهندسة"
+      },
+      "sortOrder": 200,
+      "description": {
+        "ar": "الإنشاءات والهندسة والتصميم والإشراف وإدارة المشاريع.",
+        "en": "Construction, engineering, design, supervision and project management."
+      },
+      "imageQuery": "construction engineering architecture site cranes",
+      "serviceOptions": [
+        {
+          "id": "construction-engineering-1",
+          "ar": "المقاولات العامة",
+          "en": "General contracting"
+        },
+        {
+          "id": "construction-engineering-2",
+          "ar": "التصميم المعماري",
+          "en": "Architectural design"
+        },
+        {
+          "id": "construction-engineering-3",
+          "ar": "الهندسة المدنية",
+          "en": "Civil engineering"
+        },
+        {
+          "id": "construction-engineering-4",
+          "ar": "الإشراف الهندسي",
+          "en": "Engineering supervision"
+        },
+        {
+          "id": "construction-engineering-5",
+          "ar": "إدارة المشاريع",
+          "en": "Project management"
+        },
+        {
+          "id": "construction-engineering-6",
+          "ar": "التصميم الإنشائي",
+          "en": "Structural design"
+        },
+        {
+          "id": "construction-engineering-7",
+          "ar": "أعمال التشطيب",
+          "en": "Finishing works"
+        },
+        {
+          "id": "construction-engineering-8",
+          "ar": "المسح الهندسي",
+          "en": "Engineering surveying"
+        },
+        {
+          "id": "construction-engineering-9",
+          "ar": "اختبارات المواد",
+          "en": "Materials testing"
+        },
+        {
+          "id": "construction-engineering-10",
+          "ar": "أنظمة التكييف",
+          "en": "HVAC design"
+        },
+        {
+          "id": "construction-engineering-11",
+          "ar": "السلامة المهنية",
+          "en": "Occupational safety"
+        },
+        {
+          "id": "construction-engineering-12",
+          "ar": "إدارة مواقع البناء",
+          "en": "Construction site management"
+        },
+        {
+          "id": "construction-engineering-13",
+          "ar": "تصميم البنية التحتية",
+          "en": "Infrastructure design"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "المقاولون",
+          "المكاتب الهندسية",
+          "الاستشاريون",
+          "مختبرات الفحص"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الإنشاءات والهندسة",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Construction & Engineering opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.automotive",
+      "slug": "automotive",
+      "name": {
+        "en": "Automotive & Vehicles",
+        "ar": "السيارات والمركبات"
+      },
+      "sortOrder": 210,
+      "description": {
+        "ar": "خدمات السيارات والمركبات وقطع الغيار والصيانة والشراء والبيع.",
+        "en": "Vehicle services, spare parts, maintenance, buying and selling."
+      },
+      "imageQuery": "modern electric cars automotive service workshop",
+      "serviceOptions": [
+        {
+          "id": "automotive-1",
+          "ar": "بيع السيارات",
+          "en": "Car sales"
+        },
+        {
+          "id": "automotive-2",
+          "ar": "شراء السيارات",
+          "en": "Car purchases"
+        },
+        {
+          "id": "automotive-3",
+          "ar": "تأجير السيارات",
+          "en": "Car rental"
+        },
+        {
+          "id": "automotive-4",
+          "ar": "صيانة المركبات",
+          "en": "Vehicle maintenance"
+        },
+        {
+          "id": "automotive-5",
+          "ar": "فحص السيارات",
+          "en": "Vehicle inspection"
+        },
+        {
+          "id": "automotive-6",
+          "ar": "قطع الغيار",
+          "en": "Spare parts"
+        },
+        {
+          "id": "automotive-7",
+          "ar": "الإطارات والبطاريات",
+          "en": "Tyres and batteries"
+        },
+        {
+          "id": "automotive-8",
+          "ar": "غسيل السيارات",
+          "en": "Car washing"
+        },
+        {
+          "id": "automotive-9",
+          "ar": "خدمات الطرق",
+          "en": "Roadside assistance"
+        },
+        {
+          "id": "automotive-10",
+          "ar": "المركبات الكهربائية",
+          "en": "Electric vehicles"
+        },
+        {
+          "id": "automotive-11",
+          "ar": "إدارة أساطيل السيارات",
+          "en": "Fleet management"
+        },
+        {
+          "id": "automotive-12",
+          "ar": "تقييم المركبات",
+          "en": "Vehicle valuation"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "الوكلاء",
+          "ورش الصيانة",
+          "تجار القطع",
+          "شركات التأجير"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص السيارات والمركبات",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Automotive & Vehicles opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.shipping_delivery",
+      "slug": "shipping-delivery",
+      "name": {
+        "en": "Shipping & Delivery",
+        "ar": "الشحن والتوصيل"
+      },
+      "sortOrder": 220,
+      "description": {
+        "ar": "الشحن المحلي والدولي والتوصيل وتتبع الشحنات والتخليص.",
+        "en": "Domestic and international shipping, delivery, tracking and customs services."
+      },
+      "imageQuery": "cargo shipping containers international logistics port",
+      "serviceOptions": [
+        {
+          "id": "shipping-delivery-1",
+          "ar": "الشحن الدولي",
+          "en": "International shipping"
+        },
+        {
+          "id": "shipping-delivery-2",
+          "ar": "الشحن المحلي",
+          "en": "Domestic shipping"
+        },
+        {
+          "id": "shipping-delivery-3",
+          "ar": "توصيل الطرود",
+          "en": "Parcel delivery"
+        },
+        {
+          "id": "shipping-delivery-4",
+          "ar": "التوصيل في نفس اليوم",
+          "en": "Same-day delivery"
+        },
+        {
+          "id": "shipping-delivery-5",
+          "ar": "الشحن الجوي",
+          "en": "Air freight"
+        },
+        {
+          "id": "shipping-delivery-6",
+          "ar": "الشحن البحري",
+          "en": "Sea freight"
+        },
+        {
+          "id": "shipping-delivery-7",
+          "ar": "الشحن البري",
+          "en": "Road freight"
+        },
+        {
+          "id": "shipping-delivery-8",
+          "ar": "التخليص الجمركي",
+          "en": "Customs clearance"
+        },
+        {
+          "id": "shipping-delivery-9",
+          "ar": "تتبع الشحنات",
+          "en": "Shipment tracking"
+        },
+        {
+          "id": "shipping-delivery-10",
+          "ar": "شحن التجارة الإلكترونية",
+          "en": "E-commerce fulfillment"
+        },
+        {
+          "id": "shipping-delivery-11",
+          "ar": "التوصيل المبرد",
+          "en": "Cold-chain delivery"
+        },
+        {
+          "id": "shipping-delivery-12",
+          "ar": "إدارة المرتجعات",
+          "en": "Returns management"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات الشحن",
+          "مندوبي التوصيل",
+          "وكلاء التخليص",
+          "مشغلو النقل"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الشحن والتوصيل",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Shipping & Delivery opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.storage_warehousing",
+      "slug": "storage-warehousing",
+      "name": {
+        "en": "Storage & Warehousing",
+        "ar": "التخزين والمستودعات"
+      },
+      "sortOrder": 230,
+      "description": {
+        "ar": "التخزين والمستودعات ومراكز التنفيذ وإدارة المخزون.",
+        "en": "Storage, warehousing, fulfillment centers and inventory management."
+      },
+      "imageQuery": "warehouse automated storage shelves logistics",
+      "serviceOptions": [
+        {
+          "id": "storage-warehousing-1",
+          "ar": "تأجير المستودعات",
+          "en": "Warehouse rental"
+        },
+        {
+          "id": "storage-warehousing-2",
+          "ar": "التخزين قصير الأجل",
+          "en": "Short-term storage"
+        },
+        {
+          "id": "storage-warehousing-3",
+          "ar": "التخزين طويل الأجل",
+          "en": "Long-term storage"
+        },
+        {
+          "id": "storage-warehousing-4",
+          "ar": "المستودعات المبردة",
+          "en": "Cold storage"
+        },
+        {
+          "id": "storage-warehousing-5",
+          "ar": "إدارة المخزون",
+          "en": "Inventory management"
+        },
+        {
+          "id": "storage-warehousing-6",
+          "ar": "تنفيذ طلبات التجارة الإلكترونية",
+          "en": "E-commerce fulfillment"
+        },
+        {
+          "id": "storage-warehousing-7",
+          "ar": "التعبئة والتغليف",
+          "en": "Packing and packaging"
+        },
+        {
+          "id": "storage-warehousing-8",
+          "ar": "التخزين الجمركي",
+          "en": "Bonded warehousing"
+        },
+        {
+          "id": "storage-warehousing-9",
+          "ar": "إدارة المستودعات",
+          "en": "Warehouse operations"
+        },
+        {
+          "id": "storage-warehousing-10",
+          "ar": "تخزين الأثاث",
+          "en": "Furniture storage"
+        },
+        {
+          "id": "storage-warehousing-11",
+          "ar": "تخزين المواد الصناعية",
+          "en": "Industrial storage"
+        },
+        {
+          "id": "storage-warehousing-12",
+          "ar": "حلول التخزين الذكي",
+          "en": "Smart warehousing"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "مشغلو المستودعات",
+          "مراكز التنفيذ",
+          "شركات التخزين",
+          "مقدمو إدارة المخزون"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص التخزين والمستودعات",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Storage & Warehousing opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.telecom_connectivity",
+      "slug": "telecom-connectivity",
+      "name": {
+        "en": "Telecom & Connectivity",
+        "ar": "الاتصالات والربط"
+      },
+      "sortOrder": 240,
+      "description": {
+        "ar": "الاتصالات والإنترنت والربط الشبكي وحلول الاتصال للمؤسسات.",
+        "en": "Telecommunications, internet, networking and enterprise connectivity."
+      },
+      "imageQuery": "telecommunications fiber optic network data",
+      "serviceOptions": [
+        {
+          "id": "telecom-connectivity-1",
+          "ar": "الإنترنت المنزلي",
+          "en": "Home internet"
+        },
+        {
+          "id": "telecom-connectivity-2",
+          "ar": "إنترنت الأعمال",
+          "en": "Business internet"
+        },
+        {
+          "id": "telecom-connectivity-3",
+          "ar": "الألياف الضوئية",
+          "en": "Fiber connectivity"
+        },
+        {
+          "id": "telecom-connectivity-4",
+          "ar": "حلول الشبكات",
+          "en": "Network solutions"
+        },
+        {
+          "id": "telecom-connectivity-5",
+          "ar": "الاتصالات الموحدة",
+          "en": "Unified communications"
+        },
+        {
+          "id": "telecom-connectivity-6",
+          "ar": "السنترالات السحابية",
+          "en": "Cloud telephony"
+        },
+        {
+          "id": "telecom-connectivity-7",
+          "ar": "أمن الشبكات",
+          "en": "Network security"
+        },
+        {
+          "id": "telecom-connectivity-8",
+          "ar": "مراكز البيانات",
+          "en": "Data centers"
+        },
+        {
+          "id": "telecom-connectivity-9",
+          "ar": "إنترنت الأشياء",
+          "en": "Internet of Things"
+        },
+        {
+          "id": "telecom-connectivity-10",
+          "ar": "الاتصال الفضائي",
+          "en": "Satellite connectivity"
+        },
+        {
+          "id": "telecom-connectivity-11",
+          "ar": "تركيب الشبكات",
+          "en": "Network installation"
+        },
+        {
+          "id": "telecom-connectivity-12",
+          "ar": "دعم الاتصالات",
+          "en": "Telecom support"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات الاتصالات",
+          "مزودو الإنترنت",
+          "مكاملّو الشبكات",
+          "مراكز البيانات"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الاتصالات والربط",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Telecom & Connectivity opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.government_public",
+      "slug": "government-public",
+      "name": {
+        "en": "Government & Public Services",
+        "ar": "الخدمات الحكومية والعامة"
+      },
+      "sortOrder": 250,
+      "description": {
+        "ar": "معلومات وإرشادات الوصول إلى الخدمات العامة والإجراءات الرسمية المتاحة.",
+        "en": "Information and guidance to publicly available government services and procedures."
+      },
+      "imageQuery": "government public service modern civic building",
+      "serviceOptions": [
+        {
+          "id": "government-public-1",
+          "ar": "معلومات الإجراءات الرسمية",
+          "en": "Official procedure information"
+        },
+        {
+          "id": "government-public-2",
+          "ar": "دليل المستندات",
+          "en": "Document checklists"
+        },
+        {
+          "id": "government-public-3",
+          "ar": "حجز المواعيد الرسمية",
+          "en": "Public appointment booking"
+        },
+        {
+          "id": "government-public-4",
+          "ar": "خدمات السجل المدني المتاحة",
+          "en": "Available civil registry information"
+        },
+        {
+          "id": "government-public-5",
+          "ar": "معلومات الضرائب",
+          "en": "Tax information"
+        },
+        {
+          "id": "government-public-6",
+          "ar": "معلومات التراخيص",
+          "en": "Licensing information"
+        },
+        {
+          "id": "government-public-7",
+          "ar": "خدمات الأعمال الحكومية",
+          "en": "Government business services"
+        },
+        {
+          "id": "government-public-8",
+          "ar": "معلومات الجمارك",
+          "en": "Customs information"
+        },
+        {
+          "id": "government-public-9",
+          "ar": "بوابات الخدمات العامة",
+          "en": "Public service portals"
+        },
+        {
+          "id": "government-public-10",
+          "ar": "دليل المؤسسات العامة",
+          "en": "Public institution directory"
+        },
+        {
+          "id": "government-public-11",
+          "ar": "إرشادات السفر الرسمية",
+          "en": "Official travel guidance"
+        },
+        {
+          "id": "government-public-12",
+          "ar": "متابعة الطلبات المتاحة",
+          "en": "Available application tracking"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "البوابات الحكومية الرسمية",
+          "مراكز الخدمة",
+          "الجهات العامة",
+          "مقدمو المساعدة المعتمدون"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الخدمات الحكومية والعامة",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Government & Public Services opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.family_children",
+      "slug": "family-children",
+      "name": {
+        "en": "Family & Children",
+        "ar": "الأسرة والأطفال"
+      },
+      "sortOrder": 260,
+      "description": {
+        "ar": "خدمات الأسرة والأطفال والرعاية والدعم التعليمي والمنزلي.",
+        "en": "Family, children, caregiving, educational and household support."
+      },
+      "imageQuery": "family childcare parent child playroom",
+      "serviceOptions": [
+        {
+          "id": "family-children-1",
+          "ar": "رعاية الأطفال",
+          "en": "Childcare"
+        },
+        {
+          "id": "family-children-2",
+          "ar": "الحضانات",
+          "en": "Nurseries"
+        },
+        {
+          "id": "family-children-3",
+          "ar": "جليسات الأطفال",
+          "en": "Babysitting"
+        },
+        {
+          "id": "family-children-4",
+          "ar": "الدروس المنزلية",
+          "en": "Home tutoring"
+        },
+        {
+          "id": "family-children-5",
+          "ar": "أنشطة الأطفال",
+          "en": "Children activities"
+        },
+        {
+          "id": "family-children-6",
+          "ar": "رعاية كبار السن",
+          "en": "Elder care"
+        },
+        {
+          "id": "family-children-7",
+          "ar": "مرافقة ذوي الاحتياجات",
+          "en": "Companion support"
+        },
+        {
+          "id": "family-children-8",
+          "ar": "دعم الوالدين",
+          "en": "Parenting support"
+        },
+        {
+          "id": "family-children-9",
+          "ar": "خدمات ما بعد المدرسة",
+          "en": "After-school programs"
+        },
+        {
+          "id": "family-children-10",
+          "ar": "تنظيم المناسبات العائلية",
+          "en": "Family event planning"
+        },
+        {
+          "id": "family-children-11",
+          "ar": "رعاية منزلية",
+          "en": "Home care"
+        },
+        {
+          "id": "family-children-12",
+          "ar": "مستلزمات الأطفال",
+          "en": "Children supplies"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "الحضانات",
+          "مقدمو الرعاية",
+          "المدرسون",
+          "مراكز الأنشطة"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الأسرة والأطفال",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Family & Children opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.events_entertainment",
+      "slug": "events-entertainment",
+      "name": {
+        "en": "Events & Entertainment",
+        "ar": "الفعاليات والترفيه"
+      },
+      "sortOrder": 270,
+      "description": {
+        "ar": "تنظيم الفعاليات والمؤتمرات والترفيه وحجوزات التجارب.",
+        "en": "Events, conferences, entertainment and experience bookings."
+      },
+      "imageQuery": "conference event venue stage lighting",
+      "serviceOptions": [
+        {
+          "id": "events-entertainment-1",
+          "ar": "تنظيم المؤتمرات",
+          "en": "Conference organization"
+        },
+        {
+          "id": "events-entertainment-2",
+          "ar": "إدارة الفعاليات",
+          "en": "Event management"
+        },
+        {
+          "id": "events-entertainment-3",
+          "ar": "حجز القاعات",
+          "en": "Venue booking"
+        },
+        {
+          "id": "events-entertainment-4",
+          "ar": "تنظيم حفلات الزفاف",
+          "en": "Wedding planning"
+        },
+        {
+          "id": "events-entertainment-5",
+          "ar": "خدمات الصوت والإضاءة",
+          "en": "Audio and lighting"
+        },
+        {
+          "id": "events-entertainment-6",
+          "ar": "تذاكر الفعاليات",
+          "en": "Event tickets"
+        },
+        {
+          "id": "events-entertainment-7",
+          "ar": "معارض الأعمال",
+          "en": "Business exhibitions"
+        },
+        {
+          "id": "events-entertainment-8",
+          "ar": "خدمات الضيافة",
+          "en": "Event catering"
+        },
+        {
+          "id": "events-entertainment-9",
+          "ar": "الترفيه الحي",
+          "en": "Live entertainment"
+        },
+        {
+          "id": "events-entertainment-10",
+          "ar": "تجهيز المعارض",
+          "en": "Exhibition setup"
+        },
+        {
+          "id": "events-entertainment-11",
+          "ar": "تنظيم المعارض التجارية",
+          "en": "Trade show management"
+        },
+        {
+          "id": "events-entertainment-12",
+          "ar": "خدمات الإنتاج",
+          "en": "Production services"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "منظمو الفعاليات",
+          "القاعات",
+          "شركات الإنتاج",
+          "مقدمو الترفيه"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الفعاليات والترفيه",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Events & Entertainment opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.sports_fitness",
+      "slug": "sports-fitness",
+      "name": {
+        "en": "Sports & Fitness",
+        "ar": "الرياضة واللياقة"
+      },
+      "sortOrder": 280,
+      "description": {
+        "ar": "الرياضة واللياقة والأنشطة البدنية والمدربون والمنشآت.",
+        "en": "Sports, fitness, physical activities, coaches and facilities."
+      },
+      "imageQuery": "modern fitness gym sports training",
+      "serviceOptions": [
+        {
+          "id": "sports-fitness-1",
+          "ar": "النوادي الرياضية",
+          "en": "Sports clubs"
+        },
+        {
+          "id": "sports-fitness-2",
+          "ar": "المدربون الشخصيون",
+          "en": "Personal trainers"
+        },
+        {
+          "id": "sports-fitness-3",
+          "ar": "التدريب الجماعي",
+          "en": "Group training"
+        },
+        {
+          "id": "sports-fitness-4",
+          "ar": "اليوغا والبيلاتس",
+          "en": "Yoga and Pilates"
+        },
+        {
+          "id": "sports-fitness-5",
+          "ar": "الرياضات الجماعية",
+          "en": "Team sports"
+        },
+        {
+          "id": "sports-fitness-6",
+          "ar": "الملاعب والمنشآت",
+          "en": "Sports facilities"
+        },
+        {
+          "id": "sports-fitness-7",
+          "ar": "السباحة",
+          "en": "Swimming"
+        },
+        {
+          "id": "sports-fitness-8",
+          "ar": "الفنون القتالية",
+          "en": "Martial arts"
+        },
+        {
+          "id": "sports-fitness-9",
+          "ar": "تدريب الناشئين",
+          "en": "Youth coaching"
+        },
+        {
+          "id": "sports-fitness-10",
+          "ar": "اللياقة المنزلية",
+          "en": "Home fitness"
+        },
+        {
+          "id": "sports-fitness-11",
+          "ar": "الفعاليات الرياضية",
+          "en": "Sports events"
+        },
+        {
+          "id": "sports-fitness-12",
+          "ar": "معدات الرياضة",
+          "en": "Sports equipment"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "النوادي",
+          "المدربون",
+          "الأكاديميات",
+          "مرافق الرياضة"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الرياضة واللياقة",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Sports & Fitness opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.media_communications",
+      "slug": "media-communications",
+      "name": {
+        "en": "Media & Communications",
+        "ar": "الإعلام والاتصال"
+      },
+      "sortOrder": 290,
+      "description": {
+        "ar": "الإعلام والاتصال والعلاقات العامة وإنتاج المحتوى والنشر.",
+        "en": "Media, communications, public relations, content and publishing."
+      },
+      "imageQuery": "media production camera podcast newsroom",
+      "serviceOptions": [
+        {
+          "id": "media-communications-1",
+          "ar": "إنتاج الفيديو",
+          "en": "Video production"
+        },
+        {
+          "id": "media-communications-2",
+          "ar": "التصوير الفوتوغرافي",
+          "en": "Photography"
+        },
+        {
+          "id": "media-communications-3",
+          "ar": "إنتاج البودكاست",
+          "en": "Podcast production"
+        },
+        {
+          "id": "media-communications-4",
+          "ar": "العلاقات العامة",
+          "en": "Public relations"
+        },
+        {
+          "id": "media-communications-5",
+          "ar": "إدارة الإعلام",
+          "en": "Media management"
+        },
+        {
+          "id": "media-communications-6",
+          "ar": "كتابة المحتوى",
+          "en": "Content writing"
+        },
+        {
+          "id": "media-communications-7",
+          "ar": "الترجمة والتحرير",
+          "en": "Translation and editing"
+        },
+        {
+          "id": "media-communications-8",
+          "ar": "إدارة السمعة",
+          "en": "Reputation management"
+        },
+        {
+          "id": "media-communications-9",
+          "ar": "البث المباشر",
+          "en": "Live streaming"
+        },
+        {
+          "id": "media-communications-10",
+          "ar": "إنتاج الإعلانات",
+          "en": "Advertising production"
+        },
+        {
+          "id": "media-communications-11",
+          "ar": "التوزيع الإعلامي",
+          "en": "Media distribution"
+        },
+        {
+          "id": "media-communications-12",
+          "ar": "إدارة المؤثرين",
+          "en": "Influencer management"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "وكالات الإعلام",
+          "الاستوديوهات",
+          "الصحفيون",
+          "منتجو المحتوى"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الإعلام والاتصال",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Media & Communications opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.culture_creative",
+      "slug": "culture-creative",
+      "name": {
+        "en": "Culture & Creative Industries",
+        "ar": "الثقافة والصناعات الإبداعية"
+      },
+      "sortOrder": 300,
+      "description": {
+        "ar": "الثقافة والفنون والتصميم والحرف والصناعات الإبداعية.",
+        "en": "Culture, arts, design, crafts and creative industries."
+      },
+      "imageQuery": "creative arts gallery modern design studio",
+      "serviceOptions": [
+        {
+          "id": "culture-creative-1",
+          "ar": "التصميم الجرافيكي",
+          "en": "Graphic design"
+        },
+        {
+          "id": "culture-creative-2",
+          "ar": "التصميم الداخلي",
+          "en": "Interior design"
+        },
+        {
+          "id": "culture-creative-3",
+          "ar": "الفنون البصرية",
+          "en": "Visual arts"
+        },
+        {
+          "id": "culture-creative-4",
+          "ar": "الحرف اليدوية",
+          "en": "Handicrafts"
+        },
+        {
+          "id": "culture-creative-5",
+          "ar": "المعارض الفنية",
+          "en": "Art galleries"
+        },
+        {
+          "id": "culture-creative-6",
+          "ar": "التصميم الصناعي",
+          "en": "Industrial design"
+        },
+        {
+          "id": "culture-creative-7",
+          "ar": "تصميم الأزياء",
+          "en": "Fashion design"
+        },
+        {
+          "id": "culture-creative-8",
+          "ar": "الرسوم المتحركة",
+          "en": "Animation"
+        },
+        {
+          "id": "culture-creative-9",
+          "ar": "الترميم الفني",
+          "en": "Art restoration"
+        },
+        {
+          "id": "culture-creative-10",
+          "ar": "خدمات الفنانين",
+          "en": "Artist services"
+        },
+        {
+          "id": "culture-creative-11",
+          "ar": "التصميم ثلاثي الأبعاد",
+          "en": "3D design"
+        },
+        {
+          "id": "culture-creative-12",
+          "ar": "إنتاج المحتوى الإبداعي",
+          "en": "Creative content production"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "الفنانون",
+          "المصممون",
+          "المعارض",
+          "الاستوديوهات الإبداعية"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الثقافة والصناعات الإبداعية",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Culture & Creative Industries opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.environment_climate",
+      "slug": "environment-climate",
+      "name": {
+        "en": "Environment & Climate",
+        "ar": "البيئة والمناخ"
+      },
+      "sortOrder": 310,
+      "description": {
+        "ar": "الخدمات البيئية والاستدامة وكفاءة الموارد والحلول المناخية.",
+        "en": "Environmental services, sustainability, resource efficiency and climate solutions."
+      },
+      "imageQuery": "sustainable green city renewable environment",
+      "serviceOptions": [
+        {
+          "id": "environment-climate-1",
+          "ar": "الاستشارات البيئية",
+          "en": "Environmental consulting"
+        },
+        {
+          "id": "environment-climate-2",
+          "ar": "تقييم الأثر البيئي",
+          "en": "Environmental impact assessment"
+        },
+        {
+          "id": "environment-climate-3",
+          "ar": "إدارة النفايات",
+          "en": "Waste management"
+        },
+        {
+          "id": "environment-climate-4",
+          "ar": "إعادة التدوير",
+          "en": "Recycling"
+        },
+        {
+          "id": "environment-climate-5",
+          "ar": "قياس البصمة الكربونية",
+          "en": "Carbon footprint measurement"
+        },
+        {
+          "id": "environment-climate-6",
+          "ar": "كفاءة المياه",
+          "en": "Water efficiency"
+        },
+        {
+          "id": "environment-climate-7",
+          "ar": "الاستدامة المؤسسية",
+          "en": "Corporate sustainability"
+        },
+        {
+          "id": "environment-climate-8",
+          "ar": "الطاقة النظيفة",
+          "en": "Clean energy"
+        },
+        {
+          "id": "environment-climate-9",
+          "ar": "التشجير",
+          "en": "Urban greening"
+        },
+        {
+          "id": "environment-climate-10",
+          "ar": "الرصد البيئي",
+          "en": "Environmental monitoring"
+        },
+        {
+          "id": "environment-climate-11",
+          "ar": "الاقتصاد الدائري",
+          "en": "Circular economy"
+        },
+        {
+          "id": "environment-climate-12",
+          "ar": "تقارير الاستدامة",
+          "en": "Sustainability reporting"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات البيئة",
+          "مراكز إعادة التدوير",
+          "الاستشاريون",
+          "المبادرات الخضراء"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص البيئة والمناخ",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Environment & Climate opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.security_safety",
+      "slug": "security-safety",
+      "name": {
+        "en": "Security & Safety",
+        "ar": "الأمن والسلامة"
+      },
+      "sortOrder": 320,
+      "description": {
+        "ar": "حلول الأمن والسلامة والحماية المهنية والمنزلية وإدارة المخاطر.",
+        "en": "Security, safety, home and workplace protection and risk management."
+      },
+      "imageQuery": "modern security operations center cctv safety",
+      "serviceOptions": [
+        {
+          "id": "security-safety-1",
+          "ar": "أنظمة المراقبة",
+          "en": "Video surveillance"
+        },
+        {
+          "id": "security-safety-2",
+          "ar": "أنظمة الإنذار",
+          "en": "Alarm systems"
+        },
+        {
+          "id": "security-safety-3",
+          "ar": "أمن المنشآت",
+          "en": "Facility security"
+        },
+        {
+          "id": "security-safety-4",
+          "ar": "السلامة المهنية",
+          "en": "Occupational safety"
+        },
+        {
+          "id": "security-safety-5",
+          "ar": "تقييم المخاطر",
+          "en": "Risk assessment"
+        },
+        {
+          "id": "security-safety-6",
+          "ar": "أنظمة التحكم بالدخول",
+          "en": "Access control"
+        },
+        {
+          "id": "security-safety-7",
+          "ar": "السلامة من الحريق",
+          "en": "Fire safety"
+        },
+        {
+          "id": "security-safety-8",
+          "ar": "تدقيق السلامة",
+          "en": "Safety audits"
+        },
+        {
+          "id": "security-safety-9",
+          "ar": "أمن الفعاليات",
+          "en": "Event security"
+        },
+        {
+          "id": "security-safety-10",
+          "ar": "أمن المنازل",
+          "en": "Home security"
+        },
+        {
+          "id": "security-safety-11",
+          "ar": "التدريب على السلامة",
+          "en": "Safety training"
+        },
+        {
+          "id": "security-safety-12",
+          "ar": "استشارات الأمن السيبراني",
+          "en": "Cybersecurity advisory"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "شركات الأمن المرخصة",
+          "خبراء السلامة",
+          "موردو الأنظمة",
+          "استشاريو المخاطر"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الأمن والسلامة",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Security & Safety opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.emergency_relief",
+      "slug": "emergency-relief",
+      "name": {
+        "en": "Emergency & Relief",
+        "ar": "الطوارئ والإغاثة"
+      },
+      "sortOrder": 330,
+      "description": {
+        "ar": "خدمات الاستجابة للطوارئ والدعم المجتمعي والإغاثة والمساعدة الإنسانية.",
+        "en": "Emergency response, community support, relief and humanitarian assistance."
+      },
+      "imageQuery": "humanitarian relief volunteers emergency supplies",
+      "serviceOptions": [
+        {
+          "id": "emergency-relief-1",
+          "ar": "معلومات الطوارئ",
+          "en": "Emergency information"
+        },
+        {
+          "id": "emergency-relief-2",
+          "ar": "أدلة جهات الإغاثة",
+          "en": "Relief organization directory"
+        },
+        {
+          "id": "emergency-relief-3",
+          "ar": "الدعم اللوجستي الإنساني",
+          "en": "Humanitarian logistics"
+        },
+        {
+          "id": "emergency-relief-4",
+          "ar": "توزيع المساعدات",
+          "en": "Aid distribution"
+        },
+        {
+          "id": "emergency-relief-5",
+          "ar": "إيواء الطوارئ",
+          "en": "Emergency shelter"
+        },
+        {
+          "id": "emergency-relief-6",
+          "ar": "الدعم المجتمعي",
+          "en": "Community support"
+        },
+        {
+          "id": "emergency-relief-7",
+          "ar": "خدمات المتطوعين",
+          "en": "Volunteer services"
+        },
+        {
+          "id": "emergency-relief-8",
+          "ar": "المساعدات الغذائية",
+          "en": "Food assistance"
+        },
+        {
+          "id": "emergency-relief-9",
+          "ar": "المستلزمات الطبية الإغاثية",
+          "en": "Medical relief supplies"
+        },
+        {
+          "id": "emergency-relief-10",
+          "ar": "دعم النازحين",
+          "en": "Displacement support"
+        },
+        {
+          "id": "emergency-relief-11",
+          "ar": "إدارة التبرعات للجهات المرخصة",
+          "en": "Donations for registered entities"
+        },
+        {
+          "id": "emergency-relief-12",
+          "ar": "معلومات السلامة",
+          "en": "Safety information"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "المنظمات الإنسانية",
+          "الجمعيات المسجلة",
+          "فرق الإغاثة",
+          "المتطوعون"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الطوارئ والإغاثة",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Emergency & Relief opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.investment_opportunities",
+      "slug": "investment-opportunities",
+      "name": {
+        "en": "Investment & Opportunities",
+        "ar": "الاستثمار والفرص"
+      },
+      "sortOrder": 340,
+      "description": {
+        "ar": "اكتشاف الفرص الاستثمارية والتجارية والشراكات ودراسات الأسواق.",
+        "en": "Investment discovery, business opportunities, partnerships and market research."
+      },
+      "imageQuery": "global investment opportunity business city skyline",
+      "serviceOptions": [
+        {
+          "id": "investment-opportunities-1",
+          "ar": "فرص الامتياز التجاري",
+          "en": "Franchise opportunities"
+        },
+        {
+          "id": "investment-opportunities-2",
+          "ar": "الشراكات التجارية",
+          "en": "Business partnerships"
+        },
+        {
+          "id": "investment-opportunities-3",
+          "ar": "فرص التوزيع",
+          "en": "Distribution opportunities"
+        },
+        {
+          "id": "investment-opportunities-4",
+          "ar": "الوكالات التجارية",
+          "en": "Commercial agencies"
+        },
+        {
+          "id": "investment-opportunities-5",
+          "ar": "دراسات الجدوى",
+          "en": "Feasibility studies"
+        },
+        {
+          "id": "investment-opportunities-6",
+          "ar": "دراسات السوق",
+          "en": "Market research"
+        },
+        {
+          "id": "investment-opportunities-7",
+          "ar": "البحث عن المستثمرين",
+          "en": "Investor discovery"
+        },
+        {
+          "id": "investment-opportunities-8",
+          "ar": "البحث عن شركاء",
+          "en": "Partner matching"
+        },
+        {
+          "id": "investment-opportunities-9",
+          "ar": "فرص التصدير",
+          "en": "Export opportunities"
+        },
+        {
+          "id": "investment-opportunities-10",
+          "ar": "فرص الاستيراد",
+          "en": "Import opportunities"
+        },
+        {
+          "id": "investment-opportunities-11",
+          "ar": "حاضنات الأعمال",
+          "en": "Business incubators"
+        },
+        {
+          "id": "investment-opportunities-12",
+          "ar": "برامج الشركات الناشئة",
+          "en": "Startup programs"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "رواد الأعمال",
+          "المستثمرون",
+          "الموزعون",
+          "شركاء الأعمال"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الاستثمار والفرص",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Investment & Opportunities opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.digital_services",
+      "slug": "digital-services",
+      "name": {
+        "en": "Digital Services",
+        "ar": "الخدمات الرقمية"
+      },
+      "sortOrder": 350,
+      "description": {
+        "ar": "الخدمات الرقمية عن بعد والإنتاج الرقمي والعمليات الإلكترونية.",
+        "en": "Remote digital services, digital production and online operations."
+      },
+      "imageQuery": "digital services remote work laptop workspace",
+      "serviceOptions": [
+        {
+          "id": "digital-services-1",
+          "ar": "إدخال البيانات",
+          "en": "Data entry"
+        },
+        {
+          "id": "digital-services-2",
+          "ar": "المساعد الافتراضي",
+          "en": "Virtual assistance"
+        },
+        {
+          "id": "digital-services-3",
+          "ar": "إدارة المتاجر الرقمية",
+          "en": "Digital store management"
+        },
+        {
+          "id": "digital-services-4",
+          "ar": "خدمة العملاء عن بعد",
+          "en": "Remote customer support"
+        },
+        {
+          "id": "digital-services-5",
+          "ar": "إدارة المحتوى",
+          "en": "Content management"
+        },
+        {
+          "id": "digital-services-6",
+          "ar": "إدارة وسائل التواصل",
+          "en": "Social media management"
+        },
+        {
+          "id": "digital-services-7",
+          "ar": "الترجمة الرقمية",
+          "en": "Digital translation"
+        },
+        {
+          "id": "digital-services-8",
+          "ar": "اختبار البرمجيات",
+          "en": "Software testing"
+        },
+        {
+          "id": "digital-services-9",
+          "ar": "تصميم العروض",
+          "en": "Presentation design"
+        },
+        {
+          "id": "digital-services-10",
+          "ar": "إدارة الملفات",
+          "en": "Digital filing"
+        },
+        {
+          "id": "digital-services-11",
+          "ar": "الأتمتة المكتبية",
+          "en": "Office automation"
+        },
+        {
+          "id": "digital-services-12",
+          "ar": "العمليات الرقمية",
+          "en": "Digital operations"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "المستقلون",
+          "وكالات الخدمات الرقمية",
+          "مراكز الدعم",
+          "مساعدو الأعمال"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الخدمات الرقمية",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Digital Services opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.personal_lifestyle",
+      "slug": "personal-lifestyle",
+      "name": {
+        "en": "Personal & Lifestyle",
+        "ar": "الخدمات الشخصية ونمط الحياة"
+      },
+      "sortOrder": 360,
+      "description": {
+        "ar": "الخدمات الشخصية ونمط الحياة والعناية والرفاهية والخدمات اليومية.",
+        "en": "Personal services, lifestyle, care, wellbeing and everyday assistance."
+      },
+      "imageQuery": "personal lifestyle wellness spa service",
+      "serviceOptions": [
+        {
+          "id": "personal-lifestyle-1",
+          "ar": "العناية الشخصية",
+          "en": "Personal care"
+        },
+        {
+          "id": "personal-lifestyle-2",
+          "ar": "صالونات التجميل",
+          "en": "Beauty salons"
+        },
+        {
+          "id": "personal-lifestyle-3",
+          "ar": "الحلاقة",
+          "en": "Barber services"
+        },
+        {
+          "id": "personal-lifestyle-4",
+          "ar": "العناية بالبشرة",
+          "en": "Skincare"
+        },
+        {
+          "id": "personal-lifestyle-5",
+          "ar": "التصوير الشخصي",
+          "en": "Personal photography"
+        },
+        {
+          "id": "personal-lifestyle-6",
+          "ar": "تنظيم الحياة",
+          "en": "Life organization"
+        },
+        {
+          "id": "personal-lifestyle-7",
+          "ar": "التسوق الشخصي",
+          "en": "Personal shopping"
+        },
+        {
+          "id": "personal-lifestyle-8",
+          "ar": "خدمات المناسبات",
+          "en": "Occasion services"
+        },
+        {
+          "id": "personal-lifestyle-9",
+          "ar": "العناية بالحيوانات الأليفة",
+          "en": "Pet care"
+        },
+        {
+          "id": "personal-lifestyle-10",
+          "ar": "خدمات الاستقبال",
+          "en": "Concierge services"
+        },
+        {
+          "id": "personal-lifestyle-11",
+          "ar": "التدريب على المهارات الشخصية",
+          "en": "Personal skills coaching"
+        },
+        {
+          "id": "personal-lifestyle-12",
+          "ar": "خدمات كبار الشخصيات",
+          "en": "VIP services"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "مقدمو العناية",
+          "صالونات",
+          "مستشارو نمط الحياة",
+          "الخدمات الشخصية"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص الخدمات الشخصية ونمط الحياة",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Personal & Lifestyle opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.research_science",
+      "slug": "research-science",
+      "name": {
+        "en": "Research & Science",
+        "ar": "البحث والعلوم"
+      },
+      "sortOrder": 370,
+      "description": {
+        "ar": "البحث العلمي والتحليل والاختبارات والمختبرات والخدمات البحثية.",
+        "en": "Scientific research, analytics, testing, laboratories and research services."
+      },
+      "imageQuery": "scientific research laboratory scientists microscopy",
+      "serviceOptions": [
+        {
+          "id": "research-science-1",
+          "ar": "خدمات المختبرات",
+          "en": "Laboratory services"
+        },
+        {
+          "id": "research-science-2",
+          "ar": "الاختبارات والتحليل",
+          "en": "Testing and analysis"
+        },
+        {
+          "id": "research-science-3",
+          "ar": "الاستشارات البحثية",
+          "en": "Research consulting"
+        },
+        {
+          "id": "research-science-4",
+          "ar": "تحليل البيانات العلمية",
+          "en": "Scientific data analysis"
+        },
+        {
+          "id": "research-science-5",
+          "ar": "الدراسات الميدانية",
+          "en": "Field studies"
+        },
+        {
+          "id": "research-science-6",
+          "ar": "الاستبيانات",
+          "en": "Surveys"
+        },
+        {
+          "id": "research-science-7",
+          "ar": "مراجعة الأبحاث",
+          "en": "Research review"
+        },
+        {
+          "id": "research-science-8",
+          "ar": "التحرير الأكاديمي",
+          "en": "Academic editing"
+        },
+        {
+          "id": "research-science-9",
+          "ar": "النمذجة والمحاكاة",
+          "en": "Modeling and simulation"
+        },
+        {
+          "id": "research-science-10",
+          "ar": "البحوث الطبية",
+          "en": "Medical research"
+        },
+        {
+          "id": "research-science-11",
+          "ar": "اختبارات المواد",
+          "en": "Materials testing"
+        },
+        {
+          "id": "research-science-12",
+          "ar": "خدمات الإحصاء",
+          "en": "Statistical services"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "المختبرات",
+          "الجامعات",
+          "مراكز البحث",
+          "الاستشاريون العلميون"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص البحث والعلوم",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Research & Science opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.nonprofit_community",
+      "slug": "nonprofit-community",
+      "name": {
+        "en": "Nonprofit & Community",
+        "ar": "القطاع غير الربحي والمجتمع"
+      },
+      "sortOrder": 380,
+      "description": {
+        "ar": "المنظمات غير الربحية والمبادرات المجتمعية والتطوع والتعاون.",
+        "en": "Nonprofits, community initiatives, volunteering and collaboration."
+      },
+      "imageQuery": "community volunteers nonprofit social support",
+      "serviceOptions": [
+        {
+          "id": "nonprofit-community-1",
+          "ar": "دليل المنظمات",
+          "en": "Organization directory"
+        },
+        {
+          "id": "nonprofit-community-2",
+          "ar": "برامج التطوع",
+          "en": "Volunteer programs"
+        },
+        {
+          "id": "nonprofit-community-3",
+          "ar": "المبادرات المجتمعية",
+          "en": "Community initiatives"
+        },
+        {
+          "id": "nonprofit-community-4",
+          "ar": "العضويات",
+          "en": "Memberships"
+        },
+        {
+          "id": "nonprofit-community-5",
+          "ar": "إدارة المتطوعين",
+          "en": "Volunteer management"
+        },
+        {
+          "id": "nonprofit-community-6",
+          "ar": "برامج التوعية",
+          "en": "Awareness programs"
+        },
+        {
+          "id": "nonprofit-community-7",
+          "ar": "الشراكات المجتمعية",
+          "en": "Community partnerships"
+        },
+        {
+          "id": "nonprofit-community-8",
+          "ar": "خدمات جمع التبرعات المرخصة",
+          "en": "Fundraising for registered entities"
+        },
+        {
+          "id": "nonprofit-community-9",
+          "ar": "المشاريع التنموية",
+          "en": "Development projects"
+        },
+        {
+          "id": "nonprofit-community-10",
+          "ar": "دعم المجتمعات المحلية",
+          "en": "Local community support"
+        },
+        {
+          "id": "nonprofit-community-11",
+          "ar": "المسؤولية الاجتماعية",
+          "en": "Corporate social responsibility"
+        },
+        {
+          "id": "nonprofit-community-12",
+          "ar": "التقارير المجتمعية",
+          "en": "Community reporting"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "الجمعيات",
+          "المبادرات",
+          "المتطوعون",
+          "المؤسسات المجتمعية"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص القطاع غير الربحي والمجتمع",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Nonprofit & Community opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.travel_experiences",
+      "slug": "travel-experiences",
+      "name": {
+        "en": "Tourism & Experiences",
+        "ar": "السياحة والتجارب"
+      },
+      "sortOrder": 390,
+      "description": {
+        "ar": "السياحة والتجارب المحلية والأنشطة الثقافية والجولات والرحلات.",
+        "en": "Tourism, local experiences, cultural activities, tours and excursions."
+      },
+      "imageQuery": "cultural tourism travel destination scenic tour",
+      "serviceOptions": [
+        {
+          "id": "travel-experiences-1",
+          "ar": "الجولات السياحية",
+          "en": "Guided tours"
+        },
+        {
+          "id": "travel-experiences-2",
+          "ar": "المرشدون المحليون",
+          "en": "Local guides"
+        },
+        {
+          "id": "travel-experiences-3",
+          "ar": "التجارب الثقافية",
+          "en": "Cultural experiences"
+        },
+        {
+          "id": "travel-experiences-4",
+          "ar": "رحلات الطبيعة",
+          "en": "Nature excursions"
+        },
+        {
+          "id": "travel-experiences-5",
+          "ar": "السياحة البيئية",
+          "en": "Eco-tourism"
+        },
+        {
+          "id": "travel-experiences-6",
+          "ar": "رحلات المغامرات",
+          "en": "Adventure trips"
+        },
+        {
+          "id": "travel-experiences-7",
+          "ar": "الأنشطة البحرية",
+          "en": "Water activities"
+        },
+        {
+          "id": "travel-experiences-8",
+          "ar": "المتاحف والمعالم",
+          "en": "Museums and landmarks"
+        },
+        {
+          "id": "travel-experiences-9",
+          "ar": "تجارب الطعام",
+          "en": "Food experiences"
+        },
+        {
+          "id": "travel-experiences-10",
+          "ar": "الجولات العائلية",
+          "en": "Family activities"
+        },
+        {
+          "id": "travel-experiences-11",
+          "ar": "تجارب الأعمال",
+          "en": "Business experiences"
+        },
+        {
+          "id": "travel-experiences-12",
+          "ar": "حجوزات الأنشطة",
+          "en": "Activity bookings"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "المرشدون",
+          "شركات السياحة",
+          "مقدمو التجارب",
+          "المواقع الثقافية"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص السياحة والتجارب",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Tourism & Experiences opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    },
+    {
+      "id": "domain.marketplace_support",
+      "slug": "marketplace-support",
+      "name": {
+        "en": "Marketplace & Customer Support",
+        "ar": "دعم الأسواق وخدمة العملاء"
+      },
+      "sortOrder": 400,
+      "description": {
+        "ar": "أدوات دعم السوق وخدمة العملاء وحل النزاعات والعمليات التجارية.",
+        "en": "Marketplace operations, customer support, dispute handling and commercial operations."
+      },
+      "imageQuery": "customer support team service operations dashboard",
+      "serviceOptions": [
+        {
+          "id": "marketplace-support-1",
+          "ar": "خدمة العملاء",
+          "en": "Customer support"
+        },
+        {
+          "id": "marketplace-support-2",
+          "ar": "إدارة الشكاوى",
+          "en": "Complaint management"
+        },
+        {
+          "id": "marketplace-support-3",
+          "ar": "حل النزاعات التجارية",
+          "en": "Commercial dispute handling"
+        },
+        {
+          "id": "marketplace-support-4",
+          "ar": "إدارة المرتجعات",
+          "en": "Returns management"
+        },
+        {
+          "id": "marketplace-support-5",
+          "ar": "مراقبة جودة الخدمة",
+          "en": "Service quality monitoring"
+        },
+        {
+          "id": "marketplace-support-6",
+          "ar": "إدارة الموردين",
+          "en": "Supplier management"
+        },
+        {
+          "id": "marketplace-support-7",
+          "ar": "تدقيق القوائم",
+          "en": "Listing moderation"
+        },
+        {
+          "id": "marketplace-support-8",
+          "ar": "التحقق من البائعين",
+          "en": "Seller verification"
+        },
+        {
+          "id": "marketplace-support-9",
+          "ar": "إدارة التقييمات",
+          "en": "Review management"
+        },
+        {
+          "id": "marketplace-support-10",
+          "ar": "الدعم متعدد اللغات",
+          "en": "Multilingual support"
+        },
+        {
+          "id": "marketplace-support-11",
+          "ar": "مراكز الاتصال",
+          "en": "Contact centers"
+        },
+        {
+          "id": "marketplace-support-12",
+          "ar": "الوساطة التجارية",
+          "en": "Commercial mediation"
+        }
+      ],
+      "providerTypes": {
+        "ar": [
+          "مزودو خدمة العملاء",
+          "شركات الدعم",
+          "مديرو الأسواق",
+          "مزودو التحقق"
+        ],
+        "en": [
+          "Providers",
+          "Companies",
+          "Specialists",
+          "Partners"
+        ]
+      },
+      "opportunityTypes": {
+        "ar": [
+          "فرص دعم الأسواق وخدمة العملاء",
+          "شراكات وموردون متخصصون",
+          "توسع الأعمال والخدمات"
+        ],
+        "en": [
+          "Marketplace & Customer Support opportunities",
+          "Specialist partnerships and suppliers",
+          "Business and service expansion"
+        ]
+      }
+    }
+  ]
+}

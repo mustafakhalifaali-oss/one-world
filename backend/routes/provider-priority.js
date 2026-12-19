@@ -1,6 +1,6 @@
 'use strict';
 
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { activationForService } = require('../providers/provider-activation');
 
 const PRIORITY = {
@@ -56,7 +56,7 @@ function priorityRoute(req, res) {
   const url = new URL(req.url, `http://${req.headers.host || '127.0.0.1'}`);
   if (url.pathname !== '/api/providers/activation/plan') return false;
 
-  let data = ONE_WORLD_MASTER_MAP.services.map(priorityFor);
+  let data = GLOBAL_SERVICES.map(priorityFor);
   const tier = (url.searchParams.get('tier') || '').toUpperCase();
   const state = url.searchParams.get('state') || '';
   const domain = url.searchParams.get('domain') || '';

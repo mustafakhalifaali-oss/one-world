@@ -8,13 +8,12 @@ const PROBES = {
   frankfurter: { url: 'https://api.frankfurter.dev/v2/rates?base=EUR&symbols=USD', timeout: 5000 },
   openlibrary: { url: 'https://openlibrary.org/search.json?q=one%20world&limit=1', timeout: 5000 },
   crossref: { url: 'https://api.crossref.org/works?query.bibliographic=one%20world&rows=1', timeout: 5000 },
-  worldbank: { url: 'https://api.worldbank.org/v2/country/EGY/indicator/NY.GDP.MKTP.CD?format=json&per_page=1', timeout: 5000 },
+  worldbank: { url: 'https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=1', timeout: 5000 },
   who_health_topics: { url: 'https://www.who.int/api/news/healthtopics', timeout: 5000 },
   who_emergencies: { url: 'https://www.who.int/api/emergencies/healthtopics', timeout: 5000 },
   unesco_uis: { url: 'https://data.unesco.org/api/explore/v2.1/catalog/datasets/uis001/records?limit=1', timeout: 5000 },
   wikimedia: { url: 'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=info&titles=One_World', timeout: 5000 },
   serpapi: { url: 'https://serpapi.com/search.json?engine=google&q=one%20world', timeout: 5000 },
-  geoapify: { url: 'https://api.geoapify.com/v2/places?categories=commercial&limit=1&filter=countrycode:eg&apiKey=', timeout: 5000 },
   scholarshipapi: { url: 'https://api.scholarshipapi.com/v1/search?limit=1', timeout: 5000 }
 };
 

@@ -1,0 +1,15 @@
+{
+  "name": "one-world-matrix",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ONE WORLD MATRIX — global digital platform",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node backend/server.js",
+    "db:migrate:phase1": "node scripts/phase1-apply-migrations.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}

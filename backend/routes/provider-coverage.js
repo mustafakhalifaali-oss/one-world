@@ -1,7 +1,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { familyForService } = require('../providers/provider-family-router');
 
 const policyPath = path.join(__dirname, '..', '..', 'app', 'data', 'provider-runtime-policy.json');
@@ -18,7 +18,7 @@ function coverageRoute(req,res){
   if(req.method!=='GET') return false;
   const u=new URL(req.url,`http://${req.headers.host||'127.0.0.1'}`);
   if(u.pathname!=='/api/providers/coverage') return false;
-  const services=ONE_WORLD_MASTER_MAP.services.map(s=>{const family=familyForService(s.id); const providers=familyToProviders(family); return {id:s.id,name:s.name,domain:s.domain,catalogTier:s.id.startsWith('exp-')?'EXPANSION_CATALOG':'OPERATIONAL_CORE',providerFamily:family,providers,providersConfigured:providers.map(p=>({provider:p,configured:configured(p)}))};});
+  const services=GLOBAL_SERVICES.map(s=>{const family=familyForService(s.id); const providers=familyToProviders(family); return {id:s.id,name:s.name,domain:s.domain,catalogTier:'CANONICAL_620',providerFamily:family,providers,providersConfigured:providers.map(p=>({provider:p,configured:configured(p)}))};});
   const familyCounts={}; for(const s of services) familyCounts[s.providerFamily||'unassigned']=(familyCounts[s.providerFamily||'unassigned']||0)+1;
   res.writeHead(200,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});
   res.end(JSON.stringify({version:'L5-Provider-Coverage-1.0',services:services.length,familyCounts,services})); return true;

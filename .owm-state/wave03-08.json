@@ -1,0 +1,19 @@
+{
+  "release": "OWM-WAVE-03-08",
+  "installedAt": "2026-12-09T12:30:21+02:00",
+  "project": "One World Matrix",
+  "waves": {
+    "03_identity_business": "installed",
+    "04_marketplace": "installed",
+    "05_orders_fulfillment": "installed",
+    "06_commerce_finance": "foundation_installed_provider_activation_pending",
+    "07_communications_ai": "foundation_installed_ai_provider_activation_pending",
+    "08_trust_operations_integrations": "foundation_installed_human_review_and_provider_activation_pending"
+  },
+  "canonicalServiceTaxonomy": 620,
+  "additionalServiceTypes": 487,
+  "externalProvidersActivated": false,
+  "productionAssurance": "remain_paused_until_final_project_completion",
+  "projectTestsAndAudits": "deferred_until_final_project_completion",
+  "serverRestart": "deferred_to_preserve_current_runtime"
+}

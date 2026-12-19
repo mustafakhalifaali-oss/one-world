@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "defaultPlatformLocale": "en",
+  "marketActivationPolicy": "MARKET_FOUNDATION_ONLY_UNTIL_COMPLIANCE_AND_PROVIDER_READINESS",
+  "markets": [
+    {
+      "code": "US",
+      "name": "United States",
+      "marketType": "COUNTRY",
+      "baseCurrency": "USD",
+      "defaultLocale": "en-US",
+      "supportedLocales": [
+        "en-US",
+        "es-US"
+      ],
+      "operationalState": "FOUNDATION_ONLY",
+      "transactionsEnabled": false
+    },
+    {
+      "code": "EU",
+      "name": "European Union",
+      "marketType": "REGIONAL",
+      "baseCurrency": "EUR",
+      "defaultLocale": "en",
+      "supportedLocales": [
+        "en",
+        "bg",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "et",
+        "fi",
+        "fr",
+        "de",
+        "el",
+        "hu",
+        "ga",
+        "it",
+        "lv",
+        "lt",
+        "mt",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "es",
+        "sv"
+      ],
+      "operationalState": "FOUNDATION_ONLY",
+      "transactionsEnabled": false
+    }
+  ],
+  "currencies": [
+    {
+      "code": "USD",
+      "name": "US Dollar",
+      "symbol": "$",
+      "minorUnit": 2,
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "code": "EUR",
+      "name": "Euro",
+      "symbol": "€",
+      "minorUnit": 2,
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "code": "CZK",
+      "name": "Czech Koruna",
+      "symbol": "Kč",
+      "minorUnit": 2,
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "code": "DKK",
+      "name": "Danish Krone",
+      "symbol": "kr",
+      "minorUnit": 2,
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "code": "HUF",
+      "name": "Hungarian Forint",
+      "symbol": "Ft",
+      "minorUnit": 2,
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "code": "PLN",
+      "name": "Polish Zloty",
+      "symbol": "zł",
+      "minorUnit": 2,
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "code": "RON",
+      "name": "Romanian Leu",
+      "symbol": "lei",
+      "minorUnit": 2,
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "code": "SEK",
+      "name": "Swedish Krona",
+      "symbol": "kr",
+      "minorUnit": 2,
+      "status": "REFERENCE_ONLY"
+    }
+  ],
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "marketCode": "US",
+      "currency": "USD",
+      "defaultLocale": "en-US",
+      "nativeLocales": [
+        "en-US",
+        "es-US"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "de-AT"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "nl-BE",
+        "fr-BE",
+        "de-BE"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "bg-BG"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "hr-HR"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "el-CY",
+        "tr-CY"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "marketCode": "EU",
+      "currency": "CZK",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "cs-CZ"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "marketCode": "EU",
+      "currency": "DKK",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "da-DK"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "et-EE"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "fi-FI",
+        "sv-FI"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "fr-FR"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "de-DE"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "el-GR"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "marketCode": "EU",
+      "currency": "HUF",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "hu-HU"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "en-IE",
+        "ga-IE"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "it-IT"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "lv-LV"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "lt-LT"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "fr-LU",
+        "de-LU",
+        "lb-LU"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "mt-MT",
+        "en-MT"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "nl-NL"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "marketCode": "EU",
+      "currency": "PLN",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "pl-PL"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "pt-PT"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "marketCode": "EU",
+      "currency": "RON",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "ro-RO"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "sk-SK"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "sl-SI"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "marketCode": "EU",
+      "currency": "EUR",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "es-ES"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "marketCode": "EU",
+      "currency": "SEK",
+      "defaultLocale": "en",
+      "nativeLocales": [
+        "sv-SE"
+      ],
+      "availabilityState": "FOUNDATION_ONLY",
+      "operationalControls": {
+        "payments": "NOT_CONFIGURED",
+        "tax": "REQUIRES_COUNTRY_REVIEW",
+        "sellerVerification": "REQUIRES_PROVIDER_CONFIGURATION",
+        "privacy": "REQUIRES_LEGAL_REVIEW"
+      }
+    }
+  ]
+}

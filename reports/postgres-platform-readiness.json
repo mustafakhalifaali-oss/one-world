@@ -1,0 +1,134 @@
+{
+  "generatedAt": "2026-11-21T17:04:26.949Z",
+  "project": "One World Matrix",
+  "checks": {
+    "environment": {
+      "status": "PASS",
+      "envFileExists": true,
+      "databaseDriver": "postgres",
+      "runtimeUrlConfigured": true,
+      "migrationUrlConfigured": true,
+      "cutoverApprovalConfigured": true
+    },
+    "cutoverGate": {
+      "status": "PASS",
+      "cutoverReady": true,
+      "storeReady": true,
+      "atomicReady": true,
+      "scannedFiles": 117,
+      "directStoreConsumers": 0,
+      "legacyReadWriteCandidates": 0,
+      "atomicMutationCandidates": 7,
+      "approvalConfigured": true
+    },
+    "postgresSchema": {
+      "status": "PASS",
+      "ping": true,
+      "expectedTables": {
+        "_one_world_migrations": true,
+        "one_world_collection_records_v2": true,
+        "one_world_collection_state_v2": true,
+        "owm_service_readiness": true
+      },
+      "missingTables": []
+    },
+    "migrationLedger": {
+      "status": "PASS",
+      "expectedMigrations": 6,
+      "recordedMigrations": 6,
+      "migrationMismatches": [],
+      "unexpectedMigrations": []
+    },
+    "collectionStorage": {
+      "status": "PASS",
+      "localCollections": 21,
+      "databaseCollectionStates": 21,
+      "localArrayRecords": 10,
+      "databaseRecords": 10
+    },
+    "serviceReadiness": {
+      "status": "PASS",
+      "expectedServices": 620,
+      "databaseServices": 620
+    },
+    "apiHealth": {
+      "status": "PASS",
+      "httpStatus": 200,
+      "applicationStatus": "ok",
+      "serviceCatalogCount": 620,
+      "serverTimePresent": true
+    },
+    "serviceManager": {
+      "status": "PASS",
+      "statusLine": "run: /data/data/com.termux/files/usr/var/service/one-world: (pid 6744) 5753s"
+    }
+  },
+  "inventory": {
+    "jsonCollections": 21,
+    "jsonRecords": 10,
+    "packageScripts": [],
+    "packageManager": {
+      "name": "one-world-matrix",
+      "packageVersion": "0.1.0"
+    },
+    "testFiles": [],
+    "backendRouteFiles": [
+      "backend/routes/ai.js",
+      "backend/routes/all-285-operational.js",
+      "backend/routes/business.js",
+      "backend/routes/commerce.js",
+      "backend/routes/compatibility-v3.js",
+      "backend/routes/compatibility-v4.js",
+      "backend/routes/contracts.js",
+      "backend/routes/core.js",
+      "backend/routes/database.js",
+      "backend/routes/discovery-feed.js",
+      "backend/routes/discovery.js",
+      "backend/routes/finance.js",
+      "backend/routes/health.js",
+      "backend/routes/images.js",
+      "backend/routes/live.js",
+      "backend/routes/marketplace.js",
+      "backend/routes/monetization.js",
+      "backend/routes/payments.js",
+      "backend/routes/platform.js",
+      "backend/routes/product.js",
+      "backend/routes/provider-activation-impact.js",
+      "backend/routes/provider-activation-wave1.js",
+      "backend/routes/provider-activation-wave2.js",
+      "backend/routes/provider-activation.js",
+      "backend/routes/provider-batch-activation.js",
+      "backend/routes/provider-connectivity.js",
+      "backend/routes/provider-coverage.js",
+      "backend/routes/provider-credential-readiness.js",
+      "backend/routes/provider-dashboard.js",
+      "backend/routes/provider-e2e.js",
+      "backend/routes/provider-execution.js",
+      "backend/routes/provider-priority-activation.js",
+      "backend/routes/provider-priority.js",
+      "backend/routes/provider-readiness.js",
+      "backend/routes/provider-status.js",
+      "backend/routes/provider.js",
+      "backend/routes/readiness.js",
+      "backend/routes/runtime-status.js",
+      "backend/routes/search.js",
+      "backend/routes/service-actions.js",
+      "backend/routes/service-runtime.js",
+      "backend/routes/services.js",
+      "backend/routes/support.js",
+      "backend/routes/travel.js",
+      "backend/routes/v1.js"
+    ],
+    "migrationFiles": [
+      "database/migrations/001_initial.sql",
+      "database/migrations/003_one_world_repository_compat.sql",
+      "database/migrations/20261103_001_service_readiness.sql",
+      "database/migrations/20261115_001_repository_v2.sql",
+      "database/migrations/20261118_001_payment_webhook_idempotency.sql",
+      "database/migrations/20261119_001_repository_v2_hardening.sql"
+    ]
+  },
+  "warnings": [],
+  "overall": "BASELINE_OK",
+  "failedChecks": 0
+}

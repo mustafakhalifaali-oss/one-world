@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "engine": "postgresql",
+  "migrations": [
+    {
+      "id": "001_initial",
+      "file": "001_initial.sql",
+      "checksum": "runtime-generated"
+    }
+  ]
+}

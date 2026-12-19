@@ -2,7 +2,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { candidateProviders } = require('../providers/provider-activation');
 
 const policyPath = path.join(__dirname, '../../app/data/provider-runtime-policy.json');
@@ -29,7 +29,7 @@ function configured(provider) {
 
 function dependencyMap() {
   const map = new Map();
-  for (const service of ONE_WORLD_MASTER_MAP.services) {
+  for (const service of GLOBAL_SERVICES) {
     const providers = candidateProviders(service.id) || [];
     for (const provider of providers) {
       if (!map.has(provider)) map.set(provider, []);
@@ -90,7 +90,7 @@ async function providerCredentialReadinessRoute(req, res) {
     configuredProviders: configured,
     missingCredentialProviders: missing,
     dependencyEdges: dependentServices,
-    serviceCount: ONE_WORLD_MASTER_MAP.services.length,
+    serviceCount: GLOBAL_SERVICES.length,
     secretValuesExposed: false
   });
   return true;

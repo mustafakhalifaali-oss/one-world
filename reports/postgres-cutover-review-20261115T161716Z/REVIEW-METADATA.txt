@@ -1,0 +1,58 @@
+DATABASE_URL=EXCLUDED
+ENV_FILES=EXCLUDED
+LIVE_JSON_DATA=EXCLUDED
+ENV_LOADERS=EXCLUDED
+[JSON INVENTORY]
+users.json 382 bytes
+providers.json 3 bytes
+requests.json 3 bytes
+orders.json 3 bytes
+saved.json 3 bytes
+notifications.json 3 bytes
+platform.json 203 bytes
+businesses.json 3 bytes
+business_subscriptions.json 3 bytes
+business_listings.json 3 bytes
+leads.json 3 bytes
+revenue_records.json 3 bytes
+invoices.json 3 bytes
+business_plans.json 1138 bytes
+payouts.json 3 bytes
+commission_rules.json 487 bytes
+wallets.json 3 bytes
+payment_methods.json 3 bytes
+transactions.json 3 bytes
+credits.json 3 bytes
+support_tickets.json 3 bytes
+provider-e2e-verification.json 7941 bytes
+sessions.json 520 bytes
+service-readiness-v1.json 330114 bytes
+[SOURCE HASHES]
+5b3c42a097516382c5653f8382b710fa1a8cd1b2ca287da0b5afde17a7943dcb  reports/postgres-cutover-review-20261115T161716Z/source/backend/server.js
+1e80e9878183d5cb6dcc036bf0e17fc7b996062ca8d9c8f7ccc83f3bb2706dd2  reports/postgres-cutover-review-20261115T161716Z/source/backend/core/database.js
+a26c78c9153e171c6836c7b0ab9d0c39ef07faa3a39c77bd988150db614c61a5  reports/postgres-cutover-review-20261115T161716Z/source/backend/core/postgres.js
+276dd3dd0ddfc07ade0c9afe2c0887ef50a3d9e7ae5759bf8a66de67defceb1d  reports/postgres-cutover-review-20261115T161716Z/source/backend/core/repository.js
+a26ea3a2f2537cc4be427315eaa5b00040b85ace774445c01567caa7d7f02527  reports/postgres-cutover-review-20261115T161716Z/source/backend/core/store.js
+a9a4fca0d8069d2d71b7122b6de0bfe350b8c38b7fdec432448c494c07fe0ee1  reports/postgres-cutover-review-20261115T161716Z/source/backend/core/postgres-cutover-gate.js
+2ee7100310554ba428059d1df16c8e8989449d3473e48bca3fb545efb92707d2  reports/postgres-cutover-review-20261115T161716Z/source/backend/core/production.js
+ade6ada18e9847a723cd711aebed824a9a23e877fb68af059f5c1fbd4814580b  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/database.js
+51a3c3c33c652a401aeab918a8945ddc14231441ce09b5f01515cd590e2fd2d1  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/core.js
+c3c0adf0d4600c43a42b7490a4fce024615e7ff1bf189d160d6a7761e4277ae8  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/product.js
+078f86cf469eb182c9765974d051afb8f4a752c3105e0ac7c6bd1049b5cd9923  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/provider.js
+76767aaa8a2bffb5ed3a2042285995b2cc13b1dd434abf0dae53bd7b95eea3f3  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/business.js
+62db2fea7ae92eab8df13ff1512e3f8bb0d7d5c6ef71ad5065e893e9db6cc845  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/marketplace.js
+0bdfb7fb30571fa3ac46cfb33ded37ed382f5f54cba43615b579b76c09de13bb  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/commerce.js
+6838149c3b329551d0b05c2de9ec4925e46b8c7d90de4877039dd0bc8fb8f972  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/monetization.js
+1a7769482f195e4de5e0b7b450da164a6768042bd4ae96a7e56d2a31410566cc  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/travel.js
+c18d5dcbd12b428e044157b2cc3ed636463709a358fbfb71a904ff51d2c96e9d  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/finance.js
+8b163816fe8714b1d55e910579364c917cc02cc317fc7aebf4376b138e4d419d  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/support.js
+5a832b0de9ed82b4bf55ac43a92e113af600e88499af4de528e436dba898c5d6  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/discovery-feed.js
+306839581b248bf88973a1b38ff6707595fe2de11b0a5b9e694f93d4116ee187  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/payments.js
+55c7c3daa9bf910dde7a84bcca2256dace65622c1b82548a59a2d44eecb28609  reports/postgres-cutover-review-20261115T161716Z/source/backend/routes/compatibility-v3.js
+224fbf4143cb1fe150bf243df75652fbce433acee6480ef0a21847592a5fe3db  reports/postgres-cutover-review-20261115T161716Z/source/backend/providers/commerce-orchestrator.js
+01e3d5b26c51d219f65277a366388d16309f9513a2109d3b2083593ea36b2efd  reports/postgres-cutover-review-20261115T161716Z/source/package.json
+931336b9e2d4cbaa207a509bf709f41567a6f65e50a8d19dfa50fd66b23b5fff  reports/postgres-cutover-review-20261115T161716Z/source/render.yaml
+c2fe69af1613878ef8768206202fa6a5a8f51261b58ca735730c6d8cbedc38fa  reports/postgres-cutover-review-20261115T161716Z/source/database/migrations/001_initial.sql
+d71bf47d74e523906b4e5e2d7ea47bbd5ff3f4235a35c10ed037a2a3807a6f97  reports/postgres-cutover-review-20261115T161716Z/source/database/migrations/003_one_world_repository_compat.sql
+50ff329e2c7320d0434ad7c20ff2bb253cf0d31786b412ab0d69081c3876f72c  reports/postgres-cutover-review-20261115T161716Z/source/database/migrations/20261103_001_service_readiness.sql
+7032c9e4c19228f453651a3a08584506745e5d63bec58d164ab2e0be86474359  reports/postgres-cutover-review-20261115T161716Z/source/database/migrations/manifest.json

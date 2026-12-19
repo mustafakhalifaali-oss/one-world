@@ -1,5 +1,5 @@
 'use strict';
-const { ONE_WORLD_MASTER_MAP } = require('../../app/data/services');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 const { executeService } = require('../providers/e2e-service-runner');
 
 function json(res, status, data) {
@@ -18,14 +18,14 @@ async function providerE2ERoute(req, res) {
   const requested = String(u.searchParams.get('service') || '').trim();
   const limit = Math.max(1, Math.min(25, Number(u.searchParams.get('limit') || 10)));
   const services = requested
-    ? ONE_WORLD_MASTER_MAP.services.filter(s => s.id === requested).map(s => s.id)
-    : ONE_WORLD_MASTER_MAP.services.slice(0, limit).map(s => s.id);
+    ? GLOBAL_SERVICES.filter(s => s.id === requested).map(s => s.id)
+    : GLOBAL_SERVICES.slice(0, limit).map(s => s.id);
 
   if (requested && !services.length) return json(res, 404, { error: 'Service not found', service: requested });
 
   const context = {
-    country: u.searchParams.get('country') || 'eg',
-    location: u.searchParams.get('location') || 'Cairo',
+    country: u.searchParams.get('country') || 'us',
+    location: u.searchParams.get('location') || 'New York',
     lang: u.searchParams.get('lang') || 'en'
   };
 

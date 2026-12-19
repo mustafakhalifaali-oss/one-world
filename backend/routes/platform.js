@@ -1,14 +1,12 @@
 const {
   ONE_WORLD_MASTER_MAP = {},
-  ONE_WORLD_SERVICES = [],
   ONE_WORLD_CATALOG = {}
 } = require('../../app/data/services.js');
+const { GLOBAL_SERVICES } = require('../providers/global-catalog');
 
-const services = Array.isArray(ONE_WORLD_SERVICES)
-  ? ONE_WORLD_SERVICES
-  : Array.isArray(ONE_WORLD_MASTER_MAP.services)
-    ? ONE_WORLD_MASTER_MAP.services
-    : [];
+// Public catalog endpoints use the canonical 620-service source.
+// Historical intelligence/platformCore capability records remain additive.
+const services = GLOBAL_SERVICES;
 
 const intelligence = Array.isArray(ONE_WORLD_MASTER_MAP.intelligence)
   ? ONE_WORLD_MASTER_MAP.intelligence
@@ -48,7 +46,7 @@ function platformRoute(req, res, pathname, searchParams) {
     const discoveryCapabilities = values.filter(x => String(x?.mode || x?.capability || '').toUpperCase() === 'LIVE_DISCOVERY').length;
     let languages = 13;
     try { languages = require('fs').readdirSync(require('path').join(__dirname, '../../app/data/i18n')).filter(x => x.endsWith('.json')).length || languages; } catch (_) {}
-    return json(res, 200, { name:'One World Matrix', status:'live', serverTime:new Date().toISOString(), services:services.length, liveCapabilities, discoveryCapabilities, languages, environment:process.env.NODE_ENV||'development' });
+    return json(res, 200, { name:'One World Matrix', status:'catalog_available', serverTime:new Date().toISOString(), services:services.length, liveCapabilities, discoveryCapabilities, languages, environment:process.env.NODE_ENV||'development' });
   }
 
   if (pathname === '/api/platform') {

@@ -1,0 +1,15 @@
+/* Safe entry-point adapter. Intentionally isolated from service/catalog code. */
+(function(){
+  'use strict';
+  function add(){
+    if(document.getElementById('owm-account-center-entry-v1')) return;
+    const a=document.createElement('a');
+    a.id='owm-account-center-entry-v1';
+    a.href='account-center.html';
+    a.textContent='مركز الحساب والخصوصية';
+    a.setAttribute('aria-label','مركز الحساب والخصوصية');
+    a.style.cssText='position:fixed;bottom:18px;left:18px;z-index:99999;display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid rgba(115,183,255,.38);border-radius:12px;background:rgba(11,15,22,.92);color:#d9ebff;text-decoration:none;font:600 13px/1 system-ui,-apple-system,Segoe UI,Arial,sans-serif;backdrop-filter:blur(8px);box-shadow:0 10px 26px rgba(0,0,0,.22);';
+    document.body.appendChild(a);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add,{once:true}); else add();
+})();

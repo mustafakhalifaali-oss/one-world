@@ -11,13 +11,15 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="css/owm-fixes-2026.css?v=20261126.8">
 <link rel="stylesheet" href="css/owm-world-brand-2026.css?v=20261128.1">
+  <link rel="stylesheet" href="css/owm-atlas-v1.css?v=20261209.1">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
 </head>
 <body data-page="home">
 <div class="app-shell">
 <aside class="sidebar" id="sidebar">
- <a class="brand" href="index.html"><span class="brand-globe" aria-label="One World Matrix global mark">🌍🛜</span><span class="brand-word"><b>One World</b><small> MATRIX</small></span></a>
+ <a class="brand" href="index.html"><span class="brand-globe" aria-label="One World Matrix geometric mark"><img src="/assets/brand/owm-matrix-mark.svg" alt="" width="38" height="38"></span><span class="brand-word"><b>One World</b><small> MATRIX</small></span></a>
  <div class="side-caption" data-ar="مساحة العمل العالمية" data-en="GLOBAL WORKSPACE">مساحة العمل العالمية</div>
- <nav class="side-nav" aria-label="Primary navigation"><a class="nav-link active" href="index.html" aria-label="Home"><span class="nav-ico">⌂</span><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a><a class="nav-link " href="services.html" aria-label="Services"><span class="nav-ico">◈</span><span data-ar="الخدمات" data-en="Services">الخدمات</span><em>620</em></a><a class="nav-link " href="ai.html" aria-label="One World AI"><span class="nav-ico">✦</span><span data-ar="One World AI" data-en="One World AI">One World AI</span></a><a class="nav-link " href="workspace.html" aria-label="Workspace"><span class="nav-ico">▣</span><span data-ar="مساحتي" data-en="Workspace">مساحتي</span></a><a class="nav-link " href="money.html" aria-label="Money & payments"><span class="nav-ico">◉</span><span data-ar="المال والمدفوعات" data-en="Money &amp; payments">المال والمدفوعات</span></a><a class="nav-link " href="account.html" aria-label="Account & security"><span class="nav-ico">◈</span><span data-ar="الحساب والأمان" data-en="Account &amp; security">الحساب والأمان</span></a><a class="nav-link " href="provider.html" aria-label="Business & providers"><span class="nav-ico">◆</span><span data-ar="الأعمال والمزودون" data-en="Business &amp; providers">الأعمال والمزودون</span></a><a class="nav-link " href="support.html" aria-label="Help & trust"><span class="nav-ico">?</span><span data-ar="المساعدة والثقة" data-en="Help &amp; trust">المساعدة والثقة</span></a></nav>
+ <nav class="side-nav" aria-label="Primary navigation"><a class="nav-link active" href="index.html" aria-label="Home"><span class="nav-ico">⌂</span><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a><a class="nav-link " href="services.html" aria-label="Services"><span class="nav-ico">◈</span><span data-ar="الخدمات" data-en="Services">الخدمات</span></a><a class="nav-link " href="ai.html" aria-label="One World AI"><span class="nav-ico">✦</span><span data-ar="One World AI" data-en="One World AI">One World AI</span></a><a class="nav-link " href="workspace.html" aria-label="Workspace"><span class="nav-ico">▣</span><span data-ar="مساحتي" data-en="Workspace">مساحتي</span></a><a class="nav-link " href="money.html" aria-label="Money & payments"><span class="nav-ico">◉</span><span data-ar="المال والمدفوعات" data-en="Money &amp; payments">المال والمدفوعات</span></a><a class="nav-link " href="account.html" aria-label="Account & security"><span class="nav-ico">◈</span><span data-ar="الحساب والأمان" data-en="Account &amp; security">الحساب والأمان</span></a><a class="nav-link " href="provider.html" aria-label="Business & providers"><span class="nav-ico">◆</span><span data-ar="الأعمال والمزودون" data-en="Business &amp; providers">الأعمال والمزودون</span></a><a class="nav-link " href="support.html" aria-label="Help & trust"><span class="nav-ico">?</span><span data-ar="المساعدة والثقة" data-en="Help &amp; trust">المساعدة والثقة</span></a></nav>
  <div class="sidebar-bottom"><div class="world-status"><span class="pulse-dot"></span><div><b data-ar="منصة عالمية" data-en="Global platform">منصة عالمية</b><small data-ar="كتالوج متعدد المجالات" data-en="Multi-domain catalog">كتالوج متعدد المجالات</small></div></div><div class="version-mark">GLOBAL DIGITAL PLATFORM · OWM</div></div>
 </aside>
 <div class="main-column">
@@ -180,28 +182,7 @@
   <script src="js/owm-global-i18n-and-shell.js?v=20261126.6"></script>
   <script src="js/owm-v2-client.js?v=20261126.7"></script>
 
-<!-- OWM_13_DOMAINS_BAR -->
-<section id="owm13DomainsBar" class="owm-card-surface" style="max-width:1040px;margin:14px auto;">
-  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-    <strong>دليل المجالات الـ 13 (+33,000 خيار عبر 196 دولة)</strong>
-    <a href="/compare.html" style="padding:6px 12px;border-radius:10px;background:#0284c7;color:#fff;text-decoration:none;font-size:0.82rem;">مصفوفة المقارنة ↗</a>
-  </div>
-  <div id="owm13DomainsGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;font-size:0.84rem;"></div>
-</section>
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  fetch('/api/v2/catalog/domains').then(r => r.json()).then(d => {
-    const grid = document.getElementById('owm13DomainsGrid');
-    if (!grid || !Array.isArray(d.domains)) return;
-    grid.innerHTML = d.domains.map((dom, i) => `
-      <a href="/services.html?domain=${encodeURIComponent(dom.slug)}" style="padding:8px 10px;border-radius:10px;background:#0f172a;border:1px solid #334155;color:#e2e8f0;text-decoration:none;display:flex;justify-content:space-between;gap:6px;">
-        <span>${i + 1}. ${dom.ar}</span>
-        <span style="color:#38bdf8;">↗</span>
-      </a>
-    `).join('');
-  }).catch(() => {});
-});
-</script>
+
 
   <script src="js/owm-top-nav-bar.js?v=20261126.9"></script>
 
@@ -386,4 +367,5 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 
   <script src="js/owm-i18n-live.js?v=20261126.14"></script>
+<script src="js/owm-atlas-experience-v1.js?v=20261209.1" defer></script>
 </body></html>

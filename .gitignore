@@ -6,4 +6,3 @@ build/
 .env.local
 *.zip
 *.log
-.DS_Store

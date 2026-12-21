@@ -1,371 +1,141 @@
 <!doctype html>
-<html lang="en" dir="ltr" data-theme="dark">
+<html lang="en" dir="ltr">
 <head>
-<link rel="stylesheet" href="css/owm-platform.css?v=20261124.1">
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#080b18"><meta name="color-scheme" content="dark light">
-<meta name="description" content="One World Matrix connects multi-domain service discovery, business workflows and digital tools in one platform.">
-<title>One World Matrix | Global Digital Services &amp; Business Platform</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌍%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/owm-home-superapp.css?v=20261125.1">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="css/owm-fixes-2026.css?v=20261126.8">
-<link rel="stylesheet" href="css/owm-world-brand-2026.css?v=20261128.1">
-  <link rel="stylesheet" href="css/owm-atlas-v1.css?v=20261209.1">
-  <link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="One World Matrix — discover, compare and execute global services and opportunities.">
+<title>One World Matrix — Global Execution Platform</title>
+<link rel="stylesheet" href="/css/rebuild-v2.css">
+<script src="/rebuild-v2.js" defer></script>
 </head>
-<body data-page="home">
-<div class="app-shell">
-<aside class="sidebar" id="sidebar">
- <a class="brand" href="index.html"><span class="brand-globe" aria-label="One World Matrix geometric mark"><img src="/assets/brand/owm-matrix-mark.svg" alt="" width="38" height="38"></span><span class="brand-word"><b>One World</b><small> MATRIX</small></span></a>
- <div class="side-caption" data-ar="مساحة العمل العالمية" data-en="GLOBAL WORKSPACE">مساحة العمل العالمية</div>
- <nav class="side-nav" aria-label="Primary navigation"><a class="nav-link active" href="index.html" aria-label="Home"><span class="nav-ico">⌂</span><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a><a class="nav-link " href="services.html" aria-label="Services"><span class="nav-ico">◈</span><span data-ar="الخدمات" data-en="Services">الخدمات</span></a><a class="nav-link " href="ai.html" aria-label="One World AI"><span class="nav-ico">✦</span><span data-ar="One World AI" data-en="One World AI">One World AI</span></a><a class="nav-link " href="workspace.html" aria-label="Workspace"><span class="nav-ico">▣</span><span data-ar="مساحتي" data-en="Workspace">مساحتي</span></a><a class="nav-link " href="money.html" aria-label="Money & payments"><span class="nav-ico">◉</span><span data-ar="المال والمدفوعات" data-en="Money &amp; payments">المال والمدفوعات</span></a><a class="nav-link " href="account.html" aria-label="Account & security"><span class="nav-ico">◈</span><span data-ar="الحساب والأمان" data-en="Account &amp; security">الحساب والأمان</span></a><a class="nav-link " href="provider.html" aria-label="Business & providers"><span class="nav-ico">◆</span><span data-ar="الأعمال والمزودون" data-en="Business &amp; providers">الأعمال والمزودون</span></a><a class="nav-link " href="support.html" aria-label="Help & trust"><span class="nav-ico">?</span><span data-ar="المساعدة والثقة" data-en="Help &amp; trust">المساعدة والثقة</span></a></nav>
- <div class="sidebar-bottom"><div class="world-status"><span class="pulse-dot"></span><div><b data-ar="منصة عالمية" data-en="Global platform">منصة عالمية</b><small data-ar="كتالوج متعدد المجالات" data-en="Multi-domain catalog">كتالوج متعدد المجالات</small></div></div><div class="version-mark">GLOBAL DIGITAL PLATFORM · OWM</div></div>
-</aside>
-<div class="main-column">
+<body>
+<div id="owm-app">
 <header class="topbar">
- <button id="menuBtn" class="icon-button mobile-menu" aria-label="Open menu">☰</button>
- <div class="global-search-wrap"><span class="search-glyph">⌕</span><input id="globalSearch" type="search" autocomplete="off" placeholder="ابحث عن خدمة أو مجال…" data-ph-ar="ابحث عن خدمة أو مجال…" data-ph-en="Search services and domains…" aria-label="Search services"><div id="searchDrop" class="search-dropdown" hidden></div></div>
- <div class="top-actions"><label class="language-control" aria-label="Language"><span>文</span><select id="languageSelect" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option></select></label><button id="themeToggle" class="icon-button" type="button" aria-label="Change theme" title="Change theme">◐</button><a class="user-shortcut" href="account.html"><span class="avatar-mini">◎</span><span data-ar="الحساب" data-en="Account">الحساب</span></a></div>
+  <a class="brand" href="/" aria-label="One World Matrix home">
+    <span class="brand-mark">OWM</span>
+    <span><strong>ONE WORLD</strong><small>MATRIX</small></span>
+  </a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="#explore" data-i18n="nav_explore">Explore</a>
+    <a href="#services" data-i18n="nav_services">Services</a>
+    <a href="#how" data-i18n="nav_how">How it works</a>
+    <a href="#business" data-i18n="nav_business">For business</a>
+  </nav>
+  <div class="header-tools">
+    <select id="localeSelect" aria-label="Language">
+      <option value="en">English</option>
+      <option value="de">Deutsch</option>
+      <option value="fr">Français</option>
+      <option value="es">Español</option>
+      <option value="pt">Português</option>
+      <option value="it">Italiano</option>
+      <option value="ja">日本語</option>
+      <option value="zh">中文</option>
+      <option value="ko">한국어</option>
+      <option value="ar">العربية</option>
+    </select>
+    <select id="countrySelect" aria-label="Market">
+      <option value="US">United States</option>
+      <option value="CA">Canada</option>
+      <option value="GB">United Kingdom</option>
+      <option value="DE">Germany</option>
+      <option value="FR">France</option>
+      <option value="NL">Netherlands</option>
+      <option value="SE">Sweden</option>
+      <option value="CH">Switzerland</option>
+      <option value="IE">Ireland</option>
+      <option value="ES">Spain</option>
+      <option value="IT">Italy</option>
+      <option value="PT">Portugal</option>
+      <option value="JP">Japan</option>
+      <option value="SG">Singapore</option>
+      <option value="KR">South Korea</option>
+      <option value="AU">Australia</option>
+    </select>
+    <select id="currencySelect" aria-label="Currency">
+      <option>USD</option><option>EUR</option><option>GBP</option>
+      <option>CAD</option><option>CHF</option><option>JPY</option>
+      <option>SGD</option><option>AUD</option>
+    </select>
+    <a class="account-link" href="/account.html" data-i18n="account">Sign in</a>
+  </div>
 </header>
-<main class="page-main v8-home" id="pageMain">
 
-<section class="owm-welcome-banner" aria-label="Welcome to One World Matrix">
-  <div>
-    <div class="owm-brand-mark"><span class="owm-live-globe" aria-label="One World">🌏</span><span class="owm-matrix-badge">OWM · MATRIX</span><span>ONE WORLD MATRIX</span></div>
-    <h2 class="owm-welcome-title" data-ar="مرحباً بك في One World Matrix — بوابتك الذكية للخدمات والفرص العالمية" data-en="Welcome to One World Matrix — Your Smart Gateway to Global Services">Welcome to One World Matrix — Your Smart Gateway to Global Services</h2>
-    <p class="owm-welcome-sub" data-ar="اختر وجهتك البصرية أو ابدأ بمساعد الذكاء الاصطناعي لتنفيذ رحلتك، دراستك، أو أعمالك عبر الدول في خطوات واضحة." data-en="Jump into visual domains or launch AI-guided workflows for travel, education, and business across borders.">Jump into visual domains or launch AI-guided workflows for travel, education, and business across borders.</p>
-    <div class="owm-welcome-pills">
-      <a class="owm-pill-link primary" href="ai.html" data-ar="تشغيل المساعد الذكي ↗" data-en="Launch One World AI ↗">Launch One World AI ↗</a>
-      <a class="owm-pill-link" href="services.html" data-ar="استكشاف الأقسام" data-en="Browse Domains">Browse Domains</a>
-      <a class="owm-pill-link" href="workspace.html" data-ar="مساحة العمل" data-en="My Workspace">My Workspace</a>
-    </div>
-  </div>
-  <div class="owm-visual-showcase">
-    <a class="owm-visual-tile" href="services.html?domain=travel"><img src="/assets/images/dom-travel.jpg" alt="Global Travel"><span data-ar="السفر والتنقل" data-en="Global Travel">Global Travel</span></a>
-    <a class="owm-visual-tile" href="services.html?domain=business"><img src="/assets/images/dom-business.jpg" alt="Business & Founders"><span data-ar="الأعمال والشركات" data-en="Business & Founders">Business & Founders</span></a>
-    <a class="owm-visual-tile" href="services.html?domain=tech"><img src="/assets/images/dom-tech.jpg" alt="AI & Digital Tech"><span data-ar="التقنية والذكاء" data-en="Tech & AI">Tech & AI</span></a>
-    <a class="owm-visual-tile" href="services.html?domain=finance"><img src="/assets/images/dom-finance.jpg" alt="Global Finance"><span data-ar="المال والمدفوعات" data-en="Global Finance">Global Finance</span></a>
-  </div>
-</section>
-<section class="v8-hero" aria-labelledby="v8HeroTitle">
-  <div class="v8-hero-copy">
-    <div class="v8-kicker-row"><span class="v8-brand-pulse"></span><span data-ar="ون وورلد ماتريكس" data-en="ONE WORLD MATRIX">ون وورلد ماتريكس</span><span class="v8-kicker-sep">/</span><span data-ar="منظومة رقمية عالمية" data-en="GLOBAL DIGITAL ECOSYSTEM">منظومة رقمية عالمية</span></div>
-    <div class="v8-manifesto"><span class="v8-fire-mark" aria-hidden="true"></span><span>GLOBAL DIGITAL SERVICES &amp; BUSINESS PLATFORM</span></div>
-    <h1 id="v8HeroTitle"><span data-ar="خدمات العالم." data-en="Services for a connected world.">خدمات العالم.</span><br><em data-ar="في تجربة رقمية واحدة." data-en="One connected digital experience.">في تجربة رقمية واحدة.</em></h1>
-    <p class="v8-hero-lead" data-ar="اكتشف خدمات من 13 مجالاً، تعرّف على نطاق كل خدمة، واستكشف مسارات الأعمال والطلبات من واجهة موحدة. نعرض حالة التوفر والتكامل بوضوح، دون ادعاء تشغيل غير متحقق." data-en="Explore services across 13 domains, understand each service scope, and access business and request workflows from one interface. Availability and integration status are shown transparently.">اكتشف خدمات من 13 مجالاً، تعرّف على نطاق كل خدمة، واستكشف مسارات الأعمال والطلبات من واجهة موحدة. نعرض حالة التوفر والتكامل بوضوح، دون ادعاء تشغيل غير متحقق.</p>
-    <form class="v8-need-form" id="v8NeedForm" action="ai.html" method="get">
-      <span class="v8-need-icon" aria-hidden="true">✦</span>
-      <label class="v8-sr-only" for="v8NeedInput" data-ar="صف ما تريد إنجازه" data-en="Describe what you want to do">صف ما تريد إنجازه</label>
-      <input id="v8NeedInput" name="q" type="search" autocomplete="off" placeholder="ماذا تريد أن تفعل؟ ابحث بلغتك…" data-ph-ar="ماذا تريد أن تفعل؟ ابحث بلغتك…" data-ph-en="What are you trying to do? Describe it…">
-      <button type="submit"><span data-ar="اكتشف المسار" data-en="Find my path">اكتشف المسار</span><b aria-hidden="true">↗</b></button>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow" data-i18n="hero_eyebrow">THE GLOBAL EXECUTION NETWORK</div>
+    <h1 data-i18n="hero_title">One goal.<br>Connected to the world.</h1>
+    <p data-i18n="hero_subtitle">Discover global services, compare real options and move from intent to execution through one connected platform.</p>
+    <form id="globalSearch" class="search-box">
+      <input id="searchInput" type="search" autocomplete="off" placeholder="What do you want to get done?" data-i18n-placeholder="search_placeholder">
+      <button type="submit" data-i18n="search_button">Explore</button>
     </form>
-    <div class="v8-hero-actions">
-      <a class="v8-button v8-button-hot" href="services.html"><span aria-hidden="true">🌍</span><span data-ar="استكشف عوالم الخدمات" data-en="Explore service worlds">استكشف عوالم الخدمات</span><b aria-hidden="true">↗</b></a>
-      <a class="v8-button v8-button-glass" href="ai.html"><span aria-hidden="true">✧</span><span data-ar="صف احتياجك" data-en="Describe your need">صف احتياجك</span></a>
+    <div id="searchSuggestions" class="search-suggestions" hidden></div>
+    <div class="hero-proof">
+      <span data-i18n="proof_compare">Transparent comparison</span>
+      <span data-i18n="proof_global">Cross-border access</span>
+      <span data-i18n="proof_execute">Connected execution</span>
     </div>
-    <div class="v8-hero-proof"><span><i class="proof-dot proof-cyan"></i><span data-ar="620 خدمة في الكتالوج" data-en="620 catalog services">620 خدمة في الكتالوج</span></span><span><i class="proof-dot proof-violet"></i><span data-ar="13 مجالاً" data-en="13 domains">13 مجالاً</span></span><span><i class="proof-dot proof-fire"></i><span data-ar="حالة تشغيل واضحة" data-en="Transparent status">حالة تشغيل واضحة</span></span></div>
   </div>
-  <aside class="v9-platform-board" aria-label="One World Matrix platform overview">
-    <div class="v9-board-topline"><span>ONE WORLD / PLATFORM OVERVIEW</span><small>GLOBAL SERVICES NETWORK</small></div>
-    <h2 class="v9-board-title" data-ar="اكتشف. افهم. ابدأ." data-en="Discover. Understand. Get started.">اكتشف. افهم. ابدأ.</h2>
-    <p class="v9-board-lead" data-ar="منصة متعددة المجالات تجمع دليل الخدمات ومسارات الأعمال وأدوات الحساب في نقطة وصول واحدة." data-en="A multi-domain platform bringing service discovery, business workflows and account tools into one access point.">منصة متعددة المجالات تجمع دليل الخدمات ومسارات الأعمال وأدوات الحساب في نقطة وصول واحدة.</p>
-    <div class="v9-board-metrics">
-      <div class="v9-board-stat"><strong>620</strong><span data-ar="خدمة مدرجة في الكتالوج" data-en="Services in the catalog">خدمة مدرجة في الكتالوج</span></div>
-      <div class="v9-board-stat"><strong>13</strong><span data-ar="مجالاً للخدمات" data-en="Service domains">مجالاً للخدمات</span></div>
-    </div>
-    <ol class="v9-board-steps">
-      <li><b>01</b><span data-ar="ابحث عن الخدمة المناسبة من الكتالوج" data-en="Find a relevant service in the catalog">ابحث عن الخدمة المناسبة من الكتالوج</span></li>
-      <li><b>02</b><span data-ar="راجع الخيارات والمتطلبات قبل المتابعة" data-en="Review options and requirements before proceeding">راجع الخيارات والمتطلبات قبل المتابعة</span></li>
-      <li><b>03</b><span data-ar="انتقل إلى مسار الطلب أو تواصل مع المزود عند توفره" data-en="Continue to a request flow or provider when available">انتقل إلى مسار الطلب أو تواصل مع المزود عند توفره</span></li>
-    </ol>
-    <p class="v9-board-note" data-ar="الأرقام تمثل حجم الكتالوج، ولا تعني أن كل الخدمات متاحة للتنفيذ في كل بلد." data-en="These figures describe catalog scope; they do not imply every service is fulfillable in every country.">الأرقام تمثل حجم الكتالوج، ولا تعني أن كل الخدمات متاحة للتنفيذ في كل بلد.</p>
-  </aside>
-</section>
-
-
-<!-- OWM_GLOBAL_EVENTS_HUB_2027_2030: homepage event travel experience -->
-<section class="owm-event-hub" id="owmGlobalEventsHub" aria-labelledby="owmEventHubTitle">
-  <div class="owm-event-visual" aria-hidden="true">
-    <div class="owm-event-orbit orbit-one"></div><div class="owm-event-orbit orbit-two"></div>
-    <div class="owm-event-globe">🌍</div><span class="owm-event-plane">✈</span>
-    <span class="owm-event-stamp">2027 — 2030</span>
-  </div>
-  <div class="owm-event-copy">
-    <span class="owm-event-badge" data-ar="جديد • بوابة الفعاليات العالمية 2027–2030" data-en="NEW • GLOBAL EVENTS HUB 2027–2030">جديد • بوابة الفعاليات العالمية 2027–2030</span>
-    <h2 id="owmEventHubTitle" data-ar="وجهتك نحو أكبر أحداث العالم.. في باقة واحدة ذكية" data-en="Your Gateway to the World’s Biggest Events — All in One Smart Itinerary">وجهتك نحو أكبر أحداث العالم.. في باقة واحدة ذكية</h2>
-    <p data-ar="خطّط لرحلتك إلى كأس آسيا 2027، أولمبياد لوس أنجلوس 2028، يورو 2028، وكأس العالم 2030 وإكسبو الرياض 2030. اجمع خيارات السفر والإقامة والتأمين في مسار واحد." data-en="Plan for the AFC Asian Cup 2027, LA 2028 Olympics, UEFA EURO 2028, FIFA World Cup 2030 and Expo 2030 Riyadh. Bring travel, stays and insurance planning into one itinerary.">خطّط لرحلتك إلى كأس آسيا 2027، أولمبياد لوس أنجلوس 2028، يورو 2028، وكأس العالم 2030 وإكسبو الرياض 2030. اجمع خيارات السفر والإقامة والتأمين في مسار واحد.</p>
-    <div class="owm-event-tags"><span>⚽ World Cup 2030</span><span>🏅 LA 2028</span><span>🏙 Expo Riyadh 2030</span></div>
-    <div class="owm-event-actions">
-      <button type="button" class="owm-event-primary" id="owmEventPlanBtn" data-ar="صمّم رحلة الحدث الآن" data-en="Plan Your Event Trip">صمّم رحلة الحدث الآن <span>↗</span></button>
-      <button type="button" class="owm-event-secondary" id="owmEventCalendarBtn" data-ar="استكشف جدول الفعاليات" data-en="Explore 2027–2030 Calendar">استكشف جدول الفعاليات</button>
-    </div>
-    <small class="owm-event-footnote" data-ar="الأسعار تقديرية للتخطيط؛ تأكيد التوفر والحجز يخضع لعروض المزودين." data-en="Planning estimates only; availability and booking are subject to provider confirmation.">الأسعار تقديرية للتخطيط؛ تأكيد التوفر والحجز يخضع لعروض المزودين.</small>
-  </div>
-</section>
-<div class="owm-event-modal" id="owmEventModal" hidden>
- <div class="owm-event-backdrop" data-event-close></div>
- <section class="owm-event-dialog" role="dialog" aria-modal="true" aria-labelledby="owmEventModalTitle">
-  <header class="owm-event-dialog-head"><div><span data-ar="مخطط الرحلات الذكي" data-en="SMART TRIP PLANNER">مخطط الرحلات الذكي</span><h2 id="owmEventModalTitle" data-ar="صمّم باقة فعاليتك" data-en="Build your event bundle">صمّم باقة فعاليتك</h2></div><button type="button" class="owm-event-close" data-event-close aria-label="Close">×</button></header>
-  <div class="owm-event-steps"><span class="active" data-step-indicator="1">01 <b data-ar="الفعالية والمسار" data-en="Event & route">الفعالية والمسار</b></span><span data-step-indicator="2">02 <b data-ar="الخدمات والميزانية" data-en="Services & budget">الخدمات والميزانية</b></span><span data-step-indicator="3">03 <b data-ar="مراجعة الباقة" data-en="Review bundle">مراجعة الباقة</b></span></div>
-  <div class="owm-event-step" data-event-step="1">
-   <label><span data-ar="اختر الفعالية" data-en="Choose an event">اختر الفعالية</span><select id="owmEventSelect">
-    <option value="world2030" data-ar="كأس العالم 2030 — المغرب وإسبانيا والبرتغال" data-en="FIFA World Cup 2030 — Morocco, Spain & Portugal">كأس العالم 2030 — المغرب وإسبانيا والبرتغال</option>
-    <option value="expo2030" data-ar="إكسبو الرياض 2030 — السعودية" data-en="Expo 2030 Riyadh — Saudi Arabia">إكسبو الرياض 2030 — السعودية</option>
-    <option value="la2028" data-ar="أولمبياد لوس أنجلوس 2028 — الولايات المتحدة" data-en="LA Olympics 2028 — United States">أولمبياد لوس أنجلوس 2028 — الولايات المتحدة</option>
-    <option value="euro2028" data-ar="يورو 2028 — المملكة المتحدة وأيرلندا" data-en="UEFA EURO 2028 — UK & Ireland">يورو 2028 — المملكة المتحدة وأيرلندا</option>
-    <option value="asian2027" data-ar="كأس آسيا 2027 — السعودية (الموعد بانتظار التأكيد النهائي)" data-en="AFC Asian Cup 2027 — Saudi Arabia (dates pending final confirmation)">كأس آسيا 2027 — السعودية (الموعد بانتظار التأكيد النهائي)</option>
-   </select></label>
-   <label><span data-ar="المدن أو محطات الرحلة" data-en="Cities or itinerary stops">المدن أو محطات الرحلة</span><input id="owmEventCities" type="text" value="الدار البيضاء، مدريد، لشبونة" data-default-ar="الدار البيضاء، مدريد، لشبونة" data-default-en="Casablanca, Madrid, Lisbon" placeholder="افصل المدن بفاصلة"></label>
-   <div class="owm-event-date-grid"><label><span data-ar="تاريخ الوصول" data-en="Arrival date">تاريخ الوصول</span><input type="date" id="owmEventStart"></label><label><span data-ar="تاريخ المغادرة" data-en="Departure date">تاريخ المغادرة</span><input type="date" id="owmEventEnd"></label></div>
-  </div>
-  <div class="owm-event-step" data-event-step="2" hidden>
-   <p class="owm-event-hint" data-ar="اختر الخدمات التي تريد تضمينها. المبلغ المعروض ميزانية تخطيطية وليس عرض سعر من مزود." data-en="Select the services to include. The amount is a planning estimate, not a provider quote.">اختر الخدمات التي تريد تضمينها. المبلغ المعروض ميزانية تخطيطية وليس عرض سعر من مزود.</p>
-   <div class="owm-event-services">
-    <label><input type="checkbox" value="flight" checked><span>✈️ <b data-ar="الطيران" data-en="Flights">الطيران</b><small data-ar="ميزانية مبدئية" data-en="Planning allowance">ميزانية مبدئية</small></span><strong data-base="420">420 USD</strong></label>
-    <label><input type="checkbox" value="hotel" checked><span>🏨 <b data-ar="الإقامة" data-en="Accommodation">الإقامة</b><small data-ar="ميزانية مبدئية" data-en="Planning allowance">ميزانية مبدئية</small></span><strong data-base="360">360 USD</strong></label>
-    <label><input type="checkbox" value="esim"><span>📶 <b data-ar="شريحة eSIM دولية" data-en="International eSIM">شريحة eSIM دولية</b><small data-ar="تُضاف عند توفر مزود" data-en="Added when a provider is available">تُضاف عند توفر مزود</small></span><strong data-base="25">25 USD</strong></label>
-    <label><input type="checkbox" value="insurance" checked><span>🩺 <b data-ar="تأمين سفر صحي" data-en="Travel medical insurance">تأمين سفر صحي</b><small data-ar="ميزانية مبدئية" data-en="Planning allowance">ميزانية مبدئية</small></span><strong data-base="45">45 USD</strong></label>
-   </div>
-   <div class="owm-event-estimate"><span data-ar="إجمالي الميزانية التقديرية" data-en="Estimated planning total">إجمالي الميزانية التقديرية</span><strong id="owmEventEstimate">825 USD</strong><small data-ar="تقدير مرجعي بالدولار؛ التحويل للعملة المختارة تقديري عند توفر سعر صرف." data-en="USD reference estimate; conversion to your selected currency is indicative when FX is available.">تقدير مرجعي بالدولار؛ التحويل للعملة المختارة تقديري عند توفر سعر صرف.</small></div>
-  </div>
-  <div class="owm-event-step" data-event-step="3" hidden>
-   <div class="owm-event-review" id="owmEventReview"></div>
-   <p class="owm-event-hint" data-ar="إضافة الخدمات المتاحة تنشئ عناصر منفصلة في سلتك الحالية. لا يتم خصم أي مبلغ هنا." data-en="Available services are added as separate items to your existing cart. No payment is taken here.">إضافة الخدمات المتاحة تنشئ عناصر منفصلة في سلتك الحالية. لا يتم خصم أي مبلغ هنا.</p>
-  </div>
-  <footer class="owm-event-dialog-foot"><button type="button" id="owmEventPrev" hidden data-ar="السابق" data-en="Back">السابق</button><button type="button" id="owmEventNext" class="owm-event-primary" data-ar="متابعة" data-en="Continue">متابعة</button><button type="button" id="owmEventAdd" class="owm-event-primary" hidden data-ar="إضافة الباقة إلى السلة" data-en="Add bundle to cart">إضافة الباقة إلى السلة</button></footer>
- </section>
-</div>
-
-<section class="v8-quick-rail" aria-label="Quick actions">
-  <a href="services.html" class="v8-quick-action"><span class="v8-qa-icon qa-cyan">◈</span><span><b data-ar="الخدمات" data-en="Services">الخدمات</b><small data-ar="اعثر على ما تحتاجه" data-en="Find what you need">اعثر على ما تحتاجه</small></span><i>↗</i></a>
-  <a href="ai.html" class="v8-quick-action"><span class="v8-qa-icon qa-violet">✦</span><span><b data-ar="البحث الذكي" data-en="Smart finder">البحث الذكي</b><small data-ar="ابدأ بوصف هدفك" data-en="Start with your goal">ابدأ بوصف هدفك</small></span><i>↗</i></a>
-  <a href="workspace.html" class="v8-quick-action"><span class="v8-qa-icon qa-orange">▣</span><span><b data-ar="مساحتي" data-en="My space">مساحتي</b><small data-ar="مفضلاتك ومسوداتك" data-en="Favorites and drafts">مفضلاتك ومسوداتك</small></span><i>↗</i></a>
-  <a href="provider.html" class="v8-quick-action"><span class="v8-qa-icon qa-pink">◆</span><span><b data-ar="للأعمال" data-en="For business">للأعمال</b><small data-ar="ابدأ ملف مزود" data-en="Create a provider draft">ابدأ ملف مزود</small></span><i>↗</i></a>
-</section>
-
-<section class="section-block v8-section" id="domains">
-  <div class="v8-section-heading"><div><span class="v8-section-overline" data-ar="استكشف العالم" data-en="EXPLORE THE UNIVERSE">استكشف العالم</span><h2 data-ar="عوالم مختلفة. تجربة واحدة." data-en="Different worlds. One experience.">عوالم مختلفة. تجربة واحدة.</h2><p data-ar="انتقل مباشرة إلى المجال المناسب بدل التنقل بين قوائم طويلة." data-en="Go straight to the right domain instead of navigating long lists.">انتقل مباشرة إلى المجال المناسب بدل التنقل بين قوائم طويلة.</p></div><a class="v8-section-link" href="services.html"><span data-ar="كل الخدمات" data-en="All services">كل الخدمات</span><b>↗</b></a></div>
-  <div id="homeDomains" class="domain-grid v8-domain-grid"></div>
-</section>
-
-<section class="v8-connection-band">
-  <div class="v8-band-symbol">🛜</div><div class="v8-band-copy"><span class="v8-section-overline" data-ar="مصممة لتجمع احتياجات متعددة" data-en="BUILT FOR MANY NEEDS">مصممة لتجمع احتياجات متعددة</span><h2 data-ar="لا تحتاج إلى معرفة اسم الخدمة." data-en="You don't need to know the service name.">لا تحتاج إلى معرفة اسم الخدمة.</h2><p data-ar="اكتب هدفك بلغتك؛ سيبحث موجّه الخدمات في فهرس المنصة المحلي ويقترح النتائج المطابقة المتاحة في الكتالوج." data-en="Describe your goal. The service finder searches the local platform catalog and suggests matching catalog entries.">اكتب هدفك بلغتك؛ سيبحث موجّه الخدمات في فهرس المنصة المحلي ويقترح النتائج المطابقة المتاحة في الكتالوج.</p></div><a class="v8-button v8-button-light" href="ai.html"><span data-ar="ابدأ من احتياجك" data-en="Start from your need">ابدأ من احتياجك</span><b>↗</b></a>
-</section>
-
-<section class="section-block v8-section v8-featured-section">
-  <div class="v8-section-heading"><div><span class="v8-section-overline" data-ar="ابدأ الآن" data-en="GET STARTED">ابدأ الآن</span><h2 data-ar="مسارات شائعة لاكتشاف المنصة" data-en="Popular ways to explore">مسارات شائعة لاكتشاف المنصة</h2><p data-ar="خدمات مختارة من مجالات مختلفة لتريك اتساع الكتالوج، لا لتوحي بأن تنفيذها متاح في كل مكان." data-en="A cross-domain sample of catalog entries, not a claim of live fulfillment everywhere.">خدمات مختارة من مجالات مختلفة لتريك اتساع الكتالوج، لا لتوحي بأن تنفيذها متاح في كل مكان.</p></div><a class="v8-section-link" href="services.html"><span data-ar="افتح الدليل" data-en="Open directory">افتح الدليل</span><b>↗</b></a></div>
-  <div id="homeFeatured" class="service-grid featured-grid v8-featured-grid"></div>
-</section>
-
-<section class="v8-centers-section">
-  <div class="v8-section-heading"><div><span class="v8-section-overline" data-ar="أكثر من كتالوج" data-en="MORE THAN A DIRECTORY">أكثر من كتالوج</span><h2 data-ar="مراكز المنصة" data-en="Platform centers">مراكز المنصة</h2><p data-ar="لكل جزء غرض واضح: اكتشاف، تنظيم، مال، حساب، أعمال، ومساندة." data-en="Every center has a clear purpose: discover, organize, money, account, business and support.">لكل جزء غرض واضح: اكتشاف، تنظيم، مال، حساب، أعمال، ومساندة.</p></div></div>
-  <div class="v8-center-launchpad">
-    <a href="workspace.html" class="v8-center-tile tile-workspace"><span class="v8-center-icon">▣</span><span class="v8-center-meta">YOUR SPACE</span><b data-ar="مساحة العمل" data-en="Your workspace">مساحة العمل</b><small data-ar="مفضلاتك وطلباتك ومساحة عملك" data-en="Local favorites and drafts">مفضلاتك ومساحة عملك</small><i>↗</i></a>
-    <a href="account.html" class="v8-center-tile tile-account"><span class="v8-center-icon">◇</span><span class="v8-center-meta">IDENTITY & CONTROL</span><b data-ar="الحساب والأمان" data-en="Account & security">الحساب والأمان</b><small data-ar="تفضيلات وحالة اتصال الخادم" data-en="Account and identity management">تفضيلات وحالة اتصال الخادم</small><i>↗</i></a>
-    <a href="money.html" class="v8-center-tile tile-money"><span class="v8-center-icon">◎</span><span class="v8-center-meta">MONEY TOOLS</span><b data-ar="أدوات المال" data-en="Money tools">أدوات المال</b><small data-ar="المحفظة والمدفوعات العالمية" data-en="Global wallet and payments">أرصدة وطلبات وفواتير في مكان واحد</small><i>↗</i></a>
-    <a href="support.html" class="v8-center-tile tile-support"><span class="v8-center-icon">?</span><span class="v8-center-meta">HELP & TRUST</span><b data-ar="المساعدة والثقة" data-en="Help & trust">المساعدة والثقة</b><small data-ar="إرشادات ومسودة قابلة للتصدير" data-en="Guidance and exportable draft">إرشادات ومسودة قابلة للتصدير</small><i>↗</i></a>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+    <div class="core-globe"><span>OWM</span></div>
+    <div class="visual-node node-one">DISCOVER</div>
+    <div class="visual-node node-two">COMPARE</div>
+    <div class="visual-node node-three">EXECUTE</div>
   </div>
 </section>
 
-<section class="v8-final-cta"><div class="v8-final-world">🌍<span>✦</span></div><div><span class="v8-section-overline" data-ar="ابدأ من أي نقطة" data-en="START ANYWHERE">ابدأ من أي نقطة</span><h2 data-ar="العالم كبير. ابدأ بخطوة واحدة." data-en="The world is big. Start with one step.">العالم كبير. ابدأ بخطوة واحدة.</h2><p data-ar="استكشف الخدمات، صف احتياجك، أو أنشئ مساحتك الشخصية." data-en="Explore services, describe a need or set up your personal space.">استكشف الخدمات، صف احتياجك، أو أنشئ مساحتك الشخصية.</p></div><a class="v8-button v8-button-hot" href="services.html"><span data-ar="ابدأ الاستكشاف" data-en="Start exploring">ابدأ الاستكشاف</span><b>↗</b></a></section>
+<section id="explore" class="section">
+  <div class="section-heading">
+    <div><span class="eyebrow" data-i18n="domains_eyebrow">A CONNECTED WORLD</span>
+    <h2 data-i18n="domains_title">Explore the global economy</h2>
+    <p data-i18n="domains_subtitle">Navigate a structured universe of industries, domains and specialist services.</p></div>
+    <a href="/services-catalog.html" data-i18n="view_catalog">Open full catalog ↗</a>
+  </div>
+  <div id="domainGrid" class="domain-grid" aria-live="polite">
+    <div class="loading-state" data-i18n="loading_domains">Loading global domains…</div>
+  </div>
+</section>
 
-<section class="v8-transparency"><span>i</span><p data-ar="شفافية التشغيل: وجود خدمة في الكتالوج لا يعني توفر مزود أو حجز أو دفع مباشر في بلدك. موجّه الخدمات يطابق الوصف مع بيانات الكتالوج المحلية؛ ولا يدّعي أنه نموذج ذكاء اصطناعي خارجي." data-en="Operational transparency: a catalog entry does not confirm an available provider, booking or live payment in your country. The service finder matches your description against the local catalog; it does not claim to be an external AI model.">شفافية التشغيل: وجود خدمة في الكتالوج لا يعني توفر مزود أو حجز أو دفع مباشر في بلدك. موجّه الخدمات يطابق الوصف مع بيانات الكتالوج المحلية؛ ولا يدّعي أنه نموذج ذكاء اصطناعي خارجي.</p></section>
+<section id="services" class="section split-section">
+  <div><span class="eyebrow">LIVE SERVICE NETWORK</span>
+    <h2 data-i18n="services_title">Find the right service, not another directory.</h2>
+    <p data-i18n="services_text">Compare providers, availability, service coverage, pricing models and execution methods.</p>
+    <a class="text-link" href="/services-catalog.html" data-i18n="discover_services">Discover services ↗</a>
+  </div>
+  <div id="featuredServices" class="featured-panel">
+    <div class="loading-state" data-i18n="loading_services">Connecting to the service network…</div>
+  </div>
+</section>
+
+<section id="how" class="section process-section">
+  <span class="eyebrow">INTELLIGENT ORCHESTRATION</span>
+  <h2 data-i18n="process_title">From goal to coordinated action</h2>
+  <div class="process-grid">
+    <article><b>01</b><h3 data-i18n="step_goal">Define your goal</h3><p data-i18n="step_goal_text">Tell us the outcome you need.</p></article>
+    <article><b>02</b><h3 data-i18n="step_plan">Build your plan</h3><p data-i18n="step_plan_text">Connect the required services and steps.</p></article>
+    <article><b>03</b><h3 data-i18n="step_compare">Compare options</h3><p data-i18n="step_compare_text">Evaluate providers and transparent offers.</p></article>
+    <article><b>04</b><h3 data-i18n="step_execute">Execute and track</h3><p data-i18n="step_execute_text">Manage progress from one workspace.</p></article>
+  </div>
+</section>
+
+<section id="business" class="business-section">
+  <div><span class="eyebrow">GLOBAL PROVIDER NETWORK</span>
+  <h2 data-i18n="business_title">Bring your services to the world.</h2>
+  <p data-i18n="business_text">Create a provider profile, publish structured offers and manage qualified requests across markets.</p></div>
+  <a href="/provider.html" class="primary-button" data-i18n="join_network">Join the network</a>
+</section>
 </main>
-<footer class="app-footer"><a href="index.html">🌍 <b>One World Matrix</b></a><span data-ar="منصة متعددة المجالات — حالة الكتالوج لا تعني أن التنفيذ متاح في كل دولة." data-en="A multi-domain platform — catalog availability does not imply live execution in every country.">منصة متعددة المجالات — حالة الكتالوج لا تعني أن التنفيذ متاح في كل دولة.</span><a href="support.html" data-ar="المساعدة والسياسات" data-en="Help & policies">المساعدة والسياسات</a></footer>
-</div></div>
-<nav class="mobile-bottom-nav" aria-label="Mobile navigation"><a class="bottom-link active" href="index.html"><span>⌂</span><small data-ar="الرئيسية" data-en="Home">الرئيسية</small></a><a class="bottom-link " href="services.html"><span>◈</span><small data-ar="الخدمات" data-en="Services">الخدمات</small></a><a class="bottom-link " href="ai.html"><span>✦</span><small data-ar="One World AI" data-en="One World AI">One World AI</small></a><a class="bottom-link " href="workspace.html"><span>▣</span><small data-ar="مساحتي" data-en="Workspace">مساحتي</small></a><a class="bottom-link " href="account.html"><span>◈</span><small data-ar="الحساب والأمان" data-en="Account &amp; security">الحساب والأمان</small></a></nav><div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="js/owm-option-pack-2026.js?v=20261123.2" defer></script><script src="js/owm-platform.js?v=20261123.2" defer></script><script src="js/owm-experience-2026.js?v=20261123.2" defer></script>
 
-
-  <script src="js/owm-home-superapp.js?v=20261125.1"></script>
-  <script src="js/owm-global-i18n-and-shell.js?v=20261126.6"></script>
-  <script src="js/owm-v2-client.js?v=20261126.7"></script>
-
-
-
-  <script src="js/owm-top-nav-bar.js?v=20261126.9"></script>
-
-
-
-<!-- OWM_WORLD_WC2030_OFFERS -->
-<section id="owmWorldOffers" class="owm-card-surface" style="max-width:1040px;margin:14px auto;">
-  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-    <strong>كأس العالم 2030 • عروض الطيران، الفنادق، والأماكن السياحية حول العالم</strong>
-    <a href="/services.html" style="padding:6px 12px;border-radius:10px;background:#0284c7;color:#fff;text-decoration:none;font-size:0.82rem;">تصفح جميع العروض</a>
-  </div>
-  <div id="owmModernOffersGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;font-size:0.85rem;"></div>
-</section>
-<script>
-(function(){
-  const offers = [
-    {
-      title: 'باقات كأس العالم 2030',
-      desc: 'رحلات متعددة المدن، حجوزات مبكرة، وتنسيق إقامة قرب الملاعب والفعاليات الدولية.',
-      g1: '#f59e0b', g2: '#78350f', code: 'WC 2030', w: 320, h: 140,
-      svgInner: '<circle cx="245" cy="70" r="36" fill="none" stroke="#fde68a" stroke-width="2.5" opacity="0.8"/><path d="M233 56h24v12c0 8-5 14-12 16-7-2-12-8-12-16V56z" fill="#fef3c7" opacity="0.9"/><rect x="242" y="84" width="6" height="10" fill="#fde68a"/><rect x="236" y="94" width="18" height="4" rx="2" fill="#fde68a"/>'
-    },
-    {
-      title: 'عروض الطيران العالمية',
-      desc: 'مقارنة المسارات الدولية والرحلات المباشرة والمتصلة عبر 196 دولة.',
-      g1: '#0ea5e9', g2: '#0c4a6e', code: 'FLIGHTS', w: 320, h: 140,
-      svgInner: '<path d="M210 76l26-6 22-24 7 2-12 22 22-5 9-9 5 1-5 13 5 13-5 1-9-9-22-5 12 22-7 2-22-24-26-6z" fill="#e0f2fe" opacity="0.95"/><line x1="20" y1="112" x2="300" y2="112" stroke="#7dd3fc" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.5"/>'
-    },
-    {
-      title: 'الفنادق والإقامة',
-      desc: 'خيارات إقامة متنوعة للأفراد والعائلات ووفود الأعمال والبطولات العالمية.',
-      g1: '#14b8a6', g2: '#134e4a', code: 'HOTELS', w: 320, h: 140,
-      svgInner: '<rect x="216" y="34" width="76" height="76" rx="8" fill="#0f766e" stroke="#99f6e4" stroke-width="1.5"/><rect x="228" y="46" width="14" height="14" rx="2" fill="#ccfbf1"/><rect x="247" y="46" width="14" height="14" rx="2" fill="#ccfbf1"/><rect x="266" y="46" width="14" height="14" rx="2" fill="#ccfbf1"/><rect x="228" y="67" width="14" height="14" rx="2" fill="#ccfbf1"/><rect x="247" y="67" width="14" height="14" rx="2" fill="#ccfbf1"/><rect x="266" y="67" width="14" height="14" rx="2" fill="#ccfbf1"/><rect x="246" y="88" width="16" height="22" rx="2" fill="#5eead4"/>'
-    },
-    {
-      title: 'الأماكن السياحية والمعالم',
-      desc: 'اكتشف الوجهات السياحية، الجولات المنظمة، والفعاليات الموسمية حول العالم.',
-      g1: '#8b5cf6', g2: '#3b0764', code: 'DESTINATIONS', w: 320, h: 140,
-      svgInner: '<circle cx="254" cy="70" r="38" fill="none" stroke="#ddd6fe" stroke-width="1.8"/><ellipse cx="254" cy="70" rx="18" ry="38" fill="none" stroke="#c4b5fd" stroke-width="1.4"/><line x1="216" y1="70" x2="292" y2="70" stroke="#c4b5fd" stroke-width="1.4"/><circle cx="254" cy="70" r="5" fill="#ede9fe"/>'
-    }
-  ];
-
-  const grid = document.getElementById('owmModernOffersGrid');
-  if (!grid) return;
-
-  grid.innerHTML = offers.map((o, idx) => {
-    const gradId = 'owmGrad' + idx;
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${o.w}" height="${o.h}" viewBox="0 0 ${o.w} ${o.h}">
-      <defs>
-        <linearGradient id="${gradId}" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="${o.g1}"/>
-          <stop offset="100%" stop-color="${o.g2}"/>
-        </linearGradient>
-      </defs>
-      <rect width="${o.w}" height="${o.h}" rx="12" fill="url(#${gradId})"/>
-      <circle cx="250" cy="70" r="54" fill="#ffffff" opacity="0.07"/>
-      <text x="16" y="34" fill="#ffffff" font-family="system-ui,sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">${o.code}</text>
-      <text x="16" y="122" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="10" opacity="0.85">${o.w}x${o.h}</text>
-      ${o.svgInner}
-    </svg>`;
-    const src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-    return `
-      <div style="padding:10px;border-radius:14px;background:#0f172a;border:1px solid #334155;display:grid;gap:8px;">
-        <img src="${src}" alt="${o.title}" width="${o.w}" height="${o.h}" style="width:100%;height:132px;object-fit:cover;border-radius:10px;display:block;" />
-        <strong style="color:#f8fafc;font-size:0.92rem;">${o.title}</strong>
-        <span style="color:#cbd5e1;line-height:1.45;font-size:0.82rem;">${o.desc}</span>
-      </div>`;
-  }).join('');
-})();
-</script>
-
-
-<!-- OWM_DOMAIN_LIVE_IMAGES_V4 -->
-<script>
-(function(){
-  const themes = [
-    ['#0ea5e9','#1e3a8a','FLT'],
-    ['#14b8a6','#115e59','HTL'],
-    ['#10b981','#064e3b','MED'],
-    ['#0ea5e9','#0f172a','FIN'],
-    ['#6366f1','#1e1b4b','TECH'],
-    ['#3b82f6','#1e1b4b','PRO'],
-    ['#06b6d4','#164e63','EDU'],
-    ['#ec4899','#831843','FOD']
-  ];
-  function injectLiveDomainVisuals(){
-    const cards = document.querySelectorAll('a[href*="services.html"], a[href*="domain="], [class*="domain"] a, [class*="category"] a');
-    cards.forEach((el, idx) => {
-      if (el.closest('#owm13DomainsGrid') || el.closest('#owmGallery36Grid') || el.id === 'owmBottomQuickNav' || el.closest('#owmBottomQuickNav')) return;
-      if (el.querySelector('.owm-live-domain-img')) return;
-      const rect = el.getBoundingClientRect();
-      if (rect.width >= 60 && rect.height >= 60) {
-        const [c1, c2, code] = themes[idx % themes.length];
-        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="84" height="44" viewBox="0 0 84 44">
-          <defs><linearGradient id="d${idx}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient></defs>
-          <rect width="84" height="44" rx="8" fill="url(#d${idx})"/>
-          <circle cx="64" cy="22" r="12" fill="#ffffff" opacity="0.22"/>
-          <text x="10" y="26" fill="#ffffff" font-family="system-ui,sans-serif" font-size="11" font-weight="800">${code}</text>
-        </svg>`;
-        const img = document.createElement('img');
-        img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-        img.alt = code;
-        img.width = 84;
-        img.height = 44;
-        img.className = 'owm-live-domain-img';
-        img.style.cssText = 'width:84px;height:44px;border-radius:8px;display:block;margin-top:6px;object-fit:cover;';
-        el.appendChild(img);
-      }
-    });
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => setTimeout(injectLiveDomainVisuals, 300), { once: true });
-  } else {
-    setTimeout(injectLiveDomainVisuals, 300);
-  }
-})();
-</script>
-
-
-<!-- OWM_EVENTS_AND_DOMAINS_ASSETS_V5 -->
-<section id="owmEventsAndDomainsAssets" class="owm-card-surface" style="max-width:1040px;margin:14px auto;">
-  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-    <strong>بوابة الفعاليات العالمية والمجالات الـ 13 </strong>
-    <span style="font-size:0.78rem;padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.18);color:#6ee7b7;border:1px solid rgba(16,185,129,0.4);">18 صورة جاهزة</span>
-  </div>
-  <div style="display:grid;gap:8px;">
-    <strong style="font-size:0.9rem;color:#fbbf24;">الفعاليات والبطولات العالمية</strong>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;">
-      <div style="padding:8px;border-radius:12px;background:#0f172a;border:1px solid #334155;display:grid;gap:6px;">
-        <img src="/assets/images/event-wc2030.jpg" alt="كأس العالم 2030" width="320" height="140" style="width:100%;height:112px;object-fit:cover;border-radius:8px;display:block;" />
-        <strong style="font-size:0.86rem;">كأس العالم 2030</strong>
-      </div>
-      <div style="padding:8px;border-radius:12px;background:#0f172a;border:1px solid #334155;display:grid;gap:6px;">
-        <img src="/assets/images/event-expo2030.jpg" alt="إكسبو الرياض 2030" width="320" height="140" style="width:100%;height:112px;object-fit:cover;border-radius:8px;display:block;" />
-        <strong style="font-size:0.86rem;">إكسبو الرياض 2030</strong>
-      </div>
-      <div style="padding:8px;border-radius:12px;background:#0f172a;border:1px solid #334155;display:grid;gap:6px;">
-        <img src="/assets/images/event-la2028.jpg" alt="أولمبياد لوس أنجلوس 2028" width="320" height="140" style="width:100%;height:112px;object-fit:cover;border-radius:8px;display:block;" />
-        <strong style="font-size:0.86rem;">أولمبياد لوس أنجلوس 2028</strong>
-      </div>
-      <div style="padding:8px;border-radius:12px;background:#0f172a;border:1px solid #334155;display:grid;gap:6px;">
-        <img src="/assets/images/event-euro2028.jpg" alt="بطولة أوروبا 2028" width="320" height="140" style="width:100%;height:112px;object-fit:cover;border-radius:8px;display:block;" />
-        <strong style="font-size:0.86rem;">بطولة أوروبا 2028</strong>
-      </div>
-      <div style="padding:8px;border-radius:12px;background:#0f172a;border:1px solid #334155;display:grid;gap:6px;">
-        <img src="/assets/images/event-tourism.jpg" alt="كأس آسيا 2027" width="320" height="140" style="width:100%;height:112px;object-fit:cover;border-radius:8px;display:block;" />
-        <strong style="font-size:0.86rem;">كأس آسيا 2027</strong>
-      </div>
-    </div>
-  </div>
-  <div style="display:grid;gap:8px;margin-top:6px;">
-    <strong style="font-size:0.9rem;color:#38bdf8;">صور المجالات الـ 13</strong>
-    <div id="owmAssetsDomainsGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;"></div>
-  </div>
-</section>
-<script>
-(function(){
-  const domCards = [
-    ['dom-travel.jpg','الطيران والسفر','travel'],
-    ['dom-hotels.jpg','الفنادق والضيافة','hotels'],
-    ['dom-health.jpg','الأطباء والصحة','health'],
-    ['dom-realestate.jpg','العقارات والإنشاءات','real-estate'],
-    ['dom-education.jpg','التعليم والمنح','education'],
-    ['dom-jobs.jpg','الوظائف والأعمال','jobs'],
-    ['dom-food.jpg','الطعام والتوصيل','food'],
-    ['dom-pro.jpg','الخدمات المهنية','pro-services'],
-    ['dom-business.jpg','تأسيس الشركات','business-setup'],
-    ['dom-finance.jpg','المالية والمدفوعات','payments-fx'],
-    ['dom-tech.jpg','التقنية والبرمجيات','tech-ai'],
-    ['dom-logistics.jpg','التجارة واللوجستيات','logistics'],
-    ['dom-events.jpg','الفعاليات والإعلام','events-media']
-  ];
-  const g = document.getElementById('owmAssetsDomainsGrid');
-  if (!g) return;
-  g.innerHTML = domCards.map(([file, label, slug]) =>
-    `<a href="/services.html?domain=${encodeURIComponent(slug)}" style="padding:8px;border-radius:12px;background:#0f172a;border:1px solid #334155;text-decoration:none;color:#f8fafc;display:grid;gap:6px;">
-      <img src="/assets/images/${file}" alt="${label}" width="240" height="110" style="width:100%;height:74px;object-fit:cover;border-radius:8px;display:block;" />
-      <strong style="font-size:0.78rem;line-height:1.3;">${label}</strong>
-    </a>`
-  ).join('');
-})();
-</script>
-
-  <script src="js/owm-i18n-live.js?v=20261126.14"></script>
-<script src="js/owm-atlas-experience-v1.js?v=20261209.1" defer></script>
-</body></html>
+<footer class="footer">
+  <a class="brand" href="/"><span class="brand-mark">OWM</span><span><strong>ONE WORLD</strong><small>MATRIX</small></span></a>
+  <span>© <span id="currentYear">2026</span> One World Matrix</span>
+  <nav><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/support.html">Support</a></nav>
+</footer>
+</div>
+</body>
+</html>

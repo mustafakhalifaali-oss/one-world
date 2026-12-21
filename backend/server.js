@@ -399,6 +399,13 @@ const server = http.createServer((req, res) => {
     return handledReadiness;
   }
 
+  if (req.method === 'GET' && requestUrl.pathname === '/api/owm-v2/config') {
+    return sendJSON(res, 200, {
+      supabaseUrl: process.env.NEXT_PUBLIC_SUPABASE_URL || '',
+      supabasePublishableKey: process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || ''
+    });
+  }
+
   if (req.method === 'GET' && requestUrl.pathname === '/api/health') {
     return healthRoute(req, res);
   }

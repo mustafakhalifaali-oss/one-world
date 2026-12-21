@@ -4,5 +4,8 @@ dist/
 build/
 .env
 .env.local
+.env*.local
 *.zip
+*.tar.gz
 *.log
+.DS_Store

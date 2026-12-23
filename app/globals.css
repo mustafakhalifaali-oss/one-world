@@ -135,3 +135,17 @@ a { color: inherit; text-decoration: none; }
     scroll-behavior: auto !important;
   }
 }
+
+/* One World Matrix cinematic motion system */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: owm-view-out .18s ease both; }
+::view-transition-new(root) { animation: owm-view-in .34s cubic-bezier(.2,.75,.25,1) both; }
+@keyframes owm-view-out { to { opacity: 0; filter: blur(5px); } }
+@keyframes owm-view-in { from { opacity: 0; filter: blur(5px); transform: translateY(8px); } to { opacity: 1; filter: blur(0); transform: translateY(0); } }
+.motion-root [data-tilt], .motion-root [data-magnetic] { transform-style: preserve-3d; will-change: transform; }
+.motion-root [data-reveal] { backface-visibility: hidden; }
+.planet-mark{position:relative;overflow:hidden;isolation:isolate}
+.planet-mark:before,.planet-mark:after{content:"";position:absolute;inset:5px -3px;border:1px solid rgba(120,231,208,.55);border-radius:50%;transform:rotate(55deg);animation:planet-spin 12s linear infinite}
+.planet-mark:after{inset:8px -5px;border-color:rgba(138,156,255,.5);transform:rotate(-55deg);animation-direction:reverse}
+@keyframes planet-spin{to{transform:rotate(415deg)}}
+@media (prefers-reduced-motion: reduce) { ::view-transition-old(root), ::view-transition-new(root) { animation: none; } .motion-root [data-tilt], .motion-root [data-magnetic] { transform: none !important; } }

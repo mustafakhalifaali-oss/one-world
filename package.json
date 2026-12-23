@@ -8,12 +8,14 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint .",
-    "check": "node --check app/catalog-matrix.js && node --check app/lib/i18n.js"
+    "check": "node --check app/catalog-matrix.js && node --check app/lib/i18n.js",
+    "qa:e2e": "playwright test"
   },
   "dependencies": {
     "@supabase/ssr": "latest",
     "@supabase/supabase-js": "latest",
     "ai": "latest",
+    "gsap": "^3.15.1",
     "lucide-react": "latest",
     "next": "latest",
     "react": "latest",
@@ -21,6 +23,7 @@
     "zod": "latest"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "latest",
     "@types/node": "latest",
     "@types/react": "latest",

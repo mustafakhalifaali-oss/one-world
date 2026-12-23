@@ -48,6 +48,7 @@ import {
   getLocaleData,
   locales
 } from "./lib/i18n";
+import AIActionBar from "./components/ai-action-bar";
 
 const sectorIcons = [
   Plane, Building2, Building2, GraduationCap, HeartPulse,
@@ -71,7 +72,7 @@ const sectorImages = [
   "photo-1589829545856-d10d557cf95f"
 ];
 
-const featured = getFeaturedSectors(12);
+const featured = getFeaturedSectors(30);
 
 export default function HomePage() {
   const [locale, setLocale] = useState("EN");
@@ -115,7 +116,7 @@ export default function HomePage() {
       <header className="sticky top-0 z-50 border-b border-white/10 bg-[#080b13]/80 backdrop-blur-2xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4">
           <a href="#" className="flex min-w-0 items-center gap-3">
-            <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-teal-200/30 bg-teal-200/10">
+            <div className="planet-mark grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-teal-200/30 bg-teal-200/10">
               <Globe2 className="h-6 w-6 text-teal-200" />
             </div>
             <div className="min-w-0">
@@ -132,6 +133,10 @@ export default function HomePage() {
             <a href="#sectors" className="hover:text-teal-200">{messages.sectors}</a>
             <a href="#catalog-results" className="hover:text-teal-200">{messages.all}</a>
             <a href="#global" className="hover:text-teal-200">{messages.global}</a>
+            <a href="/agents" className="hover:text-teal-200">AI Agents</a>
+            <a href="/markets" className="hover:text-teal-200">Markets</a>
+            <a href="/integrations" className="hover:text-teal-200">Integrations</a>
+            <a href="/providers" className="hover:text-teal-200">Providers</a>
           </nav>
 
           <div className="flex items-center gap-2">
@@ -165,7 +170,7 @@ export default function HomePage() {
               <span className="h-2 w-2 rounded-full bg-teal-300 shadow-[0_0_14px_#78e7d0]" />
               {messages.global}
               <span className="text-slate-500">/</span>
-              15 TARGET MARKETS
+              16 TARGET MARKETS
             </div>
 
             <h1 className="max-w-3xl text-5xl font-black leading-[1.06] tracking-[-.055em] sm:text-6xl lg:text-7xl">
@@ -182,7 +187,7 @@ export default function HomePage() {
               {messages.tagline}
             </p>
 
-            <form onSubmit={submitSearch} className="glass mt-9 flex max-w-2xl flex-col gap-3 rounded-2xl p-3 sm:flex-row">
+            <form onSubmit={submitSearch} data-tilt data-reveal className="glass mt-9 flex max-w-2xl flex-col gap-3 rounded-2xl p-3 sm:flex-row">
               <div className="flex min-w-0 flex-1 items-center gap-3 px-3">
                 <Search className="h-5 w-5 shrink-0 text-teal-200" />
                 <input
@@ -208,12 +213,12 @@ export default function HomePage() {
           <div className="relative flex min-h-[300px] items-center justify-center">
             <div className="absolute h-72 w-72 rounded-full bg-teal-300/10 blur-3xl" />
             <div className="matrix-orb" />
-            <div className="glass absolute left-0 top-10 rounded-2xl px-4 py-3">
+            <div data-tilt data-reveal className="glass absolute left-0 top-10 rounded-2xl px-4 py-3">
               <div className="text-[10px] tracking-widest text-slate-500">GLOBAL INDEX</div>
               <div className="mt-1 text-xl font-bold text-teal-100">31,500+</div>
               <div className="text-[10px] text-slate-400">Indexed service entries</div>
             </div>
-            <div className="glass absolute bottom-8 right-0 rounded-2xl px-4 py-3">
+            <div data-tilt data-reveal className="glass absolute bottom-8 right-0 rounded-2xl px-4 py-3">
               <div className="text-[10px] tracking-widest text-slate-500">MATRIX ENGINE</div>
               <div className="mt-1 flex items-center gap-2 text-sm font-semibold">
                 <span className="h-2 w-2 rounded-full bg-teal-300" />
@@ -227,6 +232,8 @@ export default function HomePage() {
         </div>
       </section>
 
+      <AIActionBar />
+
       <section className="mx-auto grid max-w-7xl grid-cols-2 gap-3 px-5 py-8 md:grid-cols-4">
         {[
           { label: messages.sectors, value: catalogStats.sectors.toLocaleString() },
@@ -234,7 +241,7 @@ export default function HomePage() {
           { label: messages.services, value: catalogStats.services.toLocaleString() },
           { label: "Languages", value: "08" }
         ].map((item) => (
-          <div key={item.label} className="glass rounded-2xl p-5">
+          <div key={item.label} data-tilt data-reveal className="glass rounded-2xl p-5">
             <div className="text-3xl font-black tracking-tight text-teal-100">{item.value}</div>
             <div className="mt-2 text-xs text-slate-400">{item.label}</div>
           </div>
@@ -271,7 +278,7 @@ export default function HomePage() {
             return (
               <button
                 key={item.id}
-                onClick={() => chooseSector(item.id)}
+                onClick={() => { window.location.href = "/sectors/" + item.id; }}
                 className="service-card glass group rounded-2xl p-5 text-left"
               >
                 <div
@@ -299,7 +306,7 @@ export default function HomePage() {
       </section>
 
       <section id="catalog-results" className="mx-auto max-w-7xl scroll-mt-24 px-5 py-14">
-        <div className="glass rounded-3xl p-5 sm:p-8">
+        <div data-tilt data-reveal className="glass rounded-3xl p-5 sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
               <div className="flex items-center gap-2 text-xs uppercase tracking-[.2em] text-teal-200">
@@ -375,7 +382,7 @@ export default function HomePage() {
       </section>
 
       <section id="global" className="mx-auto max-w-7xl px-5 py-14">
-        <div className="glass relative overflow-hidden rounded-3xl p-8 sm:p-12">
+        <div data-tilt data-reveal className="glass relative overflow-hidden rounded-3xl p-8 sm:p-12">
           <div className="absolute -right-20 -top-28 h-80 w-80 rounded-full bg-indigo-400/10 blur-3xl" />
           <div className="relative z-10 max-w-3xl">
             <div className="flex items-center gap-2 text-xs uppercase tracking-[.2em] text-teal-200">

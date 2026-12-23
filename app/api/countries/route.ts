@@ -1,0 +1,3 @@
+import {NextResponse} from "next/server";
+export const revalidate=86400;
+export async function GET(request:Request){const code=new URL(request.url).searchParams.get("code");const url=code?"https://restcountries.com/v3.1/alpha/"+encodeURIComponent(code):"https://restcountries.com/v3.1/all?fields=name,cca2,cca3,currencies,languages,region,subregion,flags";try{const res=await fetch(url,{next:{revalidate:86400}});if(!res.ok)return NextResponse.json({error:"Country data provider unavailable"},{status:502});return NextResponse.json(await res.json(),{headers:{"Cache-Control":"public, s-maxage=86400, stale-while-revalidate=604800"}})}catch{return NextResponse.json({error:"Country data provider unavailable"},{status:502})}}
